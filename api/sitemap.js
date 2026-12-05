@@ -5,7 +5,7 @@ const { escapeXml, isoDate } = require("../lib/render");
 const { CACHE_NONE, rejectNonRead, send } = require("../lib/http");
 
 const XML = "application/xml; charset=utf-8";
-const STATIC_PATHS = ["/", "/blog", "/privacy", "/terms", "/sms-terms"];
+const STATIC_PATHS = ["/", "/blog", "/pdpm-rate-calculator", "/privacy", "/terms", "/sms-terms"];
 
 function buildSitemap(posts) {
   const latestPostEdit = posts

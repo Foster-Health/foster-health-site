@@ -2,7 +2,7 @@ const assert = require("node:assert");
 const fs = require("node:fs");
 
 // Static pages must carry the tags that search engines and link previews read.
-const pages = ["index", "service", "copilot", "roi", "contact"];
+const pages = ["index", "service", "copilot", "roi", "contact", "pdpm-rate-calculator"];
 for (const page of pages) {
   const html = fs.readFileSync(`${page}.html`, "utf8");
   for (const marker of [

@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FY 2027 PDPM Rate Calculator for Every SNF — Foster Health</title>
+  <meta name="description"
+    content="Free FY 2027 PDPM rate calculator. Pick any of 14,681 skilled nursing facilities and a HIPPS code to see Medicare Part A per diem rates with the FY 2027 wage index, SNF VBP multiplier, and variable per diem. Includes 2027 Part B therapy fee schedule rates.">
+  <meta property="og:title" content="FY 2027 PDPM Rate Calculator for Every SNF">
+  <meta property="og:description"
+    content="Medicare Part A PDPM rates for any SNF and HIPPS code, with the FY 2027 wage index, VBP multiplier, and variable per diem. Free from Foster Health.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://www.fosterhealth.io/pdpm-rate-calculator">
+  <meta property="og:site_name" content="Foster Health">
+  <meta property="og:image" content="https://www.fosterhealth.io/img/og-default.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:image" content="https://www.fosterhealth.io/img/og-default.png">
+  <meta name="twitter:title" content="FY 2027 PDPM Rate Calculator for Every SNF">
+  <meta name="twitter:description"
+    content="Medicare Part A PDPM rates for any SNF and HIPPS code, with the FY 2027 wage index, VBP multiplier, and variable per diem.">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
+  <link rel="canonical" href="https://www.fosterhealth.io/pdpm-rate-calculator">
+  <script type="application/ld+json">
+    {"@context":"https://schema.org","@graph":[{"@type":"Organization","@id":"https://www.fosterhealth.io/#organization","name":"Foster Health","legalName":"Foster Health Technologies, Inc.","url":"https://www.fosterhealth.io/","logo":{"@type":"ImageObject","url":"https://www.fosterhealth.io/img/brand/foster-logo.png"}},{"@type":"WebApplication","@id":"https://www.fosterhealth.io/pdpm-rate-calculator#app","name":"FY 2027 PDPM Rate Calculator","url":"https://www.fosterhealth.io/pdpm-rate-calculator","applicationCategory":"BusinessApplication","operatingSystem":"Any","isAccessibleForFree":true,"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Medicare Part A PDPM per diem rates for any skilled nursing facility and HIPPS code, with the FY 2027 wage index, SNF VBP multiplier, and variable per diem, plus 2027 Part B therapy fee schedule rates.","publisher":{"@id":"https://www.fosterhealth.io/#organization"}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Home","item":"https://www.fosterhealth.io/"},{"@type":"ListItem","position":2,"name":"FY 2027 PDPM Rate Calculator","item":"https://www.fosterhealth.io/pdpm-rate-calculator"}]}]}
+  </script>
+  <link rel="icon" type="image/svg+xml" href="/img/favicon.svg">
+  <meta name="theme-color" content="#FAFAF7">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&amp;family=IBM+Plex+Mono:wght@400;500&amp;family=Inter:wght@400;500;600&amp;display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="/css/blog.css">
+  <link rel="stylesheet" href="/css/pdpm-calculator.css">
+</head>
+
+<body>
+  <header class="site wrap">
+    <a class="logo" href="/" aria-label="Foster home">Foster<span class="dot">.</span></a>
+    <nav aria-label="Primary">
+      <a class="navlink nav-calc" href="/pdpm-rate-calculator" aria-current="page"><i aria-hidden="true"></i>PDPM Calculator</a>
+      <a class="navlink" href="/blog"><i aria-hidden="true"></i>Blog</a>
+      <a class="navlink" href="mailto:recruiting@fosterhealth.io?subject=Careers%20at%20Foster"><i aria-hidden="true"></i>Careers</a>
+      <a class="navlink" href="/#contact"><i aria-hidden="true"></i>Contact</a>
+    </nav>
+  </header>
+
+  <main class="wrap calc">
+    <section class="calc-hero">
+      <p class="calc-eyebrow">Free tool · Updated for FY 2027</p>
+      <h1>FY 2027 PDPM <em>rate calculator</em></h1>
+      <p class="calc-lede">Pick any skilled nursing facility and a HIPPS code. See the Medicare Part A rate for each day of the stay,
+        with your FY 2027 wage index, SNF VBP multiplier, and variable per diem.</p>
+    </section>
+
+    <section class="calc-controls" aria-label="Calculator inputs">
+      <div class="field field-provider">
+        <label for="provider-input">Facility</label>
+        <div class="combo">
+          <input id="provider-input" type="text" autocomplete="off" spellcheck="false" role="combobox"
+            aria-autocomplete="list" aria-expanded="false" aria-controls="provider-list"
+            placeholder="Loading 14,000+ facilities…" disabled>
+          <ul id="provider-list" class="combo-list" role="listbox" hidden></ul>
+        </div>
+        <p class="field-note" id="provider-note">Search by name, city, state, ZIP, or CCN.</p>
+      </div>
+      <div class="field field-hipps">
+        <label for="hipps-input">HIPPS code</label>
+        <input id="hipps-input" type="text" maxlength="5" autocomplete="off" spellcheck="false" value="KCQD1"
+          aria-describedby="hipps-note">
+        <p class="field-note" id="hipps-note"></p>
+      </div>
+      <div class="field field-days">
+        <span class="label" id="days-label">Days of the stay</span>
+        <div class="days" role="group" aria-labelledby="days-label">
+          <label class="sr" for="day-from">From day</label>
+          <input id="day-from" type="number" min="1" max="100" value="1" inputmode="numeric">
+          <span aria-hidden="true">to</span>
+          <label class="sr" for="day-to">To day</label>
+          <input id="day-to" type="number" min="1" max="100" value="30" inputmode="numeric">
+        </div>
+        <p class="field-note">Medicare Part A covers up to 100 days.</p>
+      </div>
+    </section>
+
+    <section class="calc-facts" aria-label="Facility adjustments">
+      <div class="fact"><span class="fact-k">Wage index</span><span class="fact-v" id="f-wi">1.0000</span><span class="fact-s" id="f-wi-s">National</span></div>
+      <div class="fact"><span class="fact-k">VBP multiplier</span><span class="fact-v" id="f-vbp">1.0000</span><span class="fact-s" id="f-vbp-s">FY 2027</span></div>
+      <div class="fact"><span class="fact-k">Rate area</span><span class="fact-v" id="f-area">Urban</span><span class="fact-s" id="f-area-s">—</span></div>
+      <div class="fact fact-strong"><span class="fact-k">Average per day</span><span class="fact-v" id="f-avg">—</span><span class="fact-s" id="f-avg-s">—</span></div>
+      <div class="fact fact-strong"><span class="fact-k">Total for the days</span><span class="fact-v" id="f-total">—</span><span class="fact-s" id="f-total-s">—</span></div>
+    </section>
+
+    <div class="tabs" role="tablist" aria-label="Calculator views">
+      <button role="tab" id="tab-stay" aria-controls="panel-stay" aria-selected="true">PDPM by day</button>
+      <button role="tab" id="tab-rates" aria-controls="panel-rates" aria-selected="false" tabindex="-1">Rates by group</button>
+      <button role="tab" id="tab-yoy" aria-controls="panel-yoy" aria-selected="false" tabindex="-1">2027 vs 2026</button>
+      <button role="tab" id="tab-partb" aria-controls="panel-partb" aria-selected="false" tabindex="-1">Part B therapy</button>
+    </div>
+
+    <section class="panel" id="panel-stay" role="tabpanel" aria-labelledby="tab-stay">
+      <div class="panel-head">
+        <h2>FY 2027 payment by day of stay</h2>
+        <p>PT and OT drop 2% every 7 days after day 20. NTA is 3 times the rate on days 1 to 3.</p>
+      </div>
+      <div class="chart" id="stay-chart" aria-hidden="true"></div>
+      <div class="table-wrap">
+        <table class="data" id="stay-table">
+          <thead>
+            <tr><th scope="col">Day</th><th scope="col">PT</th><th scope="col">OT</th><th scope="col">SLP</th><th scope="col">Nursing</th><th scope="col">NTA</th><th scope="col">Non-case-mix</th><th scope="col">Total</th></tr>
+          </thead>
+          <tbody></tbody>
+          <tfoot></tfoot>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel" id="panel-rates" role="tabpanel" aria-labelledby="tab-rates" hidden>
+      <div class="panel-head">
+        <h2>FY 2027 CMI and rates by group</h2>
+        <p>Rates include the wage index and VBP multiplier for the selected facility. PT and OT rates are for days 1 to 20. NTA rates are for day 4 and later.</p>
+      </div>
+      <div class="group-grid" id="group-grid"></div>
+    </section>
+
+    <section class="panel" id="panel-yoy" role="tabpanel" aria-labelledby="tab-yoy" hidden>
+      <div class="panel-head">
+        <h2>FY 2027 compared to FY 2026</h2>
+        <p id="yoy-note">Both years use the facility's wage index and labor share for that year. VBP is not included, so the change shows the rate update and the wage index change only.</p>
+      </div>
+      <div class="yoy-summary" id="yoy-summary"></div>
+      <div class="table-wrap">
+        <table class="data" id="yoy-table">
+          <thead>
+            <tr><th scope="col">Component</th><th scope="col">Group</th><th scope="col">CMI</th><th scope="col">FY 2026</th><th scope="col">FY 2027</th><th scope="col">Change</th><th scope="col">% change</th></tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="panel" id="panel-partb" role="tabpanel" aria-labelledby="tab-partb" hidden>
+      <div class="panel-head">
+        <h2>2027 Medicare Part B therapy fee schedule</h2>
+        <p id="partb-note">Non-facility rates for the facility's Medicare payment locality. The MPPR rate applies to each added therapy service on the same day (50% off practice expense).</p>
+      </div>
+      <div class="partb-tools">
+        <label for="partb-filter">Filter codes</label>
+        <input id="partb-filter" type="search" placeholder="97110, evaluation, swallow…" autocomplete="off">
+      </div>
+      <div class="table-wrap">
+        <table class="data" id="partb-table">
+          <thead>
+            <tr><th scope="col">Code</th><th scope="col">Service</th><th scope="col">2027 rate</th><th scope="col">2027 MPPR rate</th><th scope="col">2026 rate</th><th scope="col">2026 MPPR rate</th><th scope="col">Change</th></tr>
+          </thead>
+          <tbody></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="calc-cta">
+      <div>
+        <p class="calc-eyebrow">The rate is only half of it</p>
+        <h2>Is your MDS capturing the HIPPS code your residents qualify for?</h2>
+        <p>Foster reviews the chart against every MDS and shows your team the PDPM dollars that the documentation supports.</p>
+      </div>
+      <a class="calc-cta-btn" href="/#contact">Talk to Foster</a>
+    </section>
+
+    <section class="calc-method" aria-labelledby="method-title">
+      <h2 id="method-title">How the rate is calculated</h2>
+      <p>For each day, every PDPM component rate is multiplied by its case-mix index (CMI). PT and OT also get the variable per diem factor, and NTA is tripled on days 1 to 3. The sum, plus the non-case-mix rate, is then adjusted:</p>
+      <p class="formula">Daily rate = component total × (labor share × wage index + 1 − labor share) × VBP multiplier</p>
+      <ul>
+        <li><strong>National rates and CMIs:</strong> FY 2027 SNF PPS final rule (CMS-1843-F), as corrected by CMS-1843-CN on September 30, 2026. Labor share 72.0% for FY 2027 and 71.9% for FY 2026.</li>
+        <li><strong>Wage index:</strong> CMS FY 2027 SNF PPS wage index tables (corrected), by the county of the facility. CMS limits a decrease to 5% of the facility's wage index for the prior year. The calculator applies this limit each year from FY 2023 to FY 2027 and shows the limited value.</li>
+        <li><strong>VBP multiplier:</strong> CMS FY 2027 SNF VBP facility-level dataset. A facility with no FY 2027 VBP result uses 1.0.</li>
+        <li><strong>Facilities:</strong> CMS Nursing Home Provider Information, November 2026.</li>
+        <li><strong>Part B:</strong> CMS 2027 Physician Fee Schedule (RVU27A), CY 2027 GPCIs, and the January 2027 ZIP code to locality file. Conversion factor $32.6286 for 2027 and $33.4009 for 2026 (non-qualifying APM). Codes are from the CMS therapy code list. CMS deletes CPT 92507 on January 1, 2027. New SLP treatment codes 92654 to 92663 replace it.</li>
+      </ul>
+      <p class="calc-fine">Estimates for planning. The calculator does not include sequestration, Medicare Advantage contracts, interrupted stay rules, or a facility's actual claims. Check the CMS files before you use a rate for billing. Data built <span id="built-date">—</span>.</p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <div>© 2026 Foster Health Technologies, Inc.</div>
+      <nav aria-label="Legal">
+        <a href="/privacy">Privacy</a>
+        <a href="/terms">Terms</a>
+        <a href="/sms-terms">SMS Terms</a>
+      </nav>
+    </div>
+  </footer>
+  <script src="/js/pdpm-calculator.js" defer></script>
+</body>
+
+</html>

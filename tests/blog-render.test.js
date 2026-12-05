@@ -272,6 +272,7 @@ test("the sitemap lists the fixed pages and each article once, with clean addres
     assert.deepEqual(locs, [
       "https://www.fosterhealth.io/",
       "https://www.fosterhealth.io/blog",
+      "https://www.fosterhealth.io/pdpm-rate-calculator",
       "https://www.fosterhealth.io/privacy",
       "https://www.fosterhealth.io/terms",
       "https://www.fosterhealth.io/sms-terms",

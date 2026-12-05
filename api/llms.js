@@ -40,6 +40,10 @@ function buildIndex(posts, full) {
 
   lines.push(
     "",
+    "## Tools",
+    "",
+    `- [FY 2027 PDPM rate calculator](${SITE_URL}/pdpm-rate-calculator): Medicare Part A PDPM rates for any SNF and HIPPS code with the FY 2027 wage index, SNF VBP multiplier, and variable per diem, plus 2027 Part B therapy rates.`,
+    "",
     "## Optional",
     "",
     `- [Privacy policy](${SITE_URL}/privacy)`,
