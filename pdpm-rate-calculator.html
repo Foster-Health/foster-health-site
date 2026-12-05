@@ -40,7 +40,8 @@
 <body>
   <header class="site wrap">
     <a class="logo" href="/" aria-label="Foster home">Foster<span class="dot">.</span></a>
-    <nav aria-label="Primary">
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path class="nav-toggle-open" d="M3 7h18M3 12h18M3 17h18"/><path class="nav-toggle-close" d="M6 6l12 12M18 6L6 18"/></svg></button>
+    <nav id="site-nav" aria-label="Primary">
       <a class="navlink nav-calc" href="/pdpm-rate-calculator" aria-current="page"><i aria-hidden="true"></i>PDPM Calculator</a>
       <a class="navlink" href="/blog"><i aria-hidden="true"></i>Blog</a>
       <a class="navlink" href="mailto:recruiting@fosterhealth.io?subject=Careers%20at%20Foster"><i aria-hidden="true"></i>Careers</a>
@@ -204,6 +205,7 @@
     </div>
   </footer>
   <script src="/js/pdpm-calculator.js" defer></script>
+  <script src="/js/site-nav.js" defer></script>
 </body>
 
 </html>

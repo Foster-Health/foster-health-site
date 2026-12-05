@@ -118,6 +118,21 @@
     .nav-calc { white-space: nowrap }
     @media (max-width: 640px) { .nav-calc { display: none } }
 
+    /* phone menu (js/site-nav.js) */
+    .nav-toggle{display:none}
+    @media(max-width:640px){
+    header.has-nav-toggle{position:relative;z-index:40}
+    header.has-nav-toggle .nav-toggle{display:inline-flex;align-items:center;justify-content:center;width:44px;height:44px;margin-right:-10px;padding:0;background:none;border:0;border-radius:6px;color:var(--ink);cursor:pointer}
+    .nav-toggle svg{fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round}
+    .nav-toggle .nav-toggle-close,.nav-toggle[aria-expanded="true"] .nav-toggle-open{display:none}
+    .nav-toggle[aria-expanded="true"] .nav-toggle-close{display:inline}
+    .nav-toggle:focus-visible{outline:2px solid var(--cobalt);outline-offset:2px}
+    header.has-nav-toggle nav{display:none}
+    header.has-nav-toggle.menu-open nav{display:flex;flex-direction:column;align-items:stretch;gap:0;position:absolute;top:calc(100% - 8px);left:max(24px,5vw);right:max(24px,5vw);padding:4px 16px;background:#fff;border:1px solid var(--line);border-radius:8px;box-shadow:0 12px 32px rgba(11,17,22,.12)}
+    header.has-nav-toggle.menu-open .navlink{display:flex;width:100%;min-height:52px;font-size:12px;text-align:left}
+    header.has-nav-toggle.menu-open .navlink + .navlink{border-top:1px solid var(--line)}
+    }
+
     /* ---------- hero ---------- */
     main {
       flex: 1;
@@ -408,7 +423,8 @@
 
   <header class="wrap">
     <a class="logo" href="/" aria-current="page" aria-label="Foster home">Foster<span class="dot">.</span></a>
-    <nav aria-label="Primary">
+    <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open menu"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true" focusable="false"><path class="nav-toggle-open" d="M3 7h18M3 12h18M3 17h18"/><path class="nav-toggle-close" d="M6 6l12 12M18 6L6 18"/></svg></button>
+    <nav id="site-nav" aria-label="Primary">
       <a class="navlink nav-calc" href="/pdpm-rate-calculator"><i aria-hidden="true"></i>PDPM Calculator</a>
       <a class="navlink" href="/blog"><i aria-hidden="true"></i>Blog</a>
       <a class="navlink" href="mailto:recruiting@fosterhealth.io?subject=Careers%20at%20Foster"><i aria-hidden="true"></i>Careers</a>
@@ -614,6 +630,7 @@
       });
     })();
   </script>
+  <script src="/js/site-nav.js" defer></script>
 </body>
 
 </html>
