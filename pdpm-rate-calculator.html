@@ -171,16 +171,20 @@
     </section>
 
     <section class="calc-method" aria-labelledby="method-title">
-      <h2 id="method-title">How the rate is calculated</h2>
-      <p>For each day, every PDPM component rate is multiplied by its case-mix index (CMI). PT and OT also get the variable per diem factor, and NTA is tripled on days 1 to 3. The sum, plus the non-case-mix rate, is then adjusted:</p>
-      <p class="formula">Daily rate = component total × (labor share × wage index + 1 − labor share) × VBP multiplier</p>
-      <ul>
-        <li><strong>National rates and CMIs:</strong> FY 2027 SNF PPS final rule (CMS-1843-F), as corrected by CMS-1843-CN on September 30, 2026. Labor share 72.0% for FY 2027 and 71.9% for FY 2026.</li>
-        <li><strong>Wage index:</strong> CMS FY 2027 SNF PPS wage index tables (corrected), by the county of the facility. CMS limits a decrease to 5% of the facility's wage index for the prior year. The calculator applies this limit each year from FY 2023 to FY 2027 and shows the limited value.</li>
-        <li><strong>VBP multiplier:</strong> CMS FY 2027 SNF VBP facility-level dataset. A facility with no FY 2027 VBP result uses 1.0.</li>
-        <li><strong>Facilities:</strong> CMS Nursing Home Provider Information, November 2026.</li>
-        <li><strong>Part B:</strong> CMS 2027 Physician Fee Schedule (RVU27A), CY 2027 GPCIs, and the January 2027 ZIP code to locality file. Conversion factor $32.6286 for 2027 and $33.4009 for 2026 (non-qualifying APM). Codes are from the CMS therapy code list. CMS deletes CPT 92507 on January 1, 2027. New SLP treatment codes 92654 to 92663 replace it.</li>
-      </ul>
+      <details class="method-fold">
+        <summary><h2 id="method-title">How the rate is calculated</h2></summary>
+        <div class="method-body">
+          <p>For each day, every PDPM component rate is multiplied by its case-mix index (CMI). PT and OT also get the variable per diem factor, and NTA is tripled on days 1 to 3. The sum, plus the non-case-mix rate, is then adjusted:</p>
+          <p class="formula">Daily rate = component total × (labor share × wage index + 1 − labor share) × VBP multiplier</p>
+          <ul>
+            <li><strong>National rates and CMIs:</strong> FY 2027 SNF PPS final rule (CMS-1843-F), as corrected by CMS-1843-CN on September 30, 2026. Labor share 72.0% for FY 2027 and 71.9% for FY 2026.</li>
+            <li><strong>Wage index:</strong> CMS FY 2027 SNF PPS wage index tables (corrected), by the county of the facility. CMS limits a decrease to 5% of the facility's wage index for the prior year. The calculator applies this limit each year from FY 2023 to FY 2027 and shows the limited value.</li>
+            <li><strong>VBP multiplier:</strong> CMS FY 2027 SNF VBP facility-level dataset. A facility with no FY 2027 VBP result uses 1.0.</li>
+            <li><strong>Facilities:</strong> CMS Nursing Home Provider Information, November 2026.</li>
+            <li><strong>Part B:</strong> CMS 2027 Physician Fee Schedule (RVU27A), CY 2027 GPCIs, and the January 2027 ZIP code to locality file. Conversion factor $32.6286 for 2027 and $33.4009 for 2026 (non-qualifying APM). Codes are from the CMS therapy code list. CMS deletes CPT 92507 on January 1, 2027. New SLP treatment codes 92654 to 92663 replace it.</li>
+          </ul>
+        </div>
+      </details>
       <p class="calc-fine">Estimates for planning. The calculator does not include sequestration, Medicare Advantage contracts, interrupted stay rules, or a facility's actual claims. Check the CMS files before you use a rate for billing. Data built <span id="built-date">—</span>.</p>
     </section>
   </main>
