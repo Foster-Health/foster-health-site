@@ -162,7 +162,8 @@ test("an article is served as full HTML with its own metadata", async () => {
     assert(html.includes('<meta name="description" content="Newest post.">'));
     assert(html.includes("The ARD window sets the payment for the stay."));
     assert(!html.includes("<script>alert"), "the title is escaped in HTML");
-    assert(!/<script src=/.test(html), "the article does not need JavaScript");
+    // The phone menu script is optional: without it the header keeps its plain link row.
+    assert(!/<script src="(?!\/js\/site-nav\.js")/.test(html), "the article does not need JavaScript");
 
     const graph = jsonLd(html)["@graph"];
     const article = graph.find((node) => node["@type"] === "BlogPosting");
