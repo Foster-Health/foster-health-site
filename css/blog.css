@@ -13,6 +13,8 @@ header nav{display:flex;align-items:center;gap:28px}
 .navlink{display:inline-flex;align-items:center;gap:8px;min-height:44px;font:500 11px/1 var(--mono);letter-spacing:.14em;text-transform:uppercase;color:var(--gray);background:none;border:0;cursor:pointer;transition:color .2s}
 .navlink:hover,.navlink:focus-visible,.navlink[aria-current="page"]{color:var(--cobalt)}
 .navlink i{display:inline-block;width:6px;height:6px;background:currentColor}
+.nav-calc{white-space:nowrap}
+@media(max-width:640px){.nav-calc{display:none}}
 main{flex:1}
 footer{border-top:1px solid var(--line);padding-top:22px;padding-bottom:26px;font:400 13px/1.6 var(--sans);color:var(--gray);margin-top:80px}
 footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px 32px}
