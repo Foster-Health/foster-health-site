@@ -69,8 +69,12 @@
       </div>
       <div class="field field-hipps">
         <label for="hipps-input">HIPPS code</label>
-        <input id="hipps-input" type="text" maxlength="5" autocomplete="off" spellcheck="false" value="KCQD1"
-          aria-describedby="hipps-note">
+        <div class="combo">
+          <input id="hipps-input" type="text" maxlength="5" autocomplete="off" spellcheck="false" value="KCQD1"
+            role="combobox" aria-autocomplete="list" aria-expanded="false" aria-controls="hipps-list"
+            aria-describedby="hipps-note">
+          <ul id="hipps-list" class="combo-list hipps-list" role="listbox" aria-label="HIPPS codes" hidden></ul>
+        </div>
         <p class="field-note" id="hipps-note"></p>
       </div>
       <div class="field field-days">

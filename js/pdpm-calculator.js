@@ -52,12 +52,7 @@
   function render() {
     const hp = parseHipps(state.hipps);
     const hn = $("hipps-note"), hi = $("hipps-input");
-    if (!hp) {
-      hi.setAttribute("aria-invalid", "true");
-      hn.className = "field-note err";
-      hn.textContent = "Enter a HIPPS code like KCQD1: PT/OT A-P, SLP A-L, nursing A-Y, NTA A-F.";
-      return;
-    }
+    if (!hp) return;
     hi.removeAttribute("aria-invalid");
     hn.className = "field-note";
     hn.textContent = `PT/OT T${hp.pt} · SLP S${hp.slp} · Nursing ${hp.nursGroup} · NTA N${hp.nta}`;
@@ -206,6 +201,69 @@
     input.addEventListener("blur", () => setTimeout(close, 120));
   }
 
+  // ---------- HIPPS search ----------
+  // All 28,800 PDPM HIPPS codes (first 4 characters): PT/OT A-P, SLP A-L, nursing A-Y, NTA A-F.
+  const L = (a, b) => Array.from({ length: b.charCodeAt(0) - a.charCodeAt(0) + 1 }, (_, i) => String.fromCharCode(a.charCodeAt(0) + i));
+  let CODES = null;
+  const allCodes = () => CODES || (CODES = L("A", "P").flatMap((a) => L("A", "L").flatMap((b) => L("A", "Y").flatMap((c) => L("A", "F").map((d) => a + b + c + d)))));
+  const MAX_HIPPS = 50;
+
+  function setupHipps() {
+    const input = $("hipps-input"), list = $("hipps-list"), note = $("hipps-note");
+    let hits = [], active = -1;
+    const close = () => { list.hidden = true; input.setAttribute("aria-expanded", "false"); active = -1; input.removeAttribute("aria-activedescendant"); };
+    // On focus the current code is selected, so show the whole list from the start.
+    const show = (whole) => {
+      const q = whole ? "" : input.value.toUpperCase().replace(/[^A-Z0-9]/g, "").slice(0, 4);
+      const codes = allCodes();
+      const starts = [], has = [];
+      for (const c of codes) {
+        if (!q || c.startsWith(q)) starts.push(c);
+        else if (c.includes(q)) has.push(c);
+      }
+      const all = starts.concat(has);
+      hits = all.slice(0, MAX_HIPPS);
+      const f = factors("fy27");
+      const rows = hits.map((c, i) => {
+        const hp = parseHipps(c);
+        const rate = day(hp, 10, f).total;
+        return `<li id="hopt-${i}" role="option" aria-selected="false" data-i="${i}"><span class="hipps-code">${c}</span><span class="hipps-rate">${usd0.format(rate)}/day</span><span class="opt-sub">PT/OT T${hp.pt} · SLP S${hp.slp} · ${hp.nursGroup} · NTA N${hp.nta}</span></li>`;
+      });
+      if (!all.length) rows.push('<li class="opt-empty" role="option" aria-disabled="true">No HIPPS code matches. Letters: PT/OT A-P, SLP A-L, nursing A-Y, NTA A-F.</li>');
+      else if (all.length > hits.length) rows.push(`<li class="opt-empty" role="option" aria-disabled="true">${hits.length} of ${all.length.toLocaleString("en-US")} codes. Type more letters to narrow the list.</li>`);
+      if (hits.length) rows.unshift(`<li class="opt-head" aria-hidden="true"><span>Code</span><span>${state.prov ? "Facility" : "National"} rate, days 4-20</span></li>`);
+      list.innerHTML = rows.join("");
+      list.hidden = false; input.setAttribute("aria-expanded", "true"); active = -1; list.scrollTop = 0;
+    };
+    const pick = (code) => { state.hipps = code; input.value = code; close(); render(); };
+    const move = (n) => {
+      if (!hits.length) return;
+      active = (active + n + hits.length) % hits.length;
+      [...list.querySelectorAll("li[data-i]")].forEach((li, i) => li.setAttribute("aria-selected", i === active ? "true" : "false"));
+      input.setAttribute("aria-activedescendant", "hopt-" + active);
+      $("hopt-" + active).scrollIntoView({ block: "nearest" });
+    };
+    input.addEventListener("input", () => {
+      // A full code typed by hand (4 or 5 characters) updates the rates at once.
+      if (parseHipps(input.value)) { state.hipps = input.value.trim().toUpperCase(); render(); }
+      show();
+    });
+    // Select the code on focus so typing replaces it. A click would clear that selection on mouseup.
+    let keepSelection = false;
+    input.addEventListener("focus", () => { input.select(); keepSelection = true; show(true); });
+    input.addEventListener("mouseup", (e) => { if (keepSelection) { e.preventDefault(); keepSelection = false; } });
+    input.addEventListener("click", () => { if (list.hidden) show(input.value.toUpperCase() === state.hipps); });
+    input.addEventListener("keydown", (e) => {
+      if (e.key === "ArrowDown") { e.preventDefault(); if (list.hidden) show(input.value.toUpperCase() === state.hipps); move(1); }
+      else if (e.key === "ArrowUp") { e.preventDefault(); move(-1); }
+      else if (e.key === "Enter") { if (!list.hidden && hits.length) { e.preventDefault(); pick(hits[Math.max(active, 0)]); } }
+      else if (e.key === "Escape") { close(); input.value = state.hipps; }
+    });
+    list.addEventListener("mousedown", (e) => { const li = e.target.closest("li[data-i]"); if (li) { e.preventDefault(); pick(hits[+li.dataset.i]); } });
+    // Leaving the field with a partial code keeps the last full code.
+    input.addEventListener("blur", () => setTimeout(() => { close(); input.value = state.hipps; note.className = "field-note"; }, 120));
+  }
+
   function choose(p) {
     state.prov = p;
     $("provider-input").value = p ? `${title(p.n)} — ${title(p.y)}, ${p.s}` : "";
@@ -241,15 +299,17 @@
   async function init() {
     setupTabs();
     const q = new URLSearchParams(location.search);
-    if (q.get("hipps")) { state.hipps = q.get("hipps").slice(0, 5); $("hipps-input").value = state.hipps; }
+    const qh = (q.get("hipps") || "").trim().toUpperCase().slice(0, 5);
+    if (/^[A-P][A-L][A-Y][A-F][0-9A-Z]?$/.test(qh)) state.hipps = qh;
+    $("hipps-input").value = state.hipps;
     const dm = /^(\d{1,3})-(\d{1,3})$/.exec(q.get("days") || "");
     if (dm) { state.from = +dm[1]; state.to = +dm[2]; $("day-from").value = state.from; $("day-to").value = state.to; }
-    $("hipps-input").addEventListener("input", (e) => { state.hipps = e.target.value; render(); });
     $("day-from").addEventListener("input", (e) => { state.from = +e.target.value; render(); });
     $("day-to").addEventListener("input", (e) => { state.to = +e.target.value; render(); });
     $("partb-filter").addEventListener("input", renderPartB);
 
     P = await load("pdpm");
+    setupHipps();
     render();
     const [prov, gpci, partb] = await Promise.all([
       load("providers"),
