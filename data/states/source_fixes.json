@@ -1,0 +1,31 @@
+{
+ "note": "Applied by scripts/states/merge_research.py. 'sources' maps a dead source URL to its replacement, or to null to remove it. 'drop_key_dates' removes timeline entries that rested on a removed source. 'replace_text' replaces exact text in a rule field.",
+ "sources": {
+  "https://health.alaska.gov/Commissioner/Documents/RateReview/SNF/SNF-Case-Mix-Reimbursement-Methodology-20201022.pdf": {
+   "title": "SNF Case Mix Reimbursement Methodology presentation (archived copy)",
+   "url": "https://web.archive.org/web/20250307110743/https://health.alaska.gov/Commissioner/Documents/RateReview/SNF/SNF-Case-Mix-Reimbursement-Methodology-20201022.pdf",
+   "doc_date": "2020-10-22"
+  },
+  "https://health.alaska.gov/media/ri3bdzew/20260721-orr-medicaid-rate-memo.pdf": null,
+  "https://dhmh.maryland.gov/mmcp/Documents/MD%20-%20Time-Weighted%20CMI%20Resident%20Roster%20User%20Guide%20-%20March%202020.pdf": {
+   "title": "Maryland Nursing Facility Reimbursement Manual",
+   "url": "https://health.maryland.gov/mmcp/longtermcare/Documents/NF%20Reimbursement%20Manual%20Revised%20FINAL_June%202025.pdf",
+   "doc_date": "2025-06"
+  }
+ },
+ "drop_key_dates": {
+  "AK": [
+   "2026-07-21"
+  ]
+ },
+ "replace_text": {
+  "VA": {
+   "components": [
+    [
+     " Weights file 'PDPM Weights Effective October 1, 2025' not read.",
+     ""
+    ]
+   ]
+  }
+ }
+}
