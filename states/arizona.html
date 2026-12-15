@@ -43,13 +43,15 @@
       <div>
         <p class="chip s-no_case_mix"><span class="sdot s-no_case_mix"></span>No Medicaid case mix</p>
         <h1>Arizona</h1>
-        <p class="st-lede">Arizona pays Medicaid by level of care and region, with no MDS case mix.</p>
+        <p class="st-lede stale-hide">Arizona pays Medicaid by level of care and region, with no MDS case mix.</p>
       </div>
       <p class="checked">Checked Dec 15, 2026 · <a href="#sources">2 sources</a></p>
     </section>
 
+    <p class="stale-note" id="stale-note" hidden>We are re-checking Arizona's Medicaid rules. We last checked them on Dec 15, 2026, more than 90 days ago, so we hide the rule details until we confirm them with the state's documents.</p>
+
     <section class="snap-band" aria-labelledby="snap-h">
-      <div>
+      <div class="stale-hide">
         <p class="st-eyebrow" id="snap-h">Next date that moves your Medicaid rate</p>
         <p class="snap-none">None. The Medicaid rate here does not move with the MDS.</p>
       </div>
@@ -78,12 +80,12 @@
       <div class="worth-row">
         <div class="worth-box"><p class="worth-k">Medicare, per day</p><p class="worth-v" id="w-day">—</p><p class="worth-s" id="w-day-s"></p></div>
         <div class="worth-box"><p class="worth-k">Medicare, 30-day stay</p><p class="worth-v" id="w-stay">—</p><p class="worth-s" id="w-stay-s"></p></div>
-        <div class="worth-box worth-mcaid"><p class="worth-k">Arizona Medicaid</p><p class="worth-m" id="w-mcaid">—</p><p class="worth-s" id="w-mcaid-s"></p></div>
+        <div class="worth-box worth-mcaid stale-hide"><p class="worth-k">Arizona Medicaid</p><p class="worth-m" id="w-mcaid">—</p><p class="worth-s" id="w-mcaid-s"></p></div>
       </div>
       <p class="worth-how" id="w-how"></p>
     </section>
 
-    <section class="rules" aria-labelledby="rules-h">
+    <section class="rules stale-hide" aria-labelledby="rules-h">
       <h2 id="rules-h">How Arizona turns the MDS into a Medicaid rate</h2>
       <dl class="rule-grid"><div class="rule"><dt>Rate changes</dt><dd>FFS rates updated by AHCCCS notice (most recent table effective 2026-01-01).</dd></div><div class="rule"><dt>State MDS reviews</dt><dd>No Medicaid case-mix MDS audit program found.</dd></div></dl>
       <h3>What the MDS nurse must know</h3><ol class="points"><li>Arizona Medicaid rates follow the member&#x27;s level of care (set through the PAS/ALTCS process and plan authorization) and region, not MDS scores.</li><li>MDS accuracy still matters for survey, quality measures (some AHCCCS differential adjusted payments use quality measures) and Medicare PDPM.</li></ol>
@@ -116,7 +118,7 @@
     </div>
   </footer>
   <script src="/js/site-nav.js" defer></script>
-  <script id="state-data" type="application/json">{"code":"AZ","name":"Arizona","slug":"arizona","status":"no_case_mix","statusLabel":"No Medicaid case mix","summary":"Arizona pays Medicaid by level of care and region, with no MDS case mix.","components":"No MDS case mix. AHCCCS FFS prospective per diem by member level of care (Level I, II, III; revenue codes 0191-0193) and region (urban, rural, Flagstaff, Tucson); components are primary care, indirect care and capital. Ventilator, subacute and specialty care are negotiated. ALTCS managed care plans negotiate their own NF rates.","snapshot":null,"md":[],"snapKind":"none","snapNote":"","checks":["Every Medicare 5-day and IPA against the chart, before the ARD closes","Certifications and Triple Check before Medicare claims go out","Diagnosis queries to providers, answered by text or email"],"n":140,"urban":131,"wi":1.0044,"wiMin":0.8336,"wiMax":1.028,"vbp":0.9963,"pd":656.1,"rates":{"pt":77.45,"ot":72.1,"slp":28.92,"nursing":135.01,"nta":101.86,"non_case_mix":120.9},"snapText":"None. The Medicaid rate here does not move with the MDS.","mcaid":{"dep":["No Medicaid change","Arizona Medicaid does not move with the MDS."],"iv":["No Medicaid change","Arizona Medicaid does not move with the MDS."],"rest":["No Medicaid change","Arizona Medicaid does not move with the MDS."]},"ls":0.72}</script>
+  <script id="state-data" type="application/json">{"code":"AZ","name":"Arizona","slug":"arizona","status":"no_case_mix","statusLabel":"No Medicaid case mix","summary":"Arizona pays Medicaid by level of care and region, with no MDS case mix.","components":"No MDS case mix. AHCCCS FFS prospective per diem by member level of care (Level I, II, III; revenue codes 0191-0193) and region (urban, rural, Flagstaff, Tucson); components are primary care, indirect care and capital. Ventilator, subacute and specialty care are negotiated. ALTCS managed care plans negotiate their own NF rates.","snapshot":null,"md":[],"checked":"2026-12-15","snapKind":"none","snapNote":"","checks":["Every Medicare 5-day and IPA against the chart, before the ARD closes","Certifications and Triple Check before Medicare claims go out","Diagnosis queries to providers, answered by text or email"],"n":140,"urban":131,"wi":1.0044,"wiMin":0.8336,"wiMax":1.028,"vbp":0.9963,"pd":656.1,"rates":{"pt":77.45,"ot":72.1,"slp":28.92,"nursing":135.01,"nta":101.86,"non_case_mix":120.9},"snapText":"None. The Medicaid rate here does not move with the MDS.","mcaid":{"dep":["No Medicaid change","Arizona Medicaid does not move with the MDS."],"iv":["No Medicaid change","Arizona Medicaid does not move with the MDS."],"rest":["No Medicaid change","Arizona Medicaid does not move with the MDS."]},"ls":0.72}</script>
   <script src="/js/states.js" defer></script>
 </body>
 </html>

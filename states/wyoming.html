@@ -43,13 +43,15 @@
       <div>
         <p class="chip s-pdpm"><span class="sdot s-pdpm"></span>Medicaid uses PDPM</p>
         <h1>Wyoming</h1>
-        <p class="st-lede">Wyoming adjusts Medicaid rates each quarter by a day-weighted PDPM nursing case mix, approved in November 2026.</p>
+        <p class="st-lede stale-hide">Wyoming adjusts Medicaid rates each quarter by a day-weighted PDPM nursing case mix, approved in November 2026.</p>
       </div>
       <p class="checked">Checked Dec 15, 2026 · <a href="#sources">2 sources</a></p>
     </section>
 
+    <p class="stale-note" id="stale-note" hidden>We are re-checking Wyoming's Medicaid rules. We last checked them on Dec 15, 2026, more than 90 days ago, so we hide the rule details until we confirm them with the state's documents.</p>
+
     <section class="snap-band" aria-labelledby="snap-h">
-      <div>
+      <div class="stale-hide">
         <p class="st-eyebrow" id="snap-h">Next date that moves your Medicaid rate</p>
         <p class="snap-days"><span id="snap-days">—</span> <span class="snap-unit">days</span></p><p class="snap-date"><span id="snap-when">Dec 31, 2026</span>. Assessments with an ARD in the quarter that ends that day set a later Medicaid rate.</p>
       </div>
@@ -78,12 +80,12 @@
       <div class="worth-row">
         <div class="worth-box"><p class="worth-k">Medicare, per day</p><p class="worth-v" id="w-day">—</p><p class="worth-s" id="w-day-s"></p></div>
         <div class="worth-box"><p class="worth-k">Medicare, 30-day stay</p><p class="worth-v" id="w-stay">—</p><p class="worth-s" id="w-stay-s"></p></div>
-        <div class="worth-box worth-mcaid"><p class="worth-k">Wyoming Medicaid</p><p class="worth-m" id="w-mcaid">—</p><p class="worth-s" id="w-mcaid-s"></p></div>
+        <div class="worth-box worth-mcaid stale-hide"><p class="worth-k">Wyoming Medicaid</p><p class="worth-m" id="w-mcaid">—</p><p class="worth-s" id="w-mcaid-s"></p></div>
       </div>
       <p class="worth-how" id="w-how"></p>
     </section>
 
-    <section class="rules" aria-labelledby="rules-h">
+    <section class="rules stale-hide" aria-labelledby="rules-h">
       <h2 id="rules-h">How Wyoming turns the MDS into a Medicaid rate</h2>
       <dl class="rule-grid"><div class="rule"><dt>Which MDS counts</dt><dd>Assessments for Medicaid residents in the prior quarter completed and accepted into the CMS system; Medicaid = non-PPS assessment with a valid Medicaid number in A0700; weighted by days in each group.</dd></div><div class="rule"><dt>Snapshot</dt><dd>No single picture date; prior quarter day-weighted.</dd></div><div class="rule"><dt>Late or missing MDS</dt><dd>Default group and weight (set by the Department) for death or discharge before the initial assessment and for untimely assessments. Zero CMI uses the most recent quarter; no data uses the statewide average.</dd></div><div class="rule"><dt>Rate changes</dt><dd>Quarterly.</dd></div><div class="rule"><dt>Case-mix average</dt><dd>Facility weighted average Medicaid CMI (day-weighted) divided by the statewide simple average Medicaid CMI, applied to a common healthcare starting price.</dd></div><div class="rule"><dt>State MDS reviews</dt><dd>Yes. The Department conducts MDS reviews; errors that change the CMI lead to retroactive rate adjustment for all affected quarters (default-classified residents excluded). Frequency not stated.</dd></div></dl>
       <h3>What the MDS nurse must know</h3><ol class="points"><li>Check the preliminary roster report before each rate quarter and submit missing assessments or corrections to iQIES before the final rate.</li><li>Only non-PPS assessments with a valid Medicaid number in A0700 count as Medicaid.</li><li>Untimely assessments get a default group, and MDS errors found later are recovered for every affected quarter.</li></ol>
@@ -116,7 +118,7 @@
     </div>
   </footer>
   <script src="/js/site-nav.js" defer></script>
-  <script id="state-data" type="application/json">{"code":"WY","name":"Wyoming","slug":"wyoming","status":"pdpm","statusLabel":"Medicaid uses PDPM","summary":"Wyoming adjusts Medicaid rates each quarter by a day-weighted PDPM nursing case mix, approved in November 2026.","components":"PDPM nursing component (preliminary report lists PDPM Nursing Component classification). CMI version not stated.","snapshot":"2026-12-31","md":["03-31","06-30","09-30","12-31"],"snapKind":"quarter_end","snapNote":"","checks":["Every Medicare 5-day and IPA against the chart, before the ARD closes","Depression, restorative and function items on Medicaid MDS before each quarter closes","Certifications and Triple Check before Medicare claims go out"],"n":36,"urban":6,"wi":0.9353,"wiMin":0.9198,"wiMax":0.9353,"vbp":0.9908,"pd":658.83,"rates":{"pt":88.3,"ot":81.1,"slp":36.44,"nursing":128.99,"nta":97.32,"non_case_mix":123.14},"snapText":"Assessments with an ARD in the quarter that ends that day set a later Medicaid rate.","mcaid":{"dep":["Counts","Depression moves the PDPM nursing group that Wyoming Medicaid pays on."],"iv":["No Medicaid change","Wyoming Medicaid uses the nursing part of PDPM only."],"rest":["Counts","Two or more restorative programs move the nursing group in reduced physical function."]},"ls":0.72}</script>
+  <script id="state-data" type="application/json">{"code":"WY","name":"Wyoming","slug":"wyoming","status":"pdpm","statusLabel":"Medicaid uses PDPM","summary":"Wyoming adjusts Medicaid rates each quarter by a day-weighted PDPM nursing case mix, approved in November 2026.","components":"PDPM nursing component (preliminary report lists PDPM Nursing Component classification). CMI version not stated.","snapshot":"2026-12-31","md":["03-31","06-30","09-30","12-31"],"checked":"2026-12-15","snapKind":"quarter_end","snapNote":"","checks":["Every Medicare 5-day and IPA against the chart, before the ARD closes","Depression, restorative and function items on Medicaid MDS before each quarter closes","Certifications and Triple Check before Medicare claims go out"],"n":36,"urban":6,"wi":0.9353,"wiMin":0.9198,"wiMax":0.9353,"vbp":0.9908,"pd":658.83,"rates":{"pt":88.3,"ot":81.1,"slp":36.44,"nursing":128.99,"nta":97.32,"non_case_mix":123.14},"snapText":"Assessments with an ARD in the quarter that ends that day set a later Medicaid rate.","mcaid":{"dep":["Counts","Depression moves the PDPM nursing group that Wyoming Medicaid pays on."],"iv":["No Medicaid change","Wyoming Medicaid uses the nursing part of PDPM only."],"rest":["Counts","Two or more restorative programs move the nursing group in reduced physical function."]},"ls":0.72}</script>
   <script src="/js/states.js" defer></script>
 </body>
 </html>

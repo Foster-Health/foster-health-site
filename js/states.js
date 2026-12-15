@@ -19,10 +19,19 @@
   function refreshDate(d) {
     if (d.md && d.md.length) d.snapshot = nextDate(d.md);
   }
+  // A state whose rules were checked more than STALE_DAYS ago is shown as being re-checked.
+  // Keep in step with STALE_DAYS in scripts/states/build.py.
+  const STALE_DAYS = 90;
+  const isStale = (d) =>
+    !d.checked || (new Date() - new Date(d.checked + "T00:00:00")) / 86400000 > STALE_DAYS;
   const daysTo = (iso) => Math.max(0, Math.ceil((new Date(iso + "T00:00:00") - new Date()) / 86400000));
 
   function mapPage(data) {
     data.forEach(refreshDate);
+    document.querySelectorAll("#state-table tbody tr").forEach((row) => {
+      const d = data.find((item) => item.code === row.dataset.code);
+      if (d && isStale(d)) row.cells[1].lastChild.textContent = "Re-checking this state";
+    });
     document.querySelectorAll("#state-table tbody tr").forEach((row) => {
       const d = data.find((item) => item.code === row.dataset.code);
       const cell = row.querySelector(".snap-cell");
@@ -110,9 +119,14 @@
       $("card-k").textContent = pinned ? "Selected state" : "Preview · click to open";
       $("card-name").textContent = d.name;
       $("card-dot").className = "sdot s-" + d.status;
-      $("card-status").textContent = d.statusLabel;
+      const stale = isStale(d);
+      $("card-status").textContent = stale ? "Re-checking this state" : d.statusLabel;
       const snap = $("card-snap");
-      if (d.snapshot) {
+      if (stale) {
+        snap.innerHTML =
+          '<p class="snap-k">Next date that moves the Medicaid rate</p>' +
+          `<p>We are re-checking ${d.name}'s Medicaid rules. Open the brief for the sources.</p>`;
+      } else if (d.snapshot) {
         const days = daysTo(d.snapshot);
         snap.innerHTML =
           '<p class="snap-k">Next date that moves the Medicaid rate</p>' +
@@ -200,6 +214,10 @@
   }
 
   function statePage(d) {
+    if (isStale(d)) {
+      document.querySelectorAll(".stale-hide").forEach((el) => (el.hidden = true));
+      document.getElementById("stale-note").hidden = false;
+    }
     refreshDate(d);
     const when = document.getElementById("snap-when");
     if (when && d.snapshot) when.textContent = fmtDate(d.snapshot);

@@ -43,13 +43,15 @@
       <div>
         <p class="chip s-transitioning"><span class="sdot s-transitioning"></span>Moving Medicaid to PDPM</p>
         <h1>Minnesota</h1>
-        <p class="st-lede">Minnesota is phasing each Medicaid resident&#x27;s rate onto the PDPM nursing classification.</p>
+        <p class="st-lede stale-hide">Minnesota is phasing each Medicaid resident&#x27;s rate onto the PDPM nursing classification.</p>
       </div>
       <p class="checked">Checked Dec 15, 2026 · <a href="#sources">4 sources</a></p>
     </section>
 
+    <p class="stale-note" id="stale-note" hidden>We are re-checking Minnesota's Medicaid rules. We last checked them on Dec 15, 2026, more than 90 days ago, so we hide the rule details until we confirm them with the state's documents.</p>
+
     <section class="snap-band" aria-labelledby="snap-h">
-      <div>
+      <div class="stale-hide">
         <p class="st-eyebrow" id="snap-h">Next date that moves your Medicaid rate</p>
         <p class="snap-none">No single date. Each new assessment changes that resident&#x27;s Medicaid rate when it takes effect.</p>
       </div>
@@ -78,12 +80,12 @@
       <div class="worth-row">
         <div class="worth-box"><p class="worth-k">Medicare, per day</p><p class="worth-v" id="w-day">—</p><p class="worth-s" id="w-day-s"></p></div>
         <div class="worth-box"><p class="worth-k">Medicare, 30-day stay</p><p class="worth-v" id="w-stay">—</p><p class="worth-s" id="w-stay-s"></p></div>
-        <div class="worth-box worth-mcaid"><p class="worth-k">Minnesota Medicaid</p><p class="worth-m" id="w-mcaid">—</p><p class="worth-s" id="w-mcaid-s"></p></div>
+        <div class="worth-box worth-mcaid stale-hide"><p class="worth-k">Minnesota Medicaid</p><p class="worth-m" id="w-mcaid">—</p><p class="worth-s" id="w-mcaid-s"></p></div>
       </div>
       <p class="worth-how" id="w-how"></p>
     </section>
 
-    <section class="rules" aria-labelledby="rules-h">
+    <section class="rules stale-hide" aria-labelledby="rules-h">
       <h2 id="rules-h">How Minnesota turns the MDS into a Medicaid rate</h2>
       <dl class="rule-grid"><div class="rule"><dt>Which MDS counts</dt><dd>OBRA assessments: admission (by day 14), annual, significant change and quarterly, plus significant corrections and modifications. A facility may instead elect a DDF default (CMI 1.0) for all stays under 14 days.</dd></div><div class="rule"><dt>Snapshot</dt><dd>None (resident-specific). Classification effective on the admission day for admission assessments, on the ARD for significant change assessments, and on the first day of the month after the ARD for annual and quarterly assessments.</dd></div><div class="rule"><dt>Late or missing MDS</dt><dd>An assessment not completed or submitted within 7 days of the schedule gets class AAA, the lowest rate for the facility, from the admission day or due date until the first of the month after submission. Short stays without an admission assessment get CMI 1.0 (DDF) under the annual election.</dd></div><div class="rule"><dt>Rate changes</dt><dd>Resident class changes with each assessment; facility rates are set each January 1 rate year; blend percentages change each January 1 through 2028.</dd></div><div class="rule"><dt>Case-mix average</dt><dd>Resident-specific classification and rate (each resident&#x27;s class weight), with a facility-level phase-in adjustment computed from the medical assistance (MA) facility average case mix index under RUG-IV and PDPM.</dd></div><div class="rule"><dt>State MDS reviews</dt><dd>Yes. MDH runs desk and on-site audits (may be unannounced), normally annual (every two years if two successive audits show 5% or less change). Stratified sample of 15% (minimum 10 assessments), expanded at more than 20% change; at 35% or more MDH may audit all assessments. Special audit triggers include late submissions and atypical coding. Incorrect classes are changed. Facilities and residents may request reconsideration within 30 days; MDH decides within 15 business days.</dd></div></dl>
       <h3>What the MDS nurse must know</h3><ol class="points"><li>Quarterly and annual assessments change the rate on the first of the next month; significant change assessments change it on the ARD, so time SCSAs carefully.</li><li>A late assessment (more than 7 days past due) pays at AAA, the facility&#x27;s lowest rate, until the first of the month after submission.</li><li>Minnesota uses hierarchical PDPM nursing classification; the depression split (PHQ) and GG function score drive the group within each category.</li></ol>
@@ -116,7 +118,7 @@
     </div>
   </footer>
   <script src="/js/site-nav.js" defer></script>
-  <script id="state-data" type="application/json">{"code":"MN","name":"Minnesota","slug":"minnesota","status":"transitioning","statusLabel":"Moving Medicaid to PDPM","summary":"Minnesota is phasing each Medicaid resident's rate onto the PDPM nursing classification.","components":"PDPM nursing component only, 25 groups, hierarchical classification (first qualifying group), plus penalty class AAA (0.62) and default class DDF (1.00). CMIs in the SPA: ES3 3.84 down to PA1 0.62 (these match the CMS nursing CMIs used since FY2023).","snapshot":null,"md":[],"snapKind":"per_resident","snapNote":"","checks":["Every Medicare 5-day and IPA against the chart, before the ARD closes","Depression, restorative and function items on every Medicaid MDS, since each one sets that resident's rate","Certifications and Triple Check before Medicare claims go out"],"n":336,"urban":196,"wi":0.9587,"wiMin":0.8038,"wiMax":1.1596,"vbp":0.9975,"pd":679.65,"rates":{"pt":77.45,"ot":72.1,"slp":28.92,"nursing":135.01,"nta":101.86,"non_case_mix":120.9},"snapText":"No single date. Each new assessment changes that resident's Medicaid rate when it takes effect.","mcaid":{"dep":["Counts","Depression moves the PDPM nursing group that Minnesota Medicaid pays on."],"iv":["No Medicaid change","Minnesota Medicaid uses the nursing part of PDPM only."],"rest":["Counts","Two or more restorative programs move the nursing group in reduced physical function."]},"ls":0.72}</script>
+  <script id="state-data" type="application/json">{"code":"MN","name":"Minnesota","slug":"minnesota","status":"transitioning","statusLabel":"Moving Medicaid to PDPM","summary":"Minnesota is phasing each Medicaid resident's rate onto the PDPM nursing classification.","components":"PDPM nursing component only, 25 groups, hierarchical classification (first qualifying group), plus penalty class AAA (0.62) and default class DDF (1.00). CMIs in the SPA: ES3 3.84 down to PA1 0.62 (these match the CMS nursing CMIs used since FY2023).","snapshot":null,"md":[],"checked":"2026-12-15","snapKind":"per_resident","snapNote":"","checks":["Every Medicare 5-day and IPA against the chart, before the ARD closes","Depression, restorative and function items on every Medicaid MDS, since each one sets that resident's rate","Certifications and Triple Check before Medicare claims go out"],"n":336,"urban":196,"wi":0.9587,"wiMin":0.8038,"wiMax":1.1596,"vbp":0.9975,"pd":679.65,"rates":{"pt":77.45,"ot":72.1,"slp":28.92,"nursing":135.01,"nta":101.86,"non_case_mix":120.9},"snapText":"No single date. Each new assessment changes that resident's Medicaid rate when it takes effect.","mcaid":{"dep":["Counts","Depression moves the PDPM nursing group that Minnesota Medicaid pays on."],"iv":["No Medicaid change","Minnesota Medicaid uses the nursing part of PDPM only."],"rest":["Counts","Two or more restorative programs move the nursing group in reduced physical function."]},"ls":0.72}</script>
   <script src="/js/states.js" defer></script>
 </body>
 </html>

@@ -43,13 +43,15 @@
       <div>
         <p class="chip s-pdpm"><span class="sdot s-pdpm"></span>Medicaid uses PDPM</p>
         <h1>Massachusetts</h1>
-        <p class="st-lede">MassHealth pays each resident a nursing rate by PDPM nursing group, under a 25-row payment table.</p>
+        <p class="st-lede stale-hide">MassHealth pays each resident a nursing rate by PDPM nursing group, under a 25-row payment table.</p>
       </div>
       <p class="checked">Checked Dec 15, 2026 · <a href="#sources">4 sources</a></p>
     </section>
 
+    <p class="stale-note" id="stale-note" hidden>We are re-checking Massachusetts's Medicaid rules. We last checked them on Dec 15, 2026, more than 90 days ago, so we hide the rule details until we confirm them with the state's documents.</p>
+
     <section class="snap-band" aria-labelledby="snap-h">
-      <div>
+      <div class="stale-hide">
         <p class="st-eyebrow" id="snap-h">Next date that moves your Medicaid rate</p>
         <p class="snap-none">No single date. Each new assessment changes that resident&#x27;s Medicaid rate when it takes effect.</p>
       </div>
@@ -78,12 +80,12 @@
       <div class="worth-row">
         <div class="worth-box"><p class="worth-k">Medicare, per day</p><p class="worth-v" id="w-day">—</p><p class="worth-s" id="w-day-s"></p></div>
         <div class="worth-box"><p class="worth-k">Medicare, 30-day stay</p><p class="worth-v" id="w-stay">—</p><p class="worth-s" id="w-stay-s"></p></div>
-        <div class="worth-box worth-mcaid"><p class="worth-k">Massachusetts Medicaid</p><p class="worth-m" id="w-mcaid">—</p><p class="worth-s" id="w-mcaid-s"></p></div>
+        <div class="worth-box worth-mcaid stale-hide"><p class="worth-k">Massachusetts Medicaid</p><p class="worth-m" id="w-mcaid">—</p><p class="worth-s" id="w-mcaid-s"></p></div>
       </div>
       <p class="worth-how" id="w-how"></p>
     </section>
 
-    <section class="rules" aria-labelledby="rules-h">
+    <section class="rules stale-hide" aria-labelledby="rules-h">
       <h2 id="rules-h">How Massachusetts turns the MDS into a Medicaid rate</h2>
       <dl class="rule-grid"><div class="rule"><dt>Which MDS counts</dt><dd>OBRA MDS 3.0 assessments per MassHealth bulletins (admission, quarterly, annual, significant change per Bulletin 181 excerpt). Entry tracking (01) and death-in-facility (12) do not affect payment. MDS must carry MassHealth provider ID and member ID. Full timetable not verified.</dd></div><div class="rule"><dt>Snapshot</dt><dd>None; payment follows the member&#x27;s current MDS category.</dd></div><div class="rule"><dt>Rate changes</dt><dd>Payment table set by regulation each rate year (October 1); a member&#x27;s category changes with each new assessment.</dd></div><div class="rule"><dt>Case-mix average</dt><dd>Resident-specific. The daily nursing standard payment follows the member&#x27;s PDPM nursing category; a flat operating standard payment ($127.26 from 10/1/2025) and other parts are added. Facility average PDPM nursing case mix (CY2024) is used only for the Nursing Standard Payment Adjustment for pediatric and High Medicaid (75%+) facilities.</dd></div><div class="rule"><dt>State MDS reviews</dt><dd>Bulletin 198 excerpt says facilities are audited twice a year at the same time as the MDS audit under Bulletin 197. Method and penalties not verified.</dd></div></dl>
       <h3>What the MDS nurse must know</h3><ol class="points"><li>Each resident&#x27;s PDPM nursing group sets that resident&#x27;s MassHealth daily nursing payment, so each new assessment can change payment.</li><li>Put the MassHealth provider ID and member ID on the MDS; records without them need a modification before they count.</li><li>Check the weekly MDS Submission Success and Error reports.</li></ol>
@@ -116,7 +118,7 @@
     </div>
   </footer>
   <script src="/js/site-nav.js" defer></script>
-  <script id="state-data" type="application/json">{"code":"MA","name":"Massachusetts","slug":"massachusetts","status":"pdpm","statusLabel":"Medicaid uses PDPM","summary":"MassHealth pays each resident a nursing rate by PDPM nursing group, under a 25-row payment table.","components":"PDPM nursing component only. 25 PDPM nursing HIPPS groups (A=ES3 to Y=PA1) each with a fixed nursing standard payment; table lists PDPM nursing CMI '(2024)' values from ES3 3.84 to PA1 0.62.","snapshot":null,"md":[],"snapKind":"per_resident","snapNote":"","checks":["Every Medicare 5-day and IPA against the chart, before the ARD closes","Depression, restorative and function items on every Medicaid MDS, since each one sets that resident's rate","Certifications and Triple Check before Medicare claims go out"],"n":341,"urban":336,"wi":1.1058,"wiMin":0.9603,"wiMax":1.2284,"vbp":0.9882,"pd":699.27,"rates":{"pt":77.45,"ot":72.1,"slp":28.92,"nursing":135.01,"nta":101.86,"non_case_mix":120.9},"snapText":"No single date. Each new assessment changes that resident's Medicaid rate when it takes effect.","mcaid":{"dep":["Counts","Depression moves the PDPM nursing group that Massachusetts Medicaid pays on."],"iv":["No Medicaid change","Massachusetts Medicaid uses the nursing part of PDPM only."],"rest":["Counts","Two or more restorative programs move the nursing group in reduced physical function."]},"ls":0.72}</script>
+  <script id="state-data" type="application/json">{"code":"MA","name":"Massachusetts","slug":"massachusetts","status":"pdpm","statusLabel":"Medicaid uses PDPM","summary":"MassHealth pays each resident a nursing rate by PDPM nursing group, under a 25-row payment table.","components":"PDPM nursing component only. 25 PDPM nursing HIPPS groups (A=ES3 to Y=PA1) each with a fixed nursing standard payment; table lists PDPM nursing CMI '(2024)' values from ES3 3.84 to PA1 0.62.","snapshot":null,"md":[],"checked":"2026-12-15","snapKind":"per_resident","snapNote":"","checks":["Every Medicare 5-day and IPA against the chart, before the ARD closes","Depression, restorative and function items on every Medicaid MDS, since each one sets that resident's rate","Certifications and Triple Check before Medicare claims go out"],"n":341,"urban":336,"wi":1.1058,"wiMin":0.9603,"wiMax":1.2284,"vbp":0.9882,"pd":699.27,"rates":{"pt":77.45,"ot":72.1,"slp":28.92,"nursing":135.01,"nta":101.86,"non_case_mix":120.9},"snapText":"No single date. Each new assessment changes that resident's Medicaid rate when it takes effect.","mcaid":{"dep":["Counts","Depression moves the PDPM nursing group that Massachusetts Medicaid pays on."],"iv":["No Medicaid change","Massachusetts Medicaid uses the nursing part of PDPM only."],"rest":["Counts","Two or more restorative programs move the nursing group in reduced physical function."]},"ls":0.72}</script>
   <script src="/js/states.js" defer></script>
 </body>
 </html>

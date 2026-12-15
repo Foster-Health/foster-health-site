@@ -43,13 +43,15 @@
       <div>
         <p class="chip s-pdpm"><span class="sdot s-pdpm"></span>Medicaid uses PDPM</p>
         <h1>Connecticut</h1>
-        <p class="st-lede">Connecticut moved its Medicaid case-mix index to the PDPM nursing component on July 1, 2026, with a phase-in through 2029.</p>
+        <p class="st-lede stale-hide">Connecticut moved its Medicaid case-mix index to the PDPM nursing component on July 1, 2026, with a phase-in through 2029.</p>
       </div>
       <p class="checked">Checked Dec 15, 2026 · <a href="#sources">4 sources</a></p>
     </section>
 
+    <p class="stale-note" id="stale-note" hidden>We are re-checking Connecticut's Medicaid rules. We last checked them on Dec 15, 2026, more than 90 days ago, so we hide the rule details until we confirm them with the state's documents.</p>
+
     <section class="snap-band" aria-labelledby="snap-h">
-      <div>
+      <div class="stale-hide">
         <p class="st-eyebrow" id="snap-h">Next date that moves your Medicaid rate</p>
         <p class="snap-days"><span id="snap-days">—</span> <span class="snap-unit">days</span></p><p class="snap-date"><span id="snap-when">Dec 31, 2026</span>. Assessments with an ARD in the quarter that ends that day set a later Medicaid rate. Each quarter sets the rate one quarter later.</p>
       </div>
@@ -78,12 +80,12 @@
       <div class="worth-row">
         <div class="worth-box"><p class="worth-k">Medicare, per day</p><p class="worth-v" id="w-day">—</p><p class="worth-s" id="w-day-s"></p></div>
         <div class="worth-box"><p class="worth-k">Medicare, 30-day stay</p><p class="worth-v" id="w-stay">—</p><p class="worth-s" id="w-stay-s"></p></div>
-        <div class="worth-box worth-mcaid"><p class="worth-k">Connecticut Medicaid</p><p class="worth-m" id="w-mcaid">—</p><p class="worth-s" id="w-mcaid-s"></p></div>
+        <div class="worth-box worth-mcaid stale-hide"><p class="worth-k">Connecticut Medicaid</p><p class="worth-m" id="w-mcaid">—</p><p class="worth-s" id="w-mcaid-s"></p></div>
       </div>
       <p class="worth-how" id="w-how"></p>
     </section>
 
-    <section class="rules" aria-labelledby="rules-h">
+    <section class="rules stale-hide" aria-labelledby="rules-h">
       <h2 id="rules-h">How Connecticut turns the MDS into a Medicaid rate</h2>
       <dl class="rule-grid"><div class="rule"><dt>Snapshot</dt><dd>Quarterly MDS periods with a one-quarter lag (for example, data through 9/30/2025 set the 1/1/2026 rate). Time-weighted roster; no single picture date confirmed for PDPM.</dd></div><div class="rule"><dt>Rate changes</dt><dd>Quarterly Medicaid CMI updates. CMI frozen for the 4/1/2026 rate period during the switch.</dd></div><div class="rule"><dt>Case-mix average</dt><dd>Facility-level. A quarterly Medicaid CMI adjusts the direct care component. A days-weighted total facility (all-payer) CMI over the cost report period (cost year 2024 rebase) normalizes direct care cost. A statewide case-mix neutrality factor applies when statewide Medicaid CMI growth exceeds the SFY limit (0.75% SFY2027, 1.50% SFY2028, 2.25% SFY2029). CT uses a time-weighted CMI resident roster.</dd></div><div class="rule"><dt>State MDS reviews</dt><dd>Myers and Stauffer RN case-mix reviews against CT Supportive Documentation Requirements: at least annual per facility, more at state discretion; reviewer asks for documentation for items that would lower the CMI; process changed Mar 15, 2024. DSS says SDRs will be updated for PDPM. No financial penalty found in sources read.</dd></div></dl>
       <h3>What the MDS nurse must know</h3><ol class="points"><li>Only the PDPM nursing component sets the CT Medicaid CMI. Therapy, SLP and NTA coding do not change the Medicaid rate.</li><li>Complete the PDPM items (for example I0020B and J2100) on every OBRA assessment so a nursing group can be calculated.</li><li>Keep documentation that meets the CT SDRs. The MSLC reviewer asks for proof of items that raise the CMI, and SDRs are being updated for PDPM.</li></ol>
@@ -116,7 +118,7 @@
     </div>
   </footer>
   <script src="/js/site-nav.js" defer></script>
-  <script id="state-data" type="application/json">{"code":"CT","name":"Connecticut","slug":"connecticut","status":"pdpm","statusLabel":"Medicaid uses PDPM","summary":"Connecticut moved its Medicaid case-mix index to the PDPM nursing component on July 1, 2026, with a phase-in through 2029.","components":"PDPM nursing component only, using the October 2025 federal (CMS) PDPM nursing component weights. The same weights replace both RUG-IV 48-grouper CMIs (Medicaid CMI and all-payer normalizing CMI).","snapshot":"2026-12-31","md":["03-31","06-30","09-30","12-31"],"snapKind":"quarter_end","snapNote":"Each quarter sets the rate one quarter later.","checks":["Every Medicare 5-day and IPA against the chart, before the ARD closes","Depression, restorative and function items on Medicaid MDS before each quarter closes","Certifications and Triple Check before Medicare claims go out"],"n":190,"urban":173,"wi":1.0625,"wiMin":0.9423,"wiMax":1.1376,"vbp":0.9909,"pd":686.04,"rates":{"pt":77.45,"ot":72.1,"slp":28.92,"nursing":135.01,"nta":101.86,"non_case_mix":120.9},"snapText":"Assessments with an ARD in the quarter that ends that day set a later Medicaid rate. Each quarter sets the rate one quarter later.","mcaid":{"dep":["Counts","Depression moves the PDPM nursing group that Connecticut Medicaid pays on."],"iv":["No Medicaid change","Connecticut Medicaid uses the nursing part of PDPM only."],"rest":["Counts","Two or more restorative programs move the nursing group in reduced physical function."]},"ls":0.72}</script>
+  <script id="state-data" type="application/json">{"code":"CT","name":"Connecticut","slug":"connecticut","status":"pdpm","statusLabel":"Medicaid uses PDPM","summary":"Connecticut moved its Medicaid case-mix index to the PDPM nursing component on July 1, 2026, with a phase-in through 2029.","components":"PDPM nursing component only, using the October 2025 federal (CMS) PDPM nursing component weights. The same weights replace both RUG-IV 48-grouper CMIs (Medicaid CMI and all-payer normalizing CMI).","snapshot":"2026-12-31","md":["03-31","06-30","09-30","12-31"],"checked":"2026-12-15","snapKind":"quarter_end","snapNote":"Each quarter sets the rate one quarter later.","checks":["Every Medicare 5-day and IPA against the chart, before the ARD closes","Depression, restorative and function items on Medicaid MDS before each quarter closes","Certifications and Triple Check before Medicare claims go out"],"n":190,"urban":173,"wi":1.0625,"wiMin":0.9423,"wiMax":1.1376,"vbp":0.9909,"pd":686.04,"rates":{"pt":77.45,"ot":72.1,"slp":28.92,"nursing":135.01,"nta":101.86,"non_case_mix":120.9},"snapText":"Assessments with an ARD in the quarter that ends that day set a later Medicaid rate. Each quarter sets the rate one quarter later.","mcaid":{"dep":["Counts","Depression moves the PDPM nursing group that Connecticut Medicaid pays on."],"iv":["No Medicaid change","Connecticut Medicaid uses the nursing part of PDPM only."],"rest":["Counts","Two or more restorative programs move the nursing group in reduced physical function."]},"ls":0.72}</script>
   <script src="/js/states.js" defer></script>
 </body>
 </html>

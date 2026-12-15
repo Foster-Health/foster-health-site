@@ -43,13 +43,15 @@
       <div>
         <p class="chip s-pdpm"><span class="sdot s-pdpm"></span>Medicaid uses PDPM</p>
         <h1>Rhode Island</h1>
-        <p class="st-lede">Rhode Island pays each Medicaid day by the PDPM nursing letter of the HIPPS code on the MDS.</p>
+        <p class="st-lede stale-hide">Rhode Island pays each Medicaid day by the PDPM nursing letter of the HIPPS code on the MDS.</p>
       </div>
       <p class="checked">Checked Dec 15, 2026 · <a href="#sources">3 sources</a></p>
     </section>
 
+    <p class="stale-note" id="stale-note" hidden>We are re-checking Rhode Island's Medicaid rules. We last checked them on Dec 15, 2026, more than 90 days ago, so we hide the rule details until we confirm them with the state's documents.</p>
+
     <section class="snap-band" aria-labelledby="snap-h">
-      <div>
+      <div class="stale-hide">
         <p class="st-eyebrow" id="snap-h">Next date that moves your Medicaid rate</p>
         <p class="snap-none">No single date. Each new assessment changes that resident&#x27;s Medicaid rate when it takes effect.</p>
       </div>
@@ -78,12 +80,12 @@
       <div class="worth-row">
         <div class="worth-box"><p class="worth-k">Medicare, per day</p><p class="worth-v" id="w-day">—</p><p class="worth-s" id="w-day-s"></p></div>
         <div class="worth-box"><p class="worth-k">Medicare, 30-day stay</p><p class="worth-v" id="w-stay">—</p><p class="worth-s" id="w-stay-s"></p></div>
-        <div class="worth-box worth-mcaid"><p class="worth-k">Rhode Island Medicaid</p><p class="worth-m" id="w-mcaid">—</p><p class="worth-s" id="w-mcaid-s"></p></div>
+        <div class="worth-box worth-mcaid stale-hide"><p class="worth-k">Rhode Island Medicaid</p><p class="worth-m" id="w-mcaid">—</p><p class="worth-s" id="w-mcaid-s"></p></div>
       </div>
       <p class="worth-how" id="w-how"></p>
     </section>
 
-    <section class="rules" aria-labelledby="rules-h">
+    <section class="rules stale-hide" aria-labelledby="rules-h">
       <h2 id="rules-h">How Rhode Island turns the MDS into a Medicaid rate</h2>
       <dl class="rule-grid"><div class="rule"><dt>Which MDS counts</dt><dd>All MDS records sent by CMS through RIDOH: comprehensive, quarterly, PPS, IPA, PPS discharge (NPE), discharge (ND), entry tracking (NT). The ARD starts each record&#x27;s date span; the prior record ends the day before.</dd></div><div class="rule"><dt>Snapshot</dt><dd>None. If a claim month has more than one code, MMIS uses the code on file on the 15th of the month.</dd></div><div class="rule"><dt>Late or missing MDS</dt><dd>A record with no PDPM code loads as base weight &#x27;ZZZZ&#x27;; any ZZZZ day in the claim span pays the whole claim at ZZZZ. A claim day with no PDPM record suspends 30 days, then denies.</dd></div><div class="rule"><dt>Rate changes</dt><dd>Per claim, from the MDS on file; weights and rates supplied by EOHHS.</dd></div><div class="rule"><dt>Case-mix average</dt><dd>Resident-specific: each Medicaid day priced at the PDPM nursing weight of the resident&#x27;s MDS record on file in MMIS.</dd></div></dl>
       <h3>What the MDS nurse must know</h3><ol class="points"><li>Put the resident SSN and date of birth on every MDS (Section X for corrections); otherwise MMIS will not load it and the claim suspends, then denies.</li><li>Z0100A drives payment. A blank HIPPS code on any record pays the whole claim at the ZZZZ base rate.</li><li>Submit separate entry and discharge records, and send corrections or inactivations on a different day from the record they fix.</li></ol>
@@ -116,7 +118,7 @@
     </div>
   </footer>
   <script src="/js/site-nav.js" defer></script>
-  <script id="state-data" type="application/json">{"code":"RI","name":"Rhode Island","slug":"rhode-island","status":"pdpm","statusLabel":"Medicaid uses PDPM","summary":"Rhode Island pays each Medicaid day by the PDPM nursing letter of the HIPPS code on the MDS.","components":"PDPM nursing component only: the 3rd character of the provider-calculated HIPPS code (Z0100A) on the MDS. The state does not regroup. Weights set by RI EOHHS (values not verified).","snapshot":null,"md":[],"snapKind":"per_resident","snapNote":"","checks":["Every Medicare 5-day and IPA against the chart, before the ARD closes","Depression, restorative and function items on every Medicaid MDS, since each one sets that resident's rate","Certifications and Triple Check before Medicare claims go out"],"n":71,"urban":71,"wi":1.016,"wiMin":1.016,"wiMax":1.016,"vbp":0.9938,"pd":662.56,"rates":{"pt":77.45,"ot":72.1,"slp":28.92,"nursing":135.01,"nta":101.86,"non_case_mix":120.9},"snapText":"No single date. Each new assessment changes that resident's Medicaid rate when it takes effect.","mcaid":{"dep":["Counts","Depression moves the PDPM nursing group that Rhode Island Medicaid pays on."],"iv":["No Medicaid change","Rhode Island Medicaid uses the nursing part of PDPM only."],"rest":["Counts","Two or more restorative programs move the nursing group in reduced physical function."]},"ls":0.72}</script>
+  <script id="state-data" type="application/json">{"code":"RI","name":"Rhode Island","slug":"rhode-island","status":"pdpm","statusLabel":"Medicaid uses PDPM","summary":"Rhode Island pays each Medicaid day by the PDPM nursing letter of the HIPPS code on the MDS.","components":"PDPM nursing component only: the 3rd character of the provider-calculated HIPPS code (Z0100A) on the MDS. The state does not regroup. Weights set by RI EOHHS (values not verified).","snapshot":null,"md":[],"checked":"2026-12-15","snapKind":"per_resident","snapNote":"","checks":["Every Medicare 5-day and IPA against the chart, before the ARD closes","Depression, restorative and function items on every Medicaid MDS, since each one sets that resident's rate","Certifications and Triple Check before Medicare claims go out"],"n":71,"urban":71,"wi":1.016,"wiMin":1.016,"wiMax":1.016,"vbp":0.9938,"pd":662.56,"rates":{"pt":77.45,"ot":72.1,"slp":28.92,"nursing":135.01,"nta":101.86,"non_case_mix":120.9},"snapText":"No single date. Each new assessment changes that resident's Medicaid rate when it takes effect.","mcaid":{"dep":["Counts","Depression moves the PDPM nursing group that Rhode Island Medicaid pays on."],"iv":["No Medicaid change","Rhode Island Medicaid uses the nursing part of PDPM only."],"rest":["Counts","Two or more restorative programs move the nursing group in reduced physical function."]},"ls":0.72}</script>
   <script src="/js/states.js" defer></script>
 </body>
 </html>

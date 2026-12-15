@@ -43,13 +43,15 @@
       <div>
         <p class="chip s-no_case_mix"><span class="sdot s-no_case_mix"></span>No Medicaid case mix</p>
         <h1>Michigan</h1>
-        <p class="st-lede">Michigan pays a facility-specific Medicaid rate from cost reports, with no MDS case mix.</p>
+        <p class="st-lede stale-hide">Michigan pays a facility-specific Medicaid rate from cost reports, with no MDS case mix.</p>
       </div>
       <p class="checked">Checked Dec 15, 2026 · <a href="#sources">2 sources</a></p>
     </section>
 
+    <p class="stale-note" id="stale-note" hidden>We are re-checking Michigan's Medicaid rules. We last checked them on Dec 15, 2026, more than 90 days ago, so we hide the rule details until we confirm them with the state's documents.</p>
+
     <section class="snap-band" aria-labelledby="snap-h">
-      <div>
+      <div class="stale-hide">
         <p class="st-eyebrow" id="snap-h">Next date that moves your Medicaid rate</p>
         <p class="snap-none">None. The Medicaid rate here does not move with the MDS.</p>
       </div>
@@ -78,12 +80,12 @@
       <div class="worth-row">
         <div class="worth-box"><p class="worth-k">Medicare, per day</p><p class="worth-v" id="w-day">—</p><p class="worth-s" id="w-day-s"></p></div>
         <div class="worth-box"><p class="worth-k">Medicare, 30-day stay</p><p class="worth-v" id="w-stay">—</p><p class="worth-s" id="w-stay-s"></p></div>
-        <div class="worth-box worth-mcaid"><p class="worth-k">Michigan Medicaid</p><p class="worth-m" id="w-mcaid">—</p><p class="worth-s" id="w-mcaid-s"></p></div>
+        <div class="worth-box worth-mcaid stale-hide"><p class="worth-k">Michigan Medicaid</p><p class="worth-m" id="w-mcaid">—</p><p class="worth-s" id="w-mcaid-s"></p></div>
       </div>
       <p class="worth-how" id="w-how"></p>
     </section>
 
-    <section class="rules" aria-labelledby="rules-h">
+    <section class="rules stale-hide" aria-labelledby="rules-h">
       <h2 id="rules-h">How Michigan turns the MDS into a Medicaid rate</h2>
       <dl class="rule-grid"><div class="rule"><dt>Rate changes</dt><dd>Annual, from facility cost reports, with cost settlement.</dd></div><div class="rule"><dt>State MDS reviews</dt><dd>No Medicaid case-mix MDS audits apply, because rates are not case-mix adjusted.</dd></div></dl>
       <h3>What the MDS nurse must know</h3><ol class="points"><li>MDS coding does not change the standard Michigan Medicaid NF per diem; it still drives Medicare, Medicare Advantage and quality measures.</li><li>A Michigan bulletin defines PDPM for setting &#x27;Class VII&#x27; facility rates; check whether your facility is in that class.</li></ol>
@@ -116,7 +118,7 @@
     </div>
   </footer>
   <script src="/js/site-nav.js" defer></script>
-  <script id="state-data" type="application/json">{"code":"MI","name":"Michigan","slug":"michigan","status":"no_case_mix","statusLabel":"No Medicaid case mix","summary":"Michigan pays a facility-specific Medicaid rate from cost reports, with no MDS case mix.","components":"None for standard nursing facilities. Facility-specific per diem from annual Medicaid cost reports (variable and plant cost components with limits, plus add-ons).","snapshot":null,"md":[],"snapKind":"none","snapNote":"","checks":["Every Medicare 5-day and IPA against the chart, before the ARD closes","Certifications and Triple Check before Medicare claims go out","Diagnosis queries to providers, answered by text or email"],"n":422,"urban":313,"wi":0.8675,"wiMin":0.8198,"wiMax":0.9885,"vbp":0.9902,"pd":595.91,"rates":{"pt":77.45,"ot":72.1,"slp":28.92,"nursing":135.01,"nta":101.86,"non_case_mix":120.9},"snapText":"None. The Medicaid rate here does not move with the MDS.","mcaid":{"dep":["No Medicaid change","Michigan Medicaid does not move with the MDS."],"iv":["No Medicaid change","Michigan Medicaid does not move with the MDS."],"rest":["No Medicaid change","Michigan Medicaid does not move with the MDS."]},"ls":0.72}</script>
+  <script id="state-data" type="application/json">{"code":"MI","name":"Michigan","slug":"michigan","status":"no_case_mix","statusLabel":"No Medicaid case mix","summary":"Michigan pays a facility-specific Medicaid rate from cost reports, with no MDS case mix.","components":"None for standard nursing facilities. Facility-specific per diem from annual Medicaid cost reports (variable and plant cost components with limits, plus add-ons).","snapshot":null,"md":[],"checked":"2026-12-15","snapKind":"none","snapNote":"","checks":["Every Medicare 5-day and IPA against the chart, before the ARD closes","Certifications and Triple Check before Medicare claims go out","Diagnosis queries to providers, answered by text or email"],"n":422,"urban":313,"wi":0.8675,"wiMin":0.8198,"wiMax":0.9885,"vbp":0.9902,"pd":595.91,"rates":{"pt":77.45,"ot":72.1,"slp":28.92,"nursing":135.01,"nta":101.86,"non_case_mix":120.9},"snapText":"None. The Medicaid rate here does not move with the MDS.","mcaid":{"dep":["No Medicaid change","Michigan Medicaid does not move with the MDS."],"iv":["No Medicaid change","Michigan Medicaid does not move with the MDS."],"rest":["No Medicaid change","Michigan Medicaid does not move with the MDS."]},"ls":0.72}</script>
   <script src="/js/states.js" defer></script>
 </body>
 </html>

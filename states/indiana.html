@@ -43,13 +43,15 @@
       <div>
         <p class="chip s-transitioning"><span class="sdot s-transitioning"></span>Moving Medicaid to PDPM</p>
         <h1>Indiana</h1>
-        <p class="st-lede">Indiana still pays on a RUG-IV score from the last OSA data. PDPM manuals took effect in 2026, and the first PDPM-paid rates are expected July 1, 2027.</p>
+        <p class="st-lede stale-hide">Indiana still pays on a RUG-IV score from the last OSA data. PDPM manuals took effect in 2026, and the first PDPM-paid rates are expected July 1, 2027.</p>
       </div>
       <p class="checked">Checked Dec 15, 2026 · <a href="#sources">5 sources</a></p>
     </section>
 
+    <p class="stale-note" id="stale-note" hidden>We are re-checking Indiana's Medicaid rules. We last checked them on Dec 15, 2026, more than 90 days ago, so we hide the rule details until we confirm them with the state's documents.</p>
+
     <section class="snap-band" aria-labelledby="snap-h">
-      <div>
+      <div class="stale-hide">
         <p class="st-eyebrow" id="snap-h">Next date that moves your Medicaid rate</p>
         <p class="snap-none">Date not confirmed yet.</p>
       </div>
@@ -78,12 +80,12 @@
       <div class="worth-row">
         <div class="worth-box"><p class="worth-k">Medicare, per day</p><p class="worth-v" id="w-day">—</p><p class="worth-s" id="w-day-s"></p></div>
         <div class="worth-box"><p class="worth-k">Medicare, 30-day stay</p><p class="worth-v" id="w-stay">—</p><p class="worth-s" id="w-stay-s"></p></div>
-        <div class="worth-box worth-mcaid"><p class="worth-k">Indiana Medicaid</p><p class="worth-m" id="w-mcaid">—</p><p class="worth-s" id="w-mcaid-s"></p></div>
+        <div class="worth-box worth-mcaid stale-hide"><p class="worth-k">Indiana Medicaid</p><p class="worth-m" id="w-mcaid">—</p><p class="worth-s" id="w-mcaid-s"></p></div>
       </div>
       <p class="worth-how" id="w-how"></p>
     </section>
 
-    <section class="rules" aria-labelledby="rules-h">
+    <section class="rules stale-hide" aria-labelledby="rules-h">
       <h2 id="rules-h">How Indiana turns the MDS into a Medicaid rate</h2>
       <dl class="rule-grid"><div class="rule"><dt>Which MDS counts</dt><dd>Through the roster period ending 2025-08-31: the OSA completed with the same ARD as each federally required MDS. Under the planned PDPM design, IPAs would be valid (consultant report).</dd></div><div class="rule"><dt>Snapshot</dt><dd>Time-weighted (days-based) rosters, not a single picture date. Since July 1, 2024 the direct care component is adjusted biannually. MDS review periods are March 1 - August 31 and September 1 - end of February.</dd></div><div class="rule"><dt>Late or missing MDS</dt><dd>Delinquent MDS assessments receive the delinquent classification defined in the MDS and Case Mix Index Supportive Documentation Manual (Myers and Stauffer). The current value of that class was not confirmed.</dd></div><div class="rule"><dt>Rate changes</dt><dd>Biannual case-mix adjustment since 2024-07-01 (quarterly before). Reported for SFY 2027: one Medicaid CMI from MDS data 2024-09-01 to 2025-08-31 applies to both the 2026-07-01 and 2027-01-01 rate periods.</dd></div><div class="rule"><dt>Case-mix average</dt><dd>Facility-average CMI for Medicaid residents (all-resident average if no Medicaid residents), from Time-Weighted CMI Resident Roster reports. The all-resident CMI normalizes direct care costs.</dd></div><div class="rule"><dt>State MDS reviews</dt><dd>Yes. Myers and Stauffer performs periodic MDS reviews for all residents of Medicaid-certified NFs regardless of payer. Unsupported items are revised to the highest supported functioning level and the Medicaid CMI is recalculated. For rates before 2024-06-30, more than 20% unsupported assessments triggered an administrative component cut of 15%/20%/30%/50% for the 1st/2nd/3rd/4th+ consecutive review. From 2024-07-01, the CMI change is applied prospectively (review period Mar-Aug -&gt; July 1 rate; Sep-Feb -&gt; January 1 rate). Facilities have 15 calendar days to respond after the summary letter; reconsideration under 405 IAC 1-14.7.</dd></div></dl>
       <h3>What the MDS nurse must know</h3><ol class="points"><li>The OSA is gone (not required for ARDs from 2025-09-15). Keep completing I0020, J2100 and O0400D on every MDS, as the state bulletin requires.</li><li>Check the preliminary PDPM rosters on the Indiana MDS Web Portal now; they show how residents will classify before PDPM is used for payment.</li><li>MDS reviews cover all payers; documentation must support each coded item or the CMI is lowered.</li></ol>
@@ -116,7 +118,7 @@
     </div>
   </footer>
   <script src="/js/site-nav.js" defer></script>
-  <script id="state-data" type="application/json">{"code":"IN","name":"Indiana","slug":"indiana","status":"transitioning","statusLabel":"Moving Medicaid to PDPM","summary":"Indiana still pays on a RUG-IV score from the last OSA data. PDPM manuals took effect in 2026, and the first PDPM-paid rates are expected July 1, 2027.","components":"Current rates: RUG-IV-based Medicaid CMI calculated from the Optional State Assessment (OSA). PDPM nursing component is the reported target design (Medicare nursing CMIs in effect 2023-10-01, no low-needs group, IPAs valid) - consultant report, not confirmed in a primary source.","snapshot":null,"md":[],"snapKind":"unknown","snapNote":"","checks":["Every Medicare 5-day and IPA against the chart, before the ARD closes","The MDS items Indiana Medicaid scores, on the assessments that count","Certifications and Triple Check before Medicare claims go out"],"n":507,"urban":337,"wi":0.9327,"wiMin":0.8606,"wiMax":1.0717,"vbp":0.9889,"pd":627.47,"rates":{"pt":77.45,"ot":72.1,"slp":28.92,"nursing":135.01,"nta":101.86,"non_case_mix":120.9},"snapText":"Date not confirmed yet.","mcaid":{"dep":["See the rules below","How much this moves the Medicaid rate depends on the groups and weights Indiana uses."],"iv":["See the rules below","How much this moves the Medicaid rate depends on the groups and weights Indiana uses."],"rest":["See the rules below","How much this moves the Medicaid rate depends on the groups and weights Indiana uses."]},"ls":0.72}</script>
+  <script id="state-data" type="application/json">{"code":"IN","name":"Indiana","slug":"indiana","status":"transitioning","statusLabel":"Moving Medicaid to PDPM","summary":"Indiana still pays on a RUG-IV score from the last OSA data. PDPM manuals took effect in 2026, and the first PDPM-paid rates are expected July 1, 2027.","components":"Current rates: RUG-IV-based Medicaid CMI calculated from the Optional State Assessment (OSA). PDPM nursing component is the reported target design (Medicare nursing CMIs in effect 2023-10-01, no low-needs group, IPAs valid) - consultant report, not confirmed in a primary source.","snapshot":null,"md":[],"checked":"2026-12-15","snapKind":"unknown","snapNote":"","checks":["Every Medicare 5-day and IPA against the chart, before the ARD closes","The MDS items Indiana Medicaid scores, on the assessments that count","Certifications and Triple Check before Medicare claims go out"],"n":507,"urban":337,"wi":0.9327,"wiMin":0.8606,"wiMax":1.0717,"vbp":0.9889,"pd":627.47,"rates":{"pt":77.45,"ot":72.1,"slp":28.92,"nursing":135.01,"nta":101.86,"non_case_mix":120.9},"snapText":"Date not confirmed yet.","mcaid":{"dep":["See the rules below","How much this moves the Medicaid rate depends on the groups and weights Indiana uses."],"iv":["See the rules below","How much this moves the Medicaid rate depends on the groups and weights Indiana uses."],"rest":["See the rules below","How much this moves the Medicaid rate depends on the groups and weights Indiana uses."]},"ls":0.72}</script>
   <script src="/js/states.js" defer></script>
 </body>
 </html>

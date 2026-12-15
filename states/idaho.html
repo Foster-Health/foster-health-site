@@ -43,13 +43,15 @@
       <div>
         <p class="chip s-pdpm"><span class="sdot s-pdpm"></span>Medicaid uses PDPM</p>
         <h1>Idaho</h1>
-        <p class="st-lede">Idaho sets a quarterly Medicaid case-mix index from residents on the first day of each quarter, moving from RUG-III to PDPM.</p>
+        <p class="st-lede stale-hide">Idaho sets a quarterly Medicaid case-mix index from residents on the first day of each quarter, moving from RUG-III to PDPM.</p>
       </div>
       <p class="checked">Checked Dec 15, 2026 · <a href="#sources">6 sources</a></p>
     </section>
 
+    <p class="stale-note" id="stale-note" hidden>We are re-checking Idaho's Medicaid rules. We last checked them on Dec 15, 2026, more than 90 days ago, so we hide the rule details until we confirm them with the state's documents.</p>
+
     <section class="snap-band" aria-labelledby="snap-h">
-      <div>
+      <div class="stale-hide">
         <p class="st-eyebrow" id="snap-h">Next date that moves your Medicaid rate</p>
         <p class="snap-days"><span id="snap-days">—</span> <span class="snap-unit">days</span></p><p class="snap-date"><span id="snap-when">Jan 1, 2027</span>. The MDS on file that day sets the Medicaid rate. It sets the next quarter&#x27;s rate.</p>
       </div>
@@ -78,12 +80,12 @@
       <div class="worth-row">
         <div class="worth-box"><p class="worth-k">Medicare, per day</p><p class="worth-v" id="w-day">—</p><p class="worth-s" id="w-day-s"></p></div>
         <div class="worth-box"><p class="worth-k">Medicare, 30-day stay</p><p class="worth-v" id="w-stay">—</p><p class="worth-s" id="w-stay-s"></p></div>
-        <div class="worth-box worth-mcaid"><p class="worth-k">Idaho Medicaid</p><p class="worth-m" id="w-mcaid">—</p><p class="worth-s" id="w-mcaid-s"></p></div>
+        <div class="worth-box worth-mcaid stale-hide"><p class="worth-k">Idaho Medicaid</p><p class="worth-m" id="w-mcaid">—</p><p class="worth-s" id="w-mcaid-s"></p></div>
       </div>
       <p class="worth-how" id="w-how"></p>
     </section>
 
-    <section class="rules" aria-labelledby="rules-h">
+    <section class="rules stale-hide" aria-labelledby="rules-h">
       <h2 id="rules-h">How Idaho turns the MDS into a Medicaid rate</h2>
       <dl class="rule-grid"><div class="rule"><dt>Which MDS counts</dt><dd>Most recent assessment for each Medicaid resident in the facility on the picture date; Medicaid status from MDS data.</dd></div><div class="rule"><dt>Snapshot</dt><dd>First day of the first month of each quarter (Jan 1, Apr 1, Jul 1, Oct 1); that quarter&#x27;s picture date sets the next quarter&#x27;s rate (e.g., April 1 sets July 1).</dd></div><div class="rule"><dt>Late or missing MDS</dt><dd>A default classification exists for incomplete or inconsistent MDS data (rule text); the default group is not specified in sources read.</dd></div><div class="rule"><dt>Rate changes</dt><dd>Rebased annually July 1; Medicaid CMI adjustment quarterly.</dd></div><div class="rule"><dt>Case-mix average</dt><dd>Medicaid CMI (average weight of Medicaid residents on the picture date) adjusts direct care; facility-wide CMI (all residents, four quarters of the cost report period) normalizes direct care cost.</dd></div><div class="rule"><dt>State MDS reviews</dt><dd>Department may retroactively adjust a rate for incorrect information and calculate an overpayment (excluding default-classified residents). Review frequency and penalties not found.</dd></div></dl>
       <h3>What the MDS nurse must know</h3><ol class="points"><li>Only Medicaid residents present on the first day of the quarter count, using their most recent assessment, so keep assessments current before each picture date.</li><li>Medicaid status comes from the MDS; wrong Medicaid identifiers lead the Department to adjust the CMI and reset the rate.</li><li>Respond in writing when the Department sends rate-setting data for review, or it may use other data.</li></ol>
@@ -116,7 +118,7 @@
     </div>
   </footer>
   <script src="/js/site-nav.js" defer></script>
-  <script id="state-data" type="application/json">{"code":"ID","name":"Idaho","slug":"idaho","status":"pdpm","statusLabel":"Medicaid uses PDPM","summary":"Idaho sets a quarterly Medicaid case-mix index from residents on the first day of each quarter, moving from RUG-III to PDPM.","components":"Not confirmed in a primary source. Secondary source: PDPM nursing and NTA components only.","snapshot":"2027-01-01","md":["01-01","04-01","07-01","10-01"],"snapKind":"picture","snapNote":"It sets the next quarter's rate.","checks":["Every Medicare 5-day and IPA against the chart, before the ARD closes","The MDS items Idaho Medicaid scores, on the assessments that count","Certifications and Triple Check before Medicare claims go out"],"n":80,"urban":51,"wi":0.8964,"wiMin":0.6974,"wiMax":0.9628,"vbp":0.997,"pd":608.41,"rates":{"pt":77.45,"ot":72.1,"slp":28.92,"nursing":135.01,"nta":101.86,"non_case_mix":120.9},"snapText":"The MDS on file that day sets the Medicaid rate. It sets the next quarter's rate.","mcaid":{"dep":["See the rules below","How much this moves the Medicaid rate depends on the groups and weights Idaho uses."],"iv":["See the rules below","How much this moves the Medicaid rate depends on the groups and weights Idaho uses."],"rest":["See the rules below","How much this moves the Medicaid rate depends on the groups and weights Idaho uses."]},"ls":0.72}</script>
+  <script id="state-data" type="application/json">{"code":"ID","name":"Idaho","slug":"idaho","status":"pdpm","statusLabel":"Medicaid uses PDPM","summary":"Idaho sets a quarterly Medicaid case-mix index from residents on the first day of each quarter, moving from RUG-III to PDPM.","components":"Not confirmed in a primary source. Secondary source: PDPM nursing and NTA components only.","snapshot":"2027-01-01","md":["01-01","04-01","07-01","10-01"],"checked":"2026-12-15","snapKind":"picture","snapNote":"It sets the next quarter's rate.","checks":["Every Medicare 5-day and IPA against the chart, before the ARD closes","The MDS items Idaho Medicaid scores, on the assessments that count","Certifications and Triple Check before Medicare claims go out"],"n":80,"urban":51,"wi":0.8964,"wiMin":0.6974,"wiMax":0.9628,"vbp":0.997,"pd":608.41,"rates":{"pt":77.45,"ot":72.1,"slp":28.92,"nursing":135.01,"nta":101.86,"non_case_mix":120.9},"snapText":"The MDS on file that day sets the Medicaid rate. It sets the next quarter's rate.","mcaid":{"dep":["See the rules below","How much this moves the Medicaid rate depends on the groups and weights Idaho uses."],"iv":["See the rules below","How much this moves the Medicaid rate depends on the groups and weights Idaho uses."],"rest":["See the rules below","How much this moves the Medicaid rate depends on the groups and weights Idaho uses."]},"ls":0.72}</script>
   <script src="/js/states.js" defer></script>
 </body>
 </html>

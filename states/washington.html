@@ -43,13 +43,15 @@
       <div>
         <p class="chip s-pdpm"><span class="sdot s-pdpm"></span>Medicaid uses PDPM</p>
         <h1>Washington</h1>
-        <p class="st-lede">Washington adjusts the Medicaid direct care rate twice a year by a day-weighted PDPM nursing case mix.</p>
+        <p class="st-lede stale-hide">Washington adjusts the Medicaid direct care rate twice a year by a day-weighted PDPM nursing case mix.</p>
       </div>
       <p class="checked">Checked Dec 15, 2026 · <a href="#sources">6 sources</a></p>
     </section>
 
+    <p class="stale-note" id="stale-note" hidden>We are re-checking Washington's Medicaid rules. We last checked them on Dec 15, 2026, more than 90 days ago, so we hide the rule details until we confirm them with the state's documents.</p>
+
     <section class="snap-band" aria-labelledby="snap-h">
-      <div>
+      <div class="stale-hide">
         <p class="st-eyebrow" id="snap-h">Next date that moves your Medicaid rate</p>
         <p class="snap-days"><span id="snap-days">—</span> <span class="snap-unit">days</span></p><p class="snap-date"><span id="snap-when">Dec 31, 2026</span>. Assessments with an ARD in the quarter that ends that day set a later Medicaid rate. Data closes one month after the quarter ends.</p>
       </div>
@@ -78,12 +80,12 @@
       <div class="worth-row">
         <div class="worth-box"><p class="worth-k">Medicare, per day</p><p class="worth-v" id="w-day">—</p><p class="worth-s" id="w-day-s"></p></div>
         <div class="worth-box"><p class="worth-k">Medicare, 30-day stay</p><p class="worth-v" id="w-stay">—</p><p class="worth-s" id="w-stay-s"></p></div>
-        <div class="worth-box worth-mcaid"><p class="worth-k">Washington Medicaid</p><p class="worth-m" id="w-mcaid">—</p><p class="worth-s" id="w-mcaid-s"></p></div>
+        <div class="worth-box worth-mcaid stale-hide"><p class="worth-k">Washington Medicaid</p><p class="worth-m" id="w-mcaid">—</p><p class="worth-s" id="w-mcaid-s"></p></div>
       </div>
       <p class="worth-how" id="w-how"></p>
     </section>
 
-    <section class="rules" aria-labelledby="rules-h">
+    <section class="rules stale-hide" aria-labelledby="rules-h">
       <h2 id="rules-h">How Washington turns the MDS into a Medicaid rate</h2>
       <dl class="rule-grid"><div class="rule"><dt>Which MDS counts</dt><dd>MDS assessments completed and transmitted for residents in the facility during each calendar quarter; Medicaid average uses Medicaid residents only; each weight multiplied by days in the group.</dd></div><div class="rule"><dt>Snapshot</dt><dd>No single picture date. Quarterly day-weighted CMIs (Jan-Mar, Apr-Jun, Jul-Sep, Oct-Dec); data cut-off one month and one day after quarter end; July 1, 2025 rate used the &#x27;1 Semiannual 2025 Case Mix Report&#x27;.</dd></div><div class="rule"><dt>Late or missing MDS</dt><dd>WAC 388-96-738 (last amended 2015): death or acute transfer before initial assessment = group HD2; other discharge before initial assessment or untimely assessment = default BC1; all counted as Medicaid. These are RUG-era codes; a 2024 preproposal (WSR 24-14-072) to update them for PDPM was found, but no adopted change.</dd></div><div class="rule"><dt>Rate changes</dt><dd>Direct care rate updated semiannually (July 1 and January 1) from quarterly CMIs; annual July 1 rate letter.</dd></div><div class="rule"><dt>Case-mix average</dt><dd>Medicaid average CMI (day-weighted, default cases included) updates the direct care rate semiannually; facility average CMI (defaults excluded) sets cost per case mix unit in rebasing (RCW 74.46.501).</dd></div><div class="rule"><dt>State MDS reviews</dt><dd>Yes. DSHS Case Mix Accuracy Review (CMAR) RN team does periodic on-site MDS reviews (WAC 388-96-905). Error = correction that changes the PDPM nursing component; facility error rate calculated and published; facility must correct data and the rate can change up or down. Decision letter within 5 working days of exit conference; appeal within 10 calendar days.</dd></div></dl>
       <h3>What the MDS nurse must know</h3><ol class="points"><li>Only the PDPM nursing component drives the Washington Medicaid rate, so nursing CMG items (GG function, depression PHQ, clinical categories, restorative) matter most.</li><li>Late or missing assessments fall to default groups (BC1, or HD2 for death/acute transfer before the initial assessment), so submit on time.</li><li>CMAR counts an error when a correction changes the nursing component; the facility must correct the MDS and the rate may change.</li></ol>
@@ -116,7 +118,7 @@
     </div>
   </footer>
   <script src="/js/site-nav.js" defer></script>
-  <script id="state-data" type="application/json">{"code":"WA","name":"Washington","slug":"washington","status":"pdpm","statusLabel":"Medicaid uses PDPM","summary":"Washington adjusts the Medicaid direct care rate twice a year by a day-weighted PDPM nursing case mix.","components":"PDPM nursing component only (nursing CMG from the HIPPS code). CMI version or state normalization not stated in sources read.","snapshot":"2026-12-31","md":["03-31","06-30","09-30","12-31"],"snapKind":"quarter_end","snapNote":"Data closes one month after the quarter ends.","checks":["Every Medicare 5-day and IPA against the chart, before the ARD closes","Depression, restorative and function items on Medicaid MDS before each quarter closes","Certifications and Triple Check before Medicare claims go out"],"n":193,"urban":167,"wi":1.1574,"wiMin":0.8964,"wiMax":1.2493,"vbp":0.9951,"pd":750.13,"rates":{"pt":77.45,"ot":72.1,"slp":28.92,"nursing":135.01,"nta":101.86,"non_case_mix":120.9},"snapText":"Assessments with an ARD in the quarter that ends that day set a later Medicaid rate. Data closes one month after the quarter ends.","mcaid":{"dep":["Counts","Depression moves the PDPM nursing group that Washington Medicaid pays on."],"iv":["No Medicaid change","Washington Medicaid uses the nursing part of PDPM only."],"rest":["Counts","Two or more restorative programs move the nursing group in reduced physical function."]},"ls":0.72}</script>
+  <script id="state-data" type="application/json">{"code":"WA","name":"Washington","slug":"washington","status":"pdpm","statusLabel":"Medicaid uses PDPM","summary":"Washington adjusts the Medicaid direct care rate twice a year by a day-weighted PDPM nursing case mix.","components":"PDPM nursing component only (nursing CMG from the HIPPS code). CMI version or state normalization not stated in sources read.","snapshot":"2026-12-31","md":["03-31","06-30","09-30","12-31"],"checked":"2026-12-15","snapKind":"quarter_end","snapNote":"Data closes one month after the quarter ends.","checks":["Every Medicare 5-day and IPA against the chart, before the ARD closes","Depression, restorative and function items on Medicaid MDS before each quarter closes","Certifications and Triple Check before Medicare claims go out"],"n":193,"urban":167,"wi":1.1574,"wiMin":0.8964,"wiMax":1.2493,"vbp":0.9951,"pd":750.13,"rates":{"pt":77.45,"ot":72.1,"slp":28.92,"nursing":135.01,"nta":101.86,"non_case_mix":120.9},"snapText":"Assessments with an ARD in the quarter that ends that day set a later Medicaid rate. Data closes one month after the quarter ends.","mcaid":{"dep":["Counts","Depression moves the PDPM nursing group that Washington Medicaid pays on."],"iv":["No Medicaid change","Washington Medicaid uses the nursing part of PDPM only."],"rest":["Counts","Two or more restorative programs move the nursing group in reduced physical function."]},"ls":0.72}</script>
   <script src="/js/states.js" defer></script>
 </body>
 </html>

@@ -22,3 +22,25 @@
 3. Run `npm test`.
 
 The next rate date rolls forward in the browser, so the pages do not go stale when a date passes. The rules themselves change: check the states with scheduled changes each quarter.
+
+## Keep the pages current
+
+Three checks keep the state rules from going out of date.
+
+- **Weekly watcher.** `.github/workflows/states-watch.yml` runs `watch.js` every Monday at 13:00 UTC. You can also start it from the Actions tab. It reads every source in `rules.json` and compares it with the copy from the last run. The copies are kept on the `states-watch-data` branch. The watcher opens or updates one GitHub issue (label `states-watch`) for each state that has one of these:
+  - a source that changed (with the changed lines for web pages)
+  - a source that moved or was removed
+  - a key date in the timeline that has passed since `checked_on`
+  - a check that is due (75 days) or late (90 days)
+
+  Sources that the watcher cannot read go to one issue: "sources to read by hand". The issues are assigned to Pranav, so GitHub emails him.
+- **Summary email.** When there is something to check, the watcher also sends one email through Resend. Add two repository secrets in GitHub (Settings > Secrets and variables > Actions): `RESEND_API_KEY` and `STATES_WATCH_TO` (one or more addresses, separated by commas). Without them, the watcher only opens issues.
+- **90-day limit.** A state's rules expire 90 days after `checked_on`. The state page then shows a "re-checking" notice and hides the rules, the map card shows "Re-checking this state", and `npm test` fails until the state is checked again.
+
+When you check a state, update its facts and `checked_on` in `rules.json` (or in the research JSON, then run the merge), rebuild, and close the issue after the change is live.
+
+To run the watcher on your computer without opening issues:
+
+```bash
+node scripts/states/watch.js --state-dir .states-watch --dry-run
+```

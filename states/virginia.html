@@ -43,13 +43,15 @@
       <div>
         <p class="chip s-pdpm"><span class="sdot s-pdpm"></span>Medicaid uses PDPM</p>
         <h1>Virginia</h1>
-        <p class="st-lede">Virginia pays each Medicaid claim by the resident&#x27;s PDPM code, using all five components, since October 1, 2025.</p>
+        <p class="st-lede stale-hide">Virginia pays each Medicaid claim by the resident&#x27;s PDPM code, using all five components, since October 1, 2025.</p>
       </div>
       <p class="checked">Checked Dec 15, 2026 · <a href="#sources">4 sources</a></p>
     </section>
 
+    <p class="stale-note" id="stale-note" hidden>We are re-checking Virginia's Medicaid rules. We last checked them on Dec 15, 2026, more than 90 days ago, so we hide the rule details until we confirm them with the state's documents.</p>
+
     <section class="snap-band" aria-labelledby="snap-h">
-      <div>
+      <div class="stale-hide">
         <p class="st-eyebrow" id="snap-h">Next date that moves your Medicaid rate</p>
         <p class="snap-none">No single date. Each new assessment changes that resident&#x27;s Medicaid rate when it takes effect.</p>
       </div>
@@ -78,12 +80,12 @@
       <div class="worth-row">
         <div class="worth-box"><p class="worth-k">Medicare, per day</p><p class="worth-v" id="w-day">—</p><p class="worth-s" id="w-day-s"></p></div>
         <div class="worth-box"><p class="worth-k">Medicare, 30-day stay</p><p class="worth-v" id="w-stay">—</p><p class="worth-s" id="w-stay-s"></p></div>
-        <div class="worth-box worth-mcaid"><p class="worth-k">Virginia Medicaid</p><p class="worth-m" id="w-mcaid">—</p><p class="worth-s" id="w-mcaid-s"></p></div>
+        <div class="worth-box worth-mcaid stale-hide"><p class="worth-k">Virginia Medicaid</p><p class="worth-m" id="w-mcaid">—</p><p class="worth-s" id="w-mcaid-s"></p></div>
       </div>
       <p class="worth-how" id="w-how"></p>
     </section>
 
-    <section class="rules" aria-labelledby="rules-h">
+    <section class="rules stale-hide" aria-labelledby="rules-h">
       <h2 id="rules-h">How Virginia turns the MDS into a Medicaid rate</h2>
       <dl class="rule-grid"><div class="rule"><dt>Which MDS counts</dt><dd>All valid MDS assessment types accepted; Medicaid-primary claims use the most recent OBRA assessment (may be combined with a Medicare assessment); fifth HIPPS character &#x27;6&#x27; for OBRA on Medicaid-primary claims.</dd></div><div class="rule"><dt>Snapshot</dt><dd>For facility average CMI: March 31, June 30, September 30, December 31 (most recent assessment in the quarter). Rates effective 10/1/2025 used MDS records from 7/1/2023 to 6/30/2024.</dd></div><div class="rule"><dt>Late or missing MDS</dt><dd>Late OBRA assessment (e.g. quarterly ARD more than 92 days after last OBRA ARD): bill the default PDPM code from that day until the next OBRA ARD. Discharge before admission assessment: bill default code (FAQ writes &#x27;ZZZZ&#x27;). Unclassifiable assessments get the lowest CMI in the facility average.</dd></div><div class="rule"><dt>Rate changes</dt><dd>Rates updated each July 1 (or as the Appropriation Act directs); rebased every three years. Per-resident PDPM code changes with each new assessment.</dd></div><div class="rule"><dt>Case-mix average</dt><dd>Resident-specific: each claim pays facility direct rate x the resident&#x27;s PDPM weight from the HIPPS code. A facility average Medicaid CMI from quarterly picture dates is used to neutralize costs at rebasing. Crossover claims use weight 1.0.</dd></div></dl>
       <h3>What the MDS nurse must know</h3><ol class="points"><li>All five PDPM components count, so PT/OT function and primary diagnosis, SLP and NTA items on OBRA assessments change Medicaid pay for each resident.</li><li>A late OBRA assessment puts the resident on the default code from the day it was due until the next OBRA ARD.</li><li>Report the ARD with Occurrence Code 50 on the claim; if an MDS correction changes the PDPM code, the claims must be adjusted.</li></ol>
@@ -116,7 +118,7 @@
     </div>
   </footer>
   <script src="/js/site-nav.js" defer></script>
-  <script id="state-data" type="application/json">{"code":"VA","name":"Virginia","slug":"virginia","status":"pdpm","statusLabel":"Medicaid uses PDPM","summary":"Virginia pays each Medicaid claim by the resident's PDPM code, using all five components, since October 1, 2025.","components":"All five PDPM components (PT, OT, SLP, nursing, NTA). Component CMIs are Medicare values as of September 1 before the rebasing date, weighted by Medicare per diem shares. Weights file 'PDPM Weights Effective October 1, 2025' not read.","snapshot":null,"md":[],"snapKind":"per_resident","snapNote":"","checks":["Every Medicare 5-day and IPA against the chart, before the ARD closes","Nursing and NTA items on every Medicaid MDS, since each one sets that resident's rate","Certifications and Triple Check before Medicare claims go out"],"n":289,"urban":215,"wi":0.9025,"wiMin":0.7976,"wiMax":1.0297,"vbp":0.9891,"pd":618.51,"rates":{"pt":77.45,"ot":72.1,"slp":28.92,"nursing":135.01,"nta":101.86,"non_case_mix":120.9},"snapText":"No single date. Each new assessment changes that resident's Medicaid rate when it takes effect.","mcaid":{"dep":["Counts","Depression moves the PDPM nursing group that Virginia Medicaid pays on."],"iv":["Counts","Virginia Medicaid scores NTA points as well as nursing."],"rest":["Counts","Two or more restorative programs move the nursing group in reduced physical function."]},"ls":0.72}</script>
+  <script id="state-data" type="application/json">{"code":"VA","name":"Virginia","slug":"virginia","status":"pdpm","statusLabel":"Medicaid uses PDPM","summary":"Virginia pays each Medicaid claim by the resident's PDPM code, using all five components, since October 1, 2025.","components":"All five PDPM components (PT, OT, SLP, nursing, NTA). Component CMIs are Medicare values as of September 1 before the rebasing date, weighted by Medicare per diem shares. Weights file 'PDPM Weights Effective October 1, 2025' not read.","snapshot":null,"md":[],"checked":"2026-12-15","snapKind":"per_resident","snapNote":"","checks":["Every Medicare 5-day and IPA against the chart, before the ARD closes","Nursing and NTA items on every Medicaid MDS, since each one sets that resident's rate","Certifications and Triple Check before Medicare claims go out"],"n":289,"urban":215,"wi":0.9025,"wiMin":0.7976,"wiMax":1.0297,"vbp":0.9891,"pd":618.51,"rates":{"pt":77.45,"ot":72.1,"slp":28.92,"nursing":135.01,"nta":101.86,"non_case_mix":120.9},"snapText":"No single date. Each new assessment changes that resident's Medicaid rate when it takes effect.","mcaid":{"dep":["Counts","Depression moves the PDPM nursing group that Virginia Medicaid pays on."],"iv":["Counts","Virginia Medicaid scores NTA points as well as nursing."],"rest":["Counts","Two or more restorative programs move the nursing group in reduced physical function."]},"ls":0.72}</script>
   <script src="/js/states.js" defer></script>
 </body>
 </html>

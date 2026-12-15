@@ -43,13 +43,15 @@
       <div>
         <p class="chip s-pdpm"><span class="sdot s-pdpm"></span>Medicaid uses PDPM</p>
         <h1>Kentucky</h1>
-        <p class="st-lede">Kentucky adjusts the Medicaid rate by a time-weighted PDPM nursing case mix each quarter, at 100% since April 1, 2025.</p>
+        <p class="st-lede stale-hide">Kentucky adjusts the Medicaid rate by a time-weighted PDPM nursing case mix each quarter, at 100% since April 1, 2025.</p>
       </div>
       <p class="checked">Checked Dec 15, 2026 · <a href="#sources">2 sources</a></p>
     </section>
 
+    <p class="stale-note" id="stale-note" hidden>We are re-checking Kentucky's Medicaid rules. We last checked them on Dec 15, 2026, more than 90 days ago, so we hide the rule details until we confirm them with the state's documents.</p>
+
     <section class="snap-band" aria-labelledby="snap-h">
-      <div>
+      <div class="stale-hide">
         <p class="st-eyebrow" id="snap-h">Next date that moves your Medicaid rate</p>
         <p class="snap-days"><span id="snap-days">—</span> <span class="snap-unit">days</span></p><p class="snap-date"><span id="snap-when">Dec 31, 2026</span>. Assessments with an ARD in the quarter that ends that day set a later Medicaid rate. Each quarter sets the rate two quarters later.</p>
       </div>
@@ -78,12 +80,12 @@
       <div class="worth-row">
         <div class="worth-box"><p class="worth-k">Medicare, per day</p><p class="worth-v" id="w-day">—</p><p class="worth-s" id="w-day-s"></p></div>
         <div class="worth-box"><p class="worth-k">Medicare, 30-day stay</p><p class="worth-v" id="w-stay">—</p><p class="worth-s" id="w-stay-s"></p></div>
-        <div class="worth-box worth-mcaid"><p class="worth-k">Kentucky Medicaid</p><p class="worth-m" id="w-mcaid">—</p><p class="worth-s" id="w-mcaid-s"></p></div>
+        <div class="worth-box worth-mcaid stale-hide"><p class="worth-k">Kentucky Medicaid</p><p class="worth-m" id="w-mcaid">—</p><p class="worth-s" id="w-mcaid-s"></p></div>
       </div>
       <p class="worth-how" id="w-how"></p>
     </section>
 
-    <section class="rules" aria-labelledby="rules-h">
+    <section class="rules stale-hide" aria-labelledby="rules-h">
       <h2 id="rules-h">How Kentucky turns the MDS into a Medicaid rate</h2>
       <dl class="rule-grid"><div class="rule"><dt>Which MDS counts</dt><dd>MDS item sets transmitted to CMS, extracted on the last day of each calendar quarter; revisions accepted until the last day of the next quarter.</dd></div><div class="rule"><dt>Snapshot</dt><dd>None (time-weighted); extraction on the last day of each calendar quarter; new rate on the first day of the second quarter after extraction.</dd></div><div class="rule"><dt>Rate changes</dt><dd>CMI quarterly; standard price inflated each July 1; rebased July 1, 2024 and at least every four years.</dd></div><div class="rule"><dt>Case-mix average</dt><dd>Medicaid MDS data, time-weighted average over each calendar quarter (days each MDS record is active), applied to the case-mix adjustable portion of the standard price.</dd></div><div class="rule"><dt>State MDS reviews</dt><dd>Yes. Department review of a stratified random sample (greater of 30% of Medicaid residents or 15 assessments). Sanctions per patient day by accuracy: 65-79% $0.50; 40-64% $0.60; under 40% $0.70. CMI recalculated from findings (from 7/1/2025 rates). Suspected alteration referred to OIG. Reconsideration within 10 business days; only documentation given before the exit conference counts.</dd></div></dl>
       <h3>What the MDS nurse must know</h3><ol class="points"><li>Only the PDPM nursing group drives Kentucky Medicaid case mix.</li><li>MDS corrections for a quarter must reach CMS by the last day of the following quarter.</li><li>An unsupported MDS can bring both a per-day sanction and a recalculated (lower) CMI.</li></ol>
@@ -116,7 +118,7 @@
     </div>
   </footer>
   <script src="/js/site-nav.js" defer></script>
-  <script id="state-data" type="application/json">{"code":"KY","name":"Kentucky","slug":"kentucky","status":"pdpm","statusLabel":"Medicaid uses PDPM","summary":"Kentucky adjusts the Medicaid rate by a time-weighted PDPM nursing case mix each quarter, at 100% since April 1, 2025.","components":"PDPM nursing component only. CMI version not stated in the regulation.","snapshot":"2026-12-31","md":["03-31","06-30","09-30","12-31"],"snapKind":"quarter_end","snapNote":"Each quarter sets the rate two quarters later.","checks":["Every Medicare 5-day and IPA against the chart, before the ARD closes","Depression, restorative and function items on Medicaid MDS before each quarter closes","Certifications and Triple Check before Medicare claims go out"],"n":266,"urban":134,"wi":0.8145,"wiMin":0.7901,"wiMax":0.9327,"vbp":0.9846,"pd":596.98,"rates":{"pt":77.45,"ot":72.1,"slp":28.92,"nursing":135.01,"nta":101.86,"non_case_mix":120.9},"snapText":"Assessments with an ARD in the quarter that ends that day set a later Medicaid rate. Each quarter sets the rate two quarters later.","mcaid":{"dep":["Counts","Depression moves the PDPM nursing group that Kentucky Medicaid pays on."],"iv":["No Medicaid change","Kentucky Medicaid uses the nursing part of PDPM only."],"rest":["Counts","Two or more restorative programs move the nursing group in reduced physical function."]},"ls":0.72}</script>
+  <script id="state-data" type="application/json">{"code":"KY","name":"Kentucky","slug":"kentucky","status":"pdpm","statusLabel":"Medicaid uses PDPM","summary":"Kentucky adjusts the Medicaid rate by a time-weighted PDPM nursing case mix each quarter, at 100% since April 1, 2025.","components":"PDPM nursing component only. CMI version not stated in the regulation.","snapshot":"2026-12-31","md":["03-31","06-30","09-30","12-31"],"checked":"2026-12-15","snapKind":"quarter_end","snapNote":"Each quarter sets the rate two quarters later.","checks":["Every Medicare 5-day and IPA against the chart, before the ARD closes","Depression, restorative and function items on Medicaid MDS before each quarter closes","Certifications and Triple Check before Medicare claims go out"],"n":266,"urban":134,"wi":0.8145,"wiMin":0.7901,"wiMax":0.9327,"vbp":0.9846,"pd":596.98,"rates":{"pt":77.45,"ot":72.1,"slp":28.92,"nursing":135.01,"nta":101.86,"non_case_mix":120.9},"snapText":"Assessments with an ARD in the quarter that ends that day set a later Medicaid rate. Each quarter sets the rate two quarters later.","mcaid":{"dep":["Counts","Depression moves the PDPM nursing group that Kentucky Medicaid pays on."],"iv":["No Medicaid change","Kentucky Medicaid uses the nursing part of PDPM only."],"rest":["Counts","Two or more restorative programs move the nursing group in reduced physical function."]},"ls":0.72}</script>
   <script src="/js/states.js" defer></script>
 </body>
 </html>

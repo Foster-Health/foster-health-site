@@ -43,13 +43,15 @@
       <div>
         <p class="chip s-pdpm"><span class="sdot s-pdpm"></span>Medicaid uses PDPM</p>
         <h1>Vermont</h1>
-        <p class="st-lede">Vermont adjusts the Medicaid nursing rate each quarter by the PDPM nursing case mix of Medicaid residents.</p>
+        <p class="st-lede stale-hide">Vermont adjusts the Medicaid nursing rate each quarter by the PDPM nursing case mix of Medicaid residents.</p>
       </div>
       <p class="checked">Checked Dec 15, 2026 · <a href="#sources">2 sources</a></p>
     </section>
 
+    <p class="stale-note" id="stale-note" hidden>We are re-checking Vermont's Medicaid rules. We last checked them on Dec 15, 2026, more than 90 days ago, so we hide the rule details until we confirm them with the state's documents.</p>
+
     <section class="snap-band" aria-labelledby="snap-h">
-      <div>
+      <div class="stale-hide">
         <p class="st-eyebrow" id="snap-h">Next date that moves your Medicaid rate</p>
         <p class="snap-none">Date not confirmed yet.</p>
       </div>
@@ -78,12 +80,12 @@
       <div class="worth-row">
         <div class="worth-box"><p class="worth-k">Medicare, per day</p><p class="worth-v" id="w-day">—</p><p class="worth-s" id="w-day-s"></p></div>
         <div class="worth-box"><p class="worth-k">Medicare, 30-day stay</p><p class="worth-v" id="w-stay">—</p><p class="worth-s" id="w-stay-s"></p></div>
-        <div class="worth-box worth-mcaid"><p class="worth-k">Vermont Medicaid</p><p class="worth-m" id="w-mcaid">—</p><p class="worth-s" id="w-mcaid-s"></p></div>
+        <div class="worth-box worth-mcaid stale-hide"><p class="worth-k">Vermont Medicaid</p><p class="worth-m" id="w-mcaid">—</p><p class="worth-s" id="w-mcaid-s"></p></div>
       </div>
       <p class="worth-how" id="w-how"></p>
     </section>
 
-    <section class="rules" aria-labelledby="rules-h">
+    <section class="rules stale-hide" aria-labelledby="rules-h">
       <h2 id="rules-h">How Vermont turns the MDS into a Medicaid rate</h2>
       <dl class="rule-grid"><div class="rule"><dt>Snapshot</dt><dd>Quarterly certification by DLP; snapshot rule not found.</dd></div><div class="rule"><dt>Rate changes</dt><dd>Quarterly: January 1, April 1, July 1, October 1.</dd></div><div class="rule"><dt>Case-mix average</dt><dd>Facility average. Quarterly average case-mix score of Medicaid residents adjusts the nursing care rate (rate per case-mix point x new average). All-resident average used for base-year nursing cost per case-mix point.</dd></div><div class="rule"><dt>State MDS reviews</dt><dd>Independent contractor PDPM data validation audits (documentation, coding, CMI calculations) with an education period, launching in 2026. Penalties not found.</dd></div></dl>
       <h3>What the MDS nurse must know</h3><ol class="points"><li>Only nursing-component items move the Vermont Medicaid case-mix score.</li><li>The Medicaid average score updates the nursing rate every quarter, so errors show up fast.</li><li>PDPM validation audits start in 2026; document to support each nursing item.</li></ol>
@@ -116,7 +118,7 @@
     </div>
   </footer>
   <script src="/js/site-nav.js" defer></script>
-  <script id="state-data" type="application/json">{"code":"VT","name":"Vermont","slug":"vermont","status":"pdpm","statusLabel":"Medicaid uses PDPM","summary":"Vermont adjusts the Medicaid nursing rate each quarter by the PDPM nursing case mix of Medicaid residents.","components":"PDPM nursing component only ('variant of PDPM'), 25 classes; manual weights match CMS PDPM nursing CMIs (for example HBC1 1.76, PA1 0.62).","snapshot":null,"md":[],"snapKind":"unknown","snapNote":"","checks":["Every Medicare 5-day and IPA against the chart, before the ARD closes","The MDS items Vermont Medicaid scores, on the assessments that count","Certifications and Triple Check before Medicare claims go out"],"n":33,"urban":7,"wi":0.9236,"wiMin":0.9236,"wiMax":1.0486,"vbp":0.9886,"pd":652.76,"rates":{"pt":88.3,"ot":81.1,"slp":36.44,"nursing":128.99,"nta":97.32,"non_case_mix":123.14},"snapText":"Date not confirmed yet.","mcaid":{"dep":["Counts","Depression moves the PDPM nursing group that Vermont Medicaid pays on."],"iv":["No Medicaid change","Vermont Medicaid uses the nursing part of PDPM only."],"rest":["Counts","Two or more restorative programs move the nursing group in reduced physical function."]},"ls":0.72}</script>
+  <script id="state-data" type="application/json">{"code":"VT","name":"Vermont","slug":"vermont","status":"pdpm","statusLabel":"Medicaid uses PDPM","summary":"Vermont adjusts the Medicaid nursing rate each quarter by the PDPM nursing case mix of Medicaid residents.","components":"PDPM nursing component only ('variant of PDPM'), 25 classes; manual weights match CMS PDPM nursing CMIs (for example HBC1 1.76, PA1 0.62).","snapshot":null,"md":[],"checked":"2026-12-15","snapKind":"unknown","snapNote":"","checks":["Every Medicare 5-day and IPA against the chart, before the ARD closes","The MDS items Vermont Medicaid scores, on the assessments that count","Certifications and Triple Check before Medicare claims go out"],"n":33,"urban":7,"wi":0.9236,"wiMin":0.9236,"wiMax":1.0486,"vbp":0.9886,"pd":652.76,"rates":{"pt":88.3,"ot":81.1,"slp":36.44,"nursing":128.99,"nta":97.32,"non_case_mix":123.14},"snapText":"Date not confirmed yet.","mcaid":{"dep":["Counts","Depression moves the PDPM nursing group that Vermont Medicaid pays on."],"iv":["No Medicaid change","Vermont Medicaid uses the nursing part of PDPM only."],"rest":["Counts","Two or more restorative programs move the nursing group in reduced physical function."]},"ls":0.72}</script>
   <script src="/js/states.js" defer></script>
 </body>
 </html>

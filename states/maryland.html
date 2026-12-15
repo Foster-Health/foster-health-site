@@ -43,13 +43,15 @@
       <div>
         <p class="chip s-pdpm"><span class="sdot s-pdpm"></span>Medicaid uses PDPM</p>
         <h1>Maryland</h1>
-        <p class="st-lede">Maryland pays the Medicaid nursing rate on the PDPM nursing component, averaged over each quarter, since July 1, 2025.</p>
+        <p class="st-lede stale-hide">Maryland pays the Medicaid nursing rate on the PDPM nursing component, averaged over each quarter, since July 1, 2025.</p>
       </div>
       <p class="checked">Checked Dec 15, 2026 · <a href="#sources">4 sources</a></p>
     </section>
 
+    <p class="stale-note" id="stale-note" hidden>We are re-checking Maryland's Medicaid rules. We last checked them on Dec 15, 2026, more than 90 days ago, so we hide the rule details until we confirm them with the state's documents.</p>
+
     <section class="snap-band" aria-labelledby="snap-h">
-      <div>
+      <div class="stale-hide">
         <p class="st-eyebrow" id="snap-h">Next date that moves your Medicaid rate</p>
         <p class="snap-days"><span id="snap-days">—</span> <span class="snap-unit">days</span></p><p class="snap-date"><span id="snap-when">Dec 31, 2026</span>. Assessments with an ARD in the quarter that ends that day set a later Medicaid rate.</p>
       </div>
@@ -78,12 +80,12 @@
       <div class="worth-row">
         <div class="worth-box"><p class="worth-k">Medicare, per day</p><p class="worth-v" id="w-day">—</p><p class="worth-s" id="w-day-s"></p></div>
         <div class="worth-box"><p class="worth-k">Medicare, 30-day stay</p><p class="worth-v" id="w-stay">—</p><p class="worth-s" id="w-stay-s"></p></div>
-        <div class="worth-box worth-mcaid"><p class="worth-k">Maryland Medicaid</p><p class="worth-m" id="w-mcaid">—</p><p class="worth-s" id="w-mcaid-s"></p></div>
+        <div class="worth-box worth-mcaid stale-hide"><p class="worth-k">Maryland Medicaid</p><p class="worth-m" id="w-mcaid">—</p><p class="worth-s" id="w-mcaid-s"></p></div>
       </div>
       <p class="worth-how" id="w-how"></p>
     </section>
 
-    <section class="rules" aria-labelledby="rules-h">
+    <section class="rules stale-hide" aria-labelledby="rules-h">
       <h2 id="rules-h">How Maryland turns the MDS into a Medicaid rate</h2>
       <dl class="rule-grid"><div class="rule"><dt>Snapshot</dt><dd>Quarterly, time-weighted roster; no single picture date.</dd></div><div class="rule"><dt>Late or missing MDS</dt><dd>A delinquent MDS gets the lowest CMI in the PDPM system (replaces the RUG &#x27;BC1&#x27; rule).</dd></div><div class="rule"><dt>Rate changes</dt><dd>Quarterly.</dd></div><div class="rule"><dt>Case-mix average</dt><dd>Facility average Medicaid CMI from prior calendar quarters (time-weighted resident roster) adjusts the Nursing Service rate component; a Medicaid CMI equalizer keeps aggregate spending neutral for the October, January and April quarters.</dd></div><div class="rule"><dt>State MDS reviews</dt><dd>Telligen annual audit: sample = greater of 20% of occupied beds or 20 assessments from the 90 days before the request, stratified by PDPM domain; no MDS changes after the request. Negative error rate &gt;20% = corrective action plan and penalty audit about 2 months later on 100% of Medicaid residents (&gt;40% on first sample goes straight to penalty audit). If still &gt;20%: rate cut for two quarters based on the CMI change, facility pays the audit cost, findings sent to OHCQ; repeat about every 6 months until passed. Appeals to the Office of Administrative Hearings.</dd></div></dl>
       <h3>What the MDS nurse must know</h3><ol class="points"><li>Only the PDPM nursing component sets the Maryland Medicaid CMI, using CMS nursing CMIs.</li><li>A delinquent MDS gets the lowest PDPM CMI.</li><li>After Telligen requests records (15th of the prior month), MDS changes are not accepted; a negative error rate above 20% leads to a penalty audit.</li></ol>
@@ -116,7 +118,7 @@
     </div>
   </footer>
   <script src="/js/site-nav.js" defer></script>
-  <script id="state-data" type="application/json">{"code":"MD","name":"Maryland","slug":"maryland","status":"pdpm","statusLabel":"Medicaid uses PDPM","summary":"Maryland pays the Medicaid nursing rate on the PDPM nursing component, averaged over each quarter, since July 1, 2025.","components":"PDPM nursing component only, CMS PDPM nursing CMIs (ES3 3.84 to PA1 0.62) per proposed COMAR 10.09.10.31.","snapshot":"2026-12-31","md":["03-31","06-30","09-30","12-31"],"snapKind":"quarter_end","snapNote":"","checks":["Every Medicare 5-day and IPA against the chart, before the ARD closes","Depression, restorative and function items on Medicaid MDS before each quarter closes","Certifications and Triple Check before Medicare claims go out"],"n":221,"urban":197,"wi":0.9214,"wiMin":0.859,"wiMax":1.0876,"vbp":0.9946,"pd":621.78,"rates":{"pt":77.45,"ot":72.1,"slp":28.92,"nursing":135.01,"nta":101.86,"non_case_mix":120.9},"snapText":"Assessments with an ARD in the quarter that ends that day set a later Medicaid rate.","mcaid":{"dep":["Counts","Depression moves the PDPM nursing group that Maryland Medicaid pays on."],"iv":["No Medicaid change","Maryland Medicaid uses the nursing part of PDPM only."],"rest":["Counts","Two or more restorative programs move the nursing group in reduced physical function."]},"ls":0.72}</script>
+  <script id="state-data" type="application/json">{"code":"MD","name":"Maryland","slug":"maryland","status":"pdpm","statusLabel":"Medicaid uses PDPM","summary":"Maryland pays the Medicaid nursing rate on the PDPM nursing component, averaged over each quarter, since July 1, 2025.","components":"PDPM nursing component only, CMS PDPM nursing CMIs (ES3 3.84 to PA1 0.62) per proposed COMAR 10.09.10.31.","snapshot":"2026-12-31","md":["03-31","06-30","09-30","12-31"],"checked":"2026-12-15","snapKind":"quarter_end","snapNote":"","checks":["Every Medicare 5-day and IPA against the chart, before the ARD closes","Depression, restorative and function items on Medicaid MDS before each quarter closes","Certifications and Triple Check before Medicare claims go out"],"n":221,"urban":197,"wi":0.9214,"wiMin":0.859,"wiMax":1.0876,"vbp":0.9946,"pd":621.78,"rates":{"pt":77.45,"ot":72.1,"slp":28.92,"nursing":135.01,"nta":101.86,"non_case_mix":120.9},"snapText":"Assessments with an ARD in the quarter that ends that day set a later Medicaid rate.","mcaid":{"dep":["Counts","Depression moves the PDPM nursing group that Maryland Medicaid pays on."],"iv":["No Medicaid change","Maryland Medicaid uses the nursing part of PDPM only."],"rest":["Counts","Two or more restorative programs move the nursing group in reduced physical function."]},"ls":0.72}</script>
   <script src="/js/states.js" defer></script>
 </body>
 </html>

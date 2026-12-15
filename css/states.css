@@ -169,3 +169,7 @@ table.data tbody tr:hover td{background:#FAFAF7}
   .snap-band{padding:26px 22px}
   .sp-talk{padding:24px}
 }
+
+/* Shown when a state's rules are older than STALE_DAYS (js/states.js). */
+.stale-note{margin:0 0 28px;padding:16px 20px;border:1px solid #F5C451;border-left-width:4px;border-radius:10px;background:#FFF8E6;color:var(--ink,#0B1116);font-size:15px;line-height:1.5}
+.stale-hide[hidden]{display:none!important}

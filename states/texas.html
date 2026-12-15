@@ -43,13 +43,15 @@
       <div>
         <p class="chip s-pdpm"><span class="sdot s-pdpm"></span>Medicaid uses PDPM</p>
         <h1>Texas</h1>
-        <p class="st-lede">Texas pays each Medicaid resident&#x27;s rate from a Texas version of PDPM, nursing and NTA, since September 1, 2025.</p>
+        <p class="st-lede stale-hide">Texas pays each Medicaid resident&#x27;s rate from a Texas version of PDPM, nursing and NTA, since September 1, 2025.</p>
       </div>
       <p class="checked">Checked Dec 15, 2026 · <a href="#sources">4 sources</a></p>
     </section>
 
+    <p class="stale-note" id="stale-note" hidden>We are re-checking Texas's Medicaid rules. We last checked them on Dec 15, 2026, more than 90 days ago, so we hide the rule details until we confirm them with the state's documents.</p>
+
     <section class="snap-band" aria-labelledby="snap-h">
-      <div>
+      <div class="stale-hide">
         <p class="st-eyebrow" id="snap-h">Next date that moves your Medicaid rate</p>
         <p class="snap-none">No single date. Each new assessment changes that resident&#x27;s Medicaid rate when it takes effect.</p>
       </div>
@@ -78,12 +80,12 @@
       <div class="worth-row">
         <div class="worth-box"><p class="worth-k">Medicare, per day</p><p class="worth-v" id="w-day">—</p><p class="worth-s" id="w-day-s"></p></div>
         <div class="worth-box"><p class="worth-k">Medicare, 30-day stay</p><p class="worth-v" id="w-stay">—</p><p class="worth-s" id="w-stay-s"></p></div>
-        <div class="worth-box worth-mcaid"><p class="worth-k">Texas Medicaid</p><p class="worth-m" id="w-mcaid">—</p><p class="worth-s" id="w-mcaid-s"></p></div>
+        <div class="worth-box worth-mcaid stale-hide"><p class="worth-k">Texas Medicaid</p><p class="worth-m" id="w-mcaid">—</p><p class="worth-s" id="w-mcaid-s"></p></div>
       </div>
       <p class="worth-how" id="w-how"></p>
     </section>
 
-    <section class="rules" aria-labelledby="rules-h">
+    <section class="rules stale-hide" aria-labelledby="rules-h">
       <h2 id="rules-h">How Texas turns the MDS into a Medicaid rate</h2>
       <dl class="rule-grid"><div class="rule"><dt>Which MDS counts</dt><dd>All MDS OBRA assessments from a Medicaid-contracted NF, with the LTCMI section completed for medical necessity and Medicaid payment. Admission assessment effective on entry date (A1600); other OBRA assessments effective on date signed complete (Z0500). PPS-only assessments: not confirmed.</dd></div><div class="rule"><dt>Snapshot</dt><dd>No snapshot; continuous per-resident levels by assessment effective date. Residents moved to PDPM LTC at the first MDS with ARD on or after 2025-09-01 in their normal cycle.</dd></div><div class="rule"><dt>Late or missing MDS</dt><dd>Pre-PDPM late-assessment and effective-date rules unchanged. Z01 = PDPM LTC value from an incomplete MDS. PCE = default level requested through the LTCMI to fill a gap in a resident&#x27;s level record; PCE rates differ for RUG and PDPM LTC.</dd></div><div class="rule"><dt>Rate changes</dt><dd>Per-resident level changes with each new effective assessment; rate amounts set by HHSC rate actions (generally each state fiscal year from September 1).</dd></div><div class="rule"><dt>Case-mix average</dt><dd>Resident-specific: each resident&#x27;s PDPM LTC group sets that resident&#x27;s daily rate (bill codes PD001 and up; level shown on MESAV). Not a facility average.</dd></div><div class="rule"><dt>State MDS reviews</dt><dd>HHS-OIG Surveillance Utilization Review (SUR) does retrospective MDS reviews of paid claims (in 2025 it was reviewing claims paid 4/1/2022-8/31/2022). OIG expects to begin reviewing calendar-2025 PDPM-era MDS in calendar 2027. Penalty/recoupment details for PDPM LTC not confirmed.</dd></div></dl>
       <h3>What the MDS nurse must know</h3><ol class="points"><li>Texas does not use the CMS HIPPS code. The Texas PDPM LTC group comes from the TMHP portal and shows on MESAV; complete the LTCMI section or the MDS is not used for Medicaid payment.</li><li>Only nursing category, NTA score band (0-2, 3-8, 9+) and cognitive impairment change the Texas rate. Accurate NTA conditions and BIMS coding carry most of the acuity money.</li><li>HIV/AIDS cannot be coded on the MDS. Bill the HIV/AIDS PDPM LTC bill code with ICD-10 B20 on the claim to get the enhanced rate.</li></ol>
@@ -116,7 +118,7 @@
     </div>
   </footer>
   <script src="/js/site-nav.js" defer></script>
-  <script id="state-data" type="application/json">{"code":"TX","name":"Texas","slug":"texas","status":"pdpm","statusLabel":"Medicaid uses PDPM","summary":"Texas pays each Medicaid resident's rate from a Texas version of PDPM, nursing and NTA, since September 1, 2025.","components":"Texas-specific PDPM LTC: Nursing (6 groups, one per PDPM nursing category: E, H, L, C, B, P) and NTA (3 groups: score 9+, 3-8, 0-2) are case-mix adjusted; plus a BIMS/cognitive impairment level (adds 5% of the highest CMI-adjusted nursing rate) and an HIV/AIDS enhanced rate (highest NTA rate plus 18% of the nursing rate, billed with ICD-10 B20). Nursing and NTA CMIs are based on CMS Medicare SNF PDPM CMIs from the FY2024 final rule. No PT, OT or SLP components. HHSC does not use the CMS HIPPS code. Other rate components (1 TAC 355.318): Dietary, Operations, Administration, Fixed Capital Assets (non-case-mix).","snapshot":null,"md":[],"snapKind":"per_resident","snapNote":"","checks":["Every Medicare 5-day and IPA against the chart, before the ARD closes","Nursing and NTA items on every Medicaid MDS, since each one sets that resident's rate","Certifications and Triple Check before Medicare claims go out"],"n":1177,"urban":864,"wi":0.8682,"wiMin":0.734,"wiMax":0.9818,"vbp":0.9857,"pd":604.48,"rates":{"pt":77.45,"ot":72.1,"slp":28.92,"nursing":135.01,"nta":101.86,"non_case_mix":120.9},"snapText":"No single date. Each new assessment changes that resident's Medicaid rate when it takes effect.","mcaid":{"dep":["No Medicaid change","Texas's nursing groups have no depression split."],"iv":["Counts","Texas Medicaid scores NTA points as well as nursing."],"rest":["No Medicaid change","Texas's nursing groups have no restorative split."]},"ls":0.72}</script>
+  <script id="state-data" type="application/json">{"code":"TX","name":"Texas","slug":"texas","status":"pdpm","statusLabel":"Medicaid uses PDPM","summary":"Texas pays each Medicaid resident's rate from a Texas version of PDPM, nursing and NTA, since September 1, 2025.","components":"Texas-specific PDPM LTC: Nursing (6 groups, one per PDPM nursing category: E, H, L, C, B, P) and NTA (3 groups: score 9+, 3-8, 0-2) are case-mix adjusted; plus a BIMS/cognitive impairment level (adds 5% of the highest CMI-adjusted nursing rate) and an HIV/AIDS enhanced rate (highest NTA rate plus 18% of the nursing rate, billed with ICD-10 B20). Nursing and NTA CMIs are based on CMS Medicare SNF PDPM CMIs from the FY2024 final rule. No PT, OT or SLP components. HHSC does not use the CMS HIPPS code. Other rate components (1 TAC 355.318): Dietary, Operations, Administration, Fixed Capital Assets (non-case-mix).","snapshot":null,"md":[],"checked":"2026-12-15","snapKind":"per_resident","snapNote":"","checks":["Every Medicare 5-day and IPA against the chart, before the ARD closes","Nursing and NTA items on every Medicaid MDS, since each one sets that resident's rate","Certifications and Triple Check before Medicare claims go out"],"n":1177,"urban":864,"wi":0.8682,"wiMin":0.734,"wiMax":0.9818,"vbp":0.9857,"pd":604.48,"rates":{"pt":77.45,"ot":72.1,"slp":28.92,"nursing":135.01,"nta":101.86,"non_case_mix":120.9},"snapText":"No single date. Each new assessment changes that resident's Medicaid rate when it takes effect.","mcaid":{"dep":["No Medicaid change","Texas's nursing groups have no depression split."],"iv":["Counts","Texas Medicaid scores NTA points as well as nursing."],"rest":["No Medicaid change","Texas's nursing groups have no restorative split."]},"ls":0.72}</script>
   <script src="/js/states.js" defer></script>
 </body>
 </html>

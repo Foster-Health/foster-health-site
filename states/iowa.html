@@ -43,13 +43,15 @@
       <div>
         <p class="chip s-pdpm"><span class="sdot s-pdpm"></span>Medicaid uses PDPM</p>
         <h1>Iowa</h1>
-        <p class="st-lede">Iowa adjusts the Medicaid direct care rate by a day-weighted PDPM nursing case-mix index each quarter.</p>
+        <p class="st-lede stale-hide">Iowa adjusts the Medicaid direct care rate by a day-weighted PDPM nursing case-mix index each quarter.</p>
       </div>
       <p class="checked">Checked Dec 15, 2026 · <a href="#sources">4 sources</a></p>
     </section>
 
+    <p class="stale-note" id="stale-note" hidden>We are re-checking Iowa's Medicaid rules. We last checked them on Dec 15, 2026, more than 90 days ago, so we hide the rule details until we confirm them with the state's documents.</p>
+
     <section class="snap-band" aria-labelledby="snap-h">
-      <div>
+      <div class="stale-hide">
         <p class="st-eyebrow" id="snap-h">Next date that moves your Medicaid rate</p>
         <p class="snap-days"><span id="snap-days">—</span> <span class="snap-unit">days</span></p><p class="snap-date"><span id="snap-when">Dec 31, 2026</span>. Assessments with an ARD in the quarter that ends that day set a later Medicaid rate.</p>
       </div>
@@ -78,12 +80,12 @@
       <div class="worth-row">
         <div class="worth-box"><p class="worth-k">Medicare, per day</p><p class="worth-v" id="w-day">—</p><p class="worth-s" id="w-day-s"></p></div>
         <div class="worth-box"><p class="worth-k">Medicare, 30-day stay</p><p class="worth-v" id="w-stay">—</p><p class="worth-s" id="w-stay-s"></p></div>
-        <div class="worth-box worth-mcaid"><p class="worth-k">Iowa Medicaid</p><p class="worth-m" id="w-mcaid">—</p><p class="worth-s" id="w-mcaid-s"></p></div>
+        <div class="worth-box worth-mcaid stale-hide"><p class="worth-k">Iowa Medicaid</p><p class="worth-m" id="w-mcaid">—</p><p class="worth-s" id="w-mcaid-s"></p></div>
       </div>
       <p class="worth-how" id="w-how"></p>
     </section>
 
-    <section class="rules" aria-labelledby="rules-h">
+    <section class="rules stale-hide" aria-labelledby="rules-h">
       <h2 id="rules-h">How Iowa turns the MDS into a Medicaid rate</h2>
       <dl class="rule-grid"><div class="rule"><dt>Which MDS counts</dt><dd>OBRA admission, quarterly, annual, significant change, significant corrections; PPS 5-day (A0310B=01, counted as Medicare payer); discharge assessments and entry/death tracking records stop or start day counts. IPA (A0310B=08) and PPS discharge (NPE) not used. Medicaid payer requires a non-PPS assessment with a valid Iowa Medicaid ID in A0700.</dd></div><div class="rule"><dt>Snapshot</dt><dd>No single picture date: days counted across each calendar quarter.</dd></div><div class="rule"><dt>Late or missing MDS</dt><dd>Each assessment stays active up to 113 days from its ARD; after that, days count as delinquent ZZ (0.66) until the next ARD or quarter end. Admission ARD more than 14 days after entry: days before the ARD count as ZZ. New stay with only a discharge or death record: nursing group I (1.73) or P (1.34) by discharge status for up to 14 days. Assessments that cannot be classified due to errors are excluded.</dd></div><div class="rule"><dt>Rate changes</dt><dd>Day-weighted CMIs computed quarterly. SPA IA-24-0004 says semiannual case-mix updates stop from 2024-07-01; the HHS rates page posts PDPM rate weights by rate period (July 1, 2025; January 1, 2026; January 1, 2027). Current cadence not fully confirmed.</dd></div><div class="rule"><dt>Case-mix average</dt><dd>Day-weighted CMI: each active assessment&#x27;s CMI x days active in the quarter, divided by total days. Separate Medicaid, Medicare and Other day-weighted averages plus a facility-wide average. The Medicaid day-weighted CMI adjusts the direct care component; the facility-wide day-weighted CMI normalizes cost.</dd></div><div class="rule"><dt>State MDS reviews</dt><dd>Not confirmed. Facilities review preliminary CMI rosters and correct MDS records in iQIES (modification, inactivation, transmission) before the quarterly cutoff; manual roster changes are not accepted. No primary source on Iowa MDS validation audits or penalties was found.</dd></div></dl>
       <h3>What the MDS nurse must know</h3><ol class="points"><li>Check the preliminary day-weighted roster each quarter in IMPA; fix errors in iQIES before the cutoff date on the case mix calendar.</li><li>Enter a valid Iowa Medicaid ID (7 digits + letter) in A0700; an MCO policy number makes the days count as &#x27;Other&#x27;, not Medicaid.</li><li>An assessment more than 113 days old turns into delinquent ZZ days at the lowest CMI; a late admission ARD (over 14 days) also creates ZZ days.</li></ol>
@@ -116,7 +118,7 @@
     </div>
   </footer>
   <script src="/js/site-nav.js" defer></script>
-  <script id="state-data" type="application/json">{"code":"IA","name":"Iowa","slug":"iowa","status":"pdpm","statusLabel":"Medicaid uses PDPM","summary":"Iowa adjusts the Medicaid direct care rate by a day-weighted PDPM nursing case-mix index each quarter.","components":"PDPM nursing component only (25 groups). The SPA says the CMS-published PDPM nursing weights are used. Iowa's 2026 training lists A=4.06 ... Y=0.66 and default ZZ=0.66 (these match the original FY2020 CMS nursing CMIs, before the FY2023 parity recalibration).","snapshot":"2026-12-31","md":["03-31","06-30","09-30","12-31"],"snapKind":"quarter_end","snapNote":"","checks":["Every Medicare 5-day and IPA against the chart, before the ARD closes","Depression, restorative and function items on Medicaid MDS before each quarter closes","Certifications and Triple Check before Medicare claims go out"],"n":387,"urban":161,"wi":0.806,"wiMin":0.7676,"wiMax":1.0489,"vbp":0.9924,"pd":594.69,"rates":{"pt":88.3,"ot":81.1,"slp":36.44,"nursing":128.99,"nta":97.32,"non_case_mix":123.14},"snapText":"Assessments with an ARD in the quarter that ends that day set a later Medicaid rate.","mcaid":{"dep":["Counts","Depression moves the PDPM nursing group that Iowa Medicaid pays on."],"iv":["No Medicaid change","Iowa Medicaid uses the nursing part of PDPM only."],"rest":["Counts","Two or more restorative programs move the nursing group in reduced physical function."]},"ls":0.72}</script>
+  <script id="state-data" type="application/json">{"code":"IA","name":"Iowa","slug":"iowa","status":"pdpm","statusLabel":"Medicaid uses PDPM","summary":"Iowa adjusts the Medicaid direct care rate by a day-weighted PDPM nursing case-mix index each quarter.","components":"PDPM nursing component only (25 groups). The SPA says the CMS-published PDPM nursing weights are used. Iowa's 2026 training lists A=4.06 ... Y=0.66 and default ZZ=0.66 (these match the original FY2020 CMS nursing CMIs, before the FY2023 parity recalibration).","snapshot":"2026-12-31","md":["03-31","06-30","09-30","12-31"],"checked":"2026-12-15","snapKind":"quarter_end","snapNote":"","checks":["Every Medicare 5-day and IPA against the chart, before the ARD closes","Depression, restorative and function items on Medicaid MDS before each quarter closes","Certifications and Triple Check before Medicare claims go out"],"n":387,"urban":161,"wi":0.806,"wiMin":0.7676,"wiMax":1.0489,"vbp":0.9924,"pd":594.69,"rates":{"pt":88.3,"ot":81.1,"slp":36.44,"nursing":128.99,"nta":97.32,"non_case_mix":123.14},"snapText":"Assessments with an ARD in the quarter that ends that day set a later Medicaid rate.","mcaid":{"dep":["Counts","Depression moves the PDPM nursing group that Iowa Medicaid pays on."],"iv":["No Medicaid change","Iowa Medicaid uses the nursing part of PDPM only."],"rest":["Counts","Two or more restorative programs move the nursing group in reduced physical function."]},"ls":0.72}</script>
   <script src="/js/states.js" defer></script>
 </body>
 </html>

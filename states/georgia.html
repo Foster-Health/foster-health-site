@@ -43,13 +43,15 @@
       <div>
         <p class="chip s-pdpm"><span class="sdot s-pdpm"></span>Medicaid uses PDPM</p>
         <h1>Georgia</h1>
-        <p class="st-lede">Georgia pays the Medicaid nursing rate on the PDPM nursing component, from a quarterly snapshot, since July 1, 2024.</p>
+        <p class="st-lede stale-hide">Georgia pays the Medicaid nursing rate on the PDPM nursing component, from a quarterly snapshot, since July 1, 2024.</p>
       </div>
       <p class="checked">Checked Dec 15, 2026 · <a href="#sources">5 sources</a></p>
     </section>
 
+    <p class="stale-note" id="stale-note" hidden>We are re-checking Georgia's Medicaid rules. We last checked them on Dec 15, 2026, more than 90 days ago, so we hide the rule details until we confirm them with the state's documents.</p>
+
     <section class="snap-band" aria-labelledby="snap-h">
-      <div>
+      <div class="stale-hide">
         <p class="st-eyebrow" id="snap-h">Next date that moves your Medicaid rate</p>
         <p class="snap-days"><span id="snap-days">—</span> <span class="snap-unit">days</span></p><p class="snap-date"><span id="snap-when">Dec 31, 2026</span>. The MDS on file that day sets the Medicaid rate. The state picks each resident&#x27;s MDS by completion date, and the quarter sets the rate about one quarter later.</p>
       </div>
@@ -78,12 +80,12 @@
       <div class="worth-row">
         <div class="worth-box"><p class="worth-k">Medicare, per day</p><p class="worth-v" id="w-day">—</p><p class="worth-s" id="w-day-s"></p></div>
         <div class="worth-box"><p class="worth-k">Medicare, 30-day stay</p><p class="worth-v" id="w-stay">—</p><p class="worth-s" id="w-stay-s"></p></div>
-        <div class="worth-box worth-mcaid"><p class="worth-k">Georgia Medicaid</p><p class="worth-m" id="w-mcaid">—</p><p class="worth-s" id="w-mcaid-s"></p></div>
+        <div class="worth-box worth-mcaid stale-hide"><p class="worth-k">Georgia Medicaid</p><p class="worth-m" id="w-mcaid">—</p><p class="worth-s" id="w-mcaid-s"></p></div>
       </div>
       <p class="worth-how" id="w-how"></p>
     </section>
 
-    <section class="rules" aria-labelledby="rules-h">
+    <section class="rules stale-hide" aria-labelledby="rules-h">
       <h2 id="rules-h">How Georgia turns the MDS into a Medicaid rate</h2>
       <dl class="rule-grid"><div class="rule"><dt>Which MDS counts</dt><dd>All MDS assessment types, including IPAs; most current non-discharge assessment with completion date (Z0500B) in the quarter; if the latest is a re-entry after discharge-return-anticipated, look back to the assessment before discharge. Uses CMS-recalculated PDPM value (third character).</dd></div><div class="rule"><dt>Snapshot</dt><dd>Calendar quarter ends (3/31, 6/30, 9/30, 12/31); data extracted after the last day of the month after quarter end; about one-quarter lag (quarter ending 3/31 used for rates of 7/1).</dd></div><div class="rule"><dt>Late or missing MDS</dt><dd>Residents with no score get the lowest value, &#x27;Y&#x27; (PA1).</dd></div><div class="rule"><dt>Rate changes</dt><dd>Quarterly.</dd></div><div class="rule"><dt>Case-mix average</dt><dd>Facility quarterly snapshot from resident listings; rate = nursing base rate x nursing PDPM factor. Residents with Medicaid payer source form the Medicaid group. Whether the rate uses a Medicaid-only or facility-wide average is not confirmed from primary text.</dd></div></dl>
       <h3>What the MDS nurse must know</h3><ol class="points"><li>Georgia picks the assessment by completion date (Z0500B), not ARD; late completion can move an assessment into the next quarter.</li><li>Only the nursing group counts; a resident with no valid PDPM score is set to the lowest group (PA1).</li><li>Check the preliminary resident listing on the Myers and Stauffer portal against your MDS software PDPM codes.</li></ol>
@@ -116,7 +118,7 @@
     </div>
   </footer>
   <script src="/js/site-nav.js" defer></script>
-  <script id="state-data" type="application/json">{"code":"GA","name":"Georgia","slug":"georgia","status":"pdpm","statusLabel":"Medicaid uses PDPM","summary":"Georgia pays the Medicaid nursing rate on the PDPM nursing component, from a quarterly snapshot, since July 1, 2024.","components":"PDPM nursing component only. Shadow rates used the '2022 indices' (presentation shows e.g. ES3 3.95, PA1 0.64); current index version not confirmed. Appendix D add-on for certain Medicaid-only residents continues.","snapshot":"2026-12-31","md":["03-31","06-30","09-30","12-31"],"snapKind":"picture","snapNote":"The state picks each resident's MDS by completion date, and the quarter sets the rate about one quarter later.","checks":["Every Medicare 5-day and IPA against the chart, before the ARD closes","Depression, restorative and function items on Medicaid MDS before each Georgia picture date","Certifications and Triple Check before Medicare claims go out"],"n":355,"urban":225,"wi":0.8286,"wiMin":0.6917,"wiMax":1.0231,"vbp":0.985,"pd":583.93,"rates":{"pt":77.45,"ot":72.1,"slp":28.92,"nursing":135.01,"nta":101.86,"non_case_mix":120.9},"snapText":"The MDS on file that day sets the Medicaid rate. The state picks each resident's MDS by completion date, and the quarter sets the rate about one quarter later.","mcaid":{"dep":["Counts","Depression moves the PDPM nursing group that Georgia Medicaid pays on."],"iv":["No Medicaid change","Georgia Medicaid uses the nursing part of PDPM only."],"rest":["Counts","Two or more restorative programs move the nursing group in reduced physical function."]},"ls":0.72}</script>
+  <script id="state-data" type="application/json">{"code":"GA","name":"Georgia","slug":"georgia","status":"pdpm","statusLabel":"Medicaid uses PDPM","summary":"Georgia pays the Medicaid nursing rate on the PDPM nursing component, from a quarterly snapshot, since July 1, 2024.","components":"PDPM nursing component only. Shadow rates used the '2022 indices' (presentation shows e.g. ES3 3.95, PA1 0.64); current index version not confirmed. Appendix D add-on for certain Medicaid-only residents continues.","snapshot":"2026-12-31","md":["03-31","06-30","09-30","12-31"],"checked":"2026-12-15","snapKind":"picture","snapNote":"The state picks each resident's MDS by completion date, and the quarter sets the rate about one quarter later.","checks":["Every Medicare 5-day and IPA against the chart, before the ARD closes","Depression, restorative and function items on Medicaid MDS before each Georgia picture date","Certifications and Triple Check before Medicare claims go out"],"n":355,"urban":225,"wi":0.8286,"wiMin":0.6917,"wiMax":1.0231,"vbp":0.985,"pd":583.93,"rates":{"pt":77.45,"ot":72.1,"slp":28.92,"nursing":135.01,"nta":101.86,"non_case_mix":120.9},"snapText":"The MDS on file that day sets the Medicaid rate. The state picks each resident's MDS by completion date, and the quarter sets the rate about one quarter later.","mcaid":{"dep":["Counts","Depression moves the PDPM nursing group that Georgia Medicaid pays on."],"iv":["No Medicaid change","Georgia Medicaid uses the nursing part of PDPM only."],"rest":["Counts","Two or more restorative programs move the nursing group in reduced physical function."]},"ls":0.72}</script>
   <script src="/js/states.js" defer></script>
 </body>
 </html>

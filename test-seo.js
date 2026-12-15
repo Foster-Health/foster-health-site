@@ -18,6 +18,16 @@ for (const page of pages) {
 // The states map links every state page, and the sitemap lists each one.
 const { STATE_SLUGS } = require("./lib/state-pages");
 assert.strictEqual(STATE_SLUGS.length, 51, "50 states and DC");
+
+// State rules go stale. After 90 days the pages hide a state's rules, and this check fails so
+// that the data is re-checked before anything else is published. See scripts/states/README.md.
+const { STALE_DAYS } = require("./scripts/states/watch");
+const stateRules = JSON.parse(fs.readFileSync("data/states/rules.json", "utf8"));
+const todayIso = new Date().toISOString().slice(0, 10);
+const staleStates = stateRules
+  .filter((rule) => !rule.checked_on || (Date.parse(todayIso) - Date.parse(rule.checked_on)) / 86400000 > STALE_DAYS)
+  .map((rule) => `${rule.code} (${rule.checked_on || "never"})`);
+assert.deepStrictEqual(staleStates, [], `state rules checked more than ${STALE_DAYS} days ago: ${staleStates.join(", ")}`);
 // Vercel serves /states from the states/ folder, so a states.html file would never be reached.
 assert(!fs.existsSync("states.html"), "the map page is states/index.html, not states.html");
 const statesMap = fs.readFileSync("states/index.html", "utf8");
