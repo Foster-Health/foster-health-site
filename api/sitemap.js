@@ -3,9 +3,19 @@
 const { SITE_URL, fetchPostSummaries, postUrl } = require("../lib/sanity");
 const { escapeXml, isoDate } = require("../lib/render");
 const { CACHE_NONE, rejectNonRead, send } = require("../lib/http");
+const { STATE_SLUGS } = require("../lib/state-pages");
 
 const XML = "application/xml; charset=utf-8";
-const STATIC_PATHS = ["/", "/blog", "/pdpm-rate-calculator", "/privacy", "/terms", "/sms-terms"];
+const STATIC_PATHS = [
+  "/",
+  "/blog",
+  "/pdpm-rate-calculator",
+  "/states",
+  ...STATE_SLUGS.map((slug) => `/states/${slug}`),
+  "/privacy",
+  "/terms",
+  "/sms-terms",
+];
 
 function buildSitemap(posts) {
   const latestPostEdit = posts

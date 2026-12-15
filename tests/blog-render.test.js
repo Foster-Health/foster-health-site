@@ -8,6 +8,7 @@ const rssHandler = require("../api/rss");
 const llmsHandler = require("../api/llms");
 const { normalizeHref, renderPortableTextHtml } = require("../lib/render");
 const { pickRelated } = require("../lib/pages");
+const { STATE_SLUGS } = require("../lib/state-pages");
 
 const span = (text, marks) => ({ _type: "span", text, marks: marks || [] });
 const block = (style, text, extra) => ({
@@ -274,6 +275,8 @@ test("the sitemap lists the fixed pages and each article once, with clean addres
       "https://www.fosterhealth.io/",
       "https://www.fosterhealth.io/blog",
       "https://www.fosterhealth.io/pdpm-rate-calculator",
+      "https://www.fosterhealth.io/states",
+      ...STATE_SLUGS.map((slug) => `https://www.fosterhealth.io/states/${slug}`),
       "https://www.fosterhealth.io/privacy",
       "https://www.fosterhealth.io/terms",
       "https://www.fosterhealth.io/sms-terms",

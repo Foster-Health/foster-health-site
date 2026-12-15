@@ -1,0 +1,984 @@
+{
+ "TX": {
+  "summary": "Texas pays each Medicaid resident's rate from a Texas version of PDPM, nursing and NTA, since September 1, 2025.",
+  "snapshot_kind": "per_resident",
+  "medicaid_capture": {
+   "dep": [
+    "No Medicaid change",
+    "Texas's nursing groups have no depression split."
+   ],
+   "rest": [
+    "No Medicaid change",
+    "Texas's nursing groups have no restorative split."
+   ],
+   "iv": [
+    "Counts",
+    "Texas Medicaid scores NTA points as well as nursing."
+   ]
+  },
+  "foster_medicaid_check": "Nursing and NTA items on every Medicaid MDS, since each one sets that resident's rate"
+ },
+ "LA": {
+  "summary": "Louisiana sets Medicaid rates from all five PDPM components, averaged over each quarter, since July 1, 2025.",
+  "snapshot_kind": "quarter_end",
+  "snapshot_md": [
+   "03-31",
+   "06-30",
+   "09-30",
+   "12-31"
+  ],
+  "snapshot_note": "Each quarter sets the rate two quarters later.",
+  "medicaid_capture": {
+   "dep": [
+    "Counts",
+    "Depression moves the PDPM nursing group that Louisiana Medicaid pays on."
+   ],
+   "rest": [
+    "Counts",
+    "Two or more restorative programs move the nursing group in reduced physical function."
+   ],
+   "iv": [
+    "Counts",
+    "Louisiana Medicaid scores NTA points as well as nursing."
+   ]
+  },
+  "foster_medicaid_check": "Nursing and NTA items on Medicaid MDS before each quarter closes"
+ },
+ "CO": {
+  "summary": "Colorado uses the PDPM nursing component for its quarterly Medicaid case-mix index.",
+  "snapshot_kind": "unknown",
+  "medicaid_capture": {
+   "dep": [
+    "Counts",
+    "Depression moves the PDPM nursing group that Colorado Medicaid pays on."
+   ],
+   "rest": [
+    "Counts",
+    "Two or more restorative programs move the nursing group in reduced physical function."
+   ],
+   "iv": [
+    "No Medicaid change",
+    "Colorado Medicaid uses the nursing part of PDPM only."
+   ]
+  }
+ },
+ "UT": {
+  "summary": "Utah sets a quarterly Medicaid case-mix index from PDPM-based MDS data for Medicaid residents.",
+  "snapshot_kind": "quarter_end",
+  "snapshot_md": [
+   "03-31",
+   "06-30",
+   "09-30",
+   "12-31"
+  ],
+  "snapshot_note": "Each quarter sets the rate two quarters later."
+ },
+ "OK": {
+  "summary": "Oklahoma pays a Medicaid base rate plus cost add-ons, with no case mix. Four MDS quality measures earn Pay-for-Performance dollars.",
+  "snapshot_kind": "none",
+  "medicaid_capture": {
+   "dep": [
+    "No Medicaid change",
+    "Oklahoma Medicaid does not move with the MDS."
+   ],
+   "iv": [
+    "No Medicaid change",
+    "Oklahoma Medicaid does not move with the MDS."
+   ],
+   "rest": [
+    "No Medicaid change",
+    "Oklahoma Medicaid does not move with the MDS."
+   ]
+  }
+ },
+ "AR": {
+  "summary": "Arkansas pays a cost-based Medicaid rate for each facility, with no MDS case mix.",
+  "snapshot_kind": "none",
+  "medicaid_capture": {
+   "dep": [
+    "No Medicaid change",
+    "Arkansas Medicaid does not move with the MDS."
+   ],
+   "iv": [
+    "No Medicaid change",
+    "Arkansas Medicaid does not move with the MDS."
+   ],
+   "rest": [
+    "No Medicaid change",
+    "Arkansas Medicaid does not move with the MDS."
+   ]
+  }
+ },
+ "NM": {
+  "summary": "New Mexico pays a high or low level-of-care Medicaid rate, with no MDS case mix.",
+  "snapshot_kind": "none",
+  "medicaid_capture": {
+   "dep": [
+    "No Medicaid change",
+    "New Mexico Medicaid does not move with the MDS."
+   ],
+   "iv": [
+    "No Medicaid change",
+    "New Mexico Medicaid does not move with the MDS."
+   ],
+   "rest": [
+    "No Medicaid change",
+    "New Mexico Medicaid does not move with the MDS."
+   ]
+  }
+ },
+ "AZ": {
+  "summary": "Arizona pays Medicaid by level of care and region, with no MDS case mix.",
+  "snapshot_kind": "none",
+  "medicaid_capture": {
+   "dep": [
+    "No Medicaid change",
+    "Arizona Medicaid does not move with the MDS."
+   ],
+   "iv": [
+    "No Medicaid change",
+    "Arizona Medicaid does not move with the MDS."
+   ],
+   "rest": [
+    "No Medicaid change",
+    "Arizona Medicaid does not move with the MDS."
+   ]
+  }
+ },
+ "OH": {
+  "summary": "Ohio is moving its Medicaid direct care rate to the PDPM nursing component, averaged over Medicaid residents each quarter.",
+  "snapshot_kind": "quarter_end",
+  "snapshot_md": [
+   "03-31",
+   "06-30",
+   "09-30",
+   "12-31"
+  ],
+  "snapshot_note": "Two quarters set each January 1 and July 1 rate.",
+  "medicaid_capture": {
+   "dep": [
+    "Counts",
+    "Depression moves the PDPM nursing group that Ohio Medicaid pays on."
+   ],
+   "rest": [
+    "Counts",
+    "Two or more restorative programs move the nursing group in reduced physical function."
+   ],
+   "iv": [
+    "No Medicaid change",
+    "Ohio Medicaid uses the nursing part of PDPM only."
+   ]
+  },
+  "foster_medicaid_check": "Depression, restorative and function items on Medicaid MDS before each quarter closes"
+ },
+ "IN": {
+  "summary": "Indiana still pays on a RUG-IV score from the last OSA data. PDPM manuals took effect in 2026, and the first PDPM-paid rates are expected July 1, 2027.",
+  "snapshot_kind": "unknown",
+  "status": "transitioning"
+ },
+ "IL": {
+  "summary": "Illinois pays Medicaid on the PDPM nursing component, from Medicaid residents on a quarterly picture date.",
+  "snapshot_kind": "picture",
+  "snapshot_md": [
+   "03-31",
+   "06-30",
+   "09-30",
+   "12-31"
+  ],
+  "snapshot_note": "It sets the rate two quarters later.",
+  "medicaid_capture": {
+   "dep": [
+    "Counts",
+    "Depression moves the PDPM nursing group that Illinois Medicaid pays on."
+   ],
+   "rest": [
+    "Counts",
+    "Two or more restorative programs move the nursing group in reduced physical function."
+   ],
+   "iv": [
+    "No Medicaid change",
+    "Illinois Medicaid uses the nursing part of PDPM only."
+   ]
+  },
+  "foster_medicaid_check": "Depression, restorative and function items on Medicaid MDS before each Illinois picture date"
+ },
+ "MI": {
+  "summary": "Michigan pays a facility-specific Medicaid rate from cost reports, with no MDS case mix.",
+  "snapshot_kind": "none",
+  "medicaid_capture": {
+   "dep": [
+    "No Medicaid change",
+    "Michigan Medicaid does not move with the MDS."
+   ],
+   "iv": [
+    "No Medicaid change",
+    "Michigan Medicaid does not move with the MDS."
+   ],
+   "rest": [
+    "No Medicaid change",
+    "Michigan Medicaid does not move with the MDS."
+   ]
+  }
+ },
+ "WI": {
+  "summary": "Wisconsin prices each Medicaid claim from the HIPPS code on the MDS, using the PDPM nursing and NTA groups.",
+  "snapshot_kind": "per_resident",
+  "medicaid_capture": {
+   "dep": [
+    "Counts",
+    "Depression moves the PDPM nursing group that Wisconsin Medicaid pays on."
+   ],
+   "rest": [
+    "Counts",
+    "Two or more restorative programs move the nursing group in reduced physical function."
+   ],
+   "iv": [
+    "Counts",
+    "Wisconsin Medicaid scores NTA points as well as nursing."
+   ]
+  },
+  "foster_medicaid_check": "Nursing and NTA items on every Medicaid MDS, since each one sets that resident's rate"
+ },
+ "MN": {
+  "summary": "Minnesota is phasing each Medicaid resident's rate onto the PDPM nursing classification.",
+  "snapshot_kind": "per_resident",
+  "medicaid_capture": {
+   "dep": [
+    "Counts",
+    "Depression moves the PDPM nursing group that Minnesota Medicaid pays on."
+   ],
+   "rest": [
+    "Counts",
+    "Two or more restorative programs move the nursing group in reduced physical function."
+   ],
+   "iv": [
+    "No Medicaid change",
+    "Minnesota Medicaid uses the nursing part of PDPM only."
+   ]
+  },
+  "foster_medicaid_check": "Depression, restorative and function items on every Medicaid MDS, since each one sets that resident's rate"
+ },
+ "IA": {
+  "summary": "Iowa adjusts the Medicaid direct care rate by a day-weighted PDPM nursing case-mix index each quarter.",
+  "snapshot_kind": "quarter_end",
+  "snapshot_md": [
+   "03-31",
+   "06-30",
+   "09-30",
+   "12-31"
+  ],
+  "medicaid_capture": {
+   "dep": [
+    "Counts",
+    "Depression moves the PDPM nursing group that Iowa Medicaid pays on."
+   ],
+   "rest": [
+    "Counts",
+    "Two or more restorative programs move the nursing group in reduced physical function."
+   ],
+   "iv": [
+    "No Medicaid change",
+    "Iowa Medicaid uses the nursing part of PDPM only."
+   ]
+  },
+  "foster_medicaid_check": "Depression, restorative and function items on Medicaid MDS before each quarter closes"
+ },
+ "MO": {
+  "summary": "Missouri adjusts the Medicaid patient care rate by the PDPM nursing case mix of Medicaid residents on four dates a year.",
+  "snapshot_kind": "picture",
+  "snapshot_md": [
+   "01-01",
+   "04-01",
+   "07-01",
+   "10-01"
+  ],
+  "medicaid_capture": {
+   "dep": [
+    "Counts",
+    "Depression moves the PDPM nursing group that Missouri Medicaid pays on."
+   ],
+   "rest": [
+    "Counts",
+    "Two or more restorative programs move the nursing group in reduced physical function."
+   ],
+   "iv": [
+    "No Medicaid change",
+    "Missouri Medicaid uses the nursing part of PDPM only."
+   ]
+  },
+  "foster_medicaid_check": "Depression, restorative and function items on Medicaid MDS before each Missouri picture date"
+ },
+ "KS": {
+  "summary": "Kansas adjusts Medicaid rates by the PDPM nursing case mix of Medicaid residents on the first day of each quarter.",
+  "snapshot_kind": "picture",
+  "snapshot_md": [
+   "01-01",
+   "04-01",
+   "07-01",
+   "10-01"
+  ],
+  "medicaid_capture": {
+   "dep": [
+    "Counts",
+    "Depression moves the PDPM nursing group that Kansas Medicaid pays on."
+   ],
+   "rest": [
+    "Counts",
+    "Two or more restorative programs move the nursing group in reduced physical function."
+   ],
+   "iv": [
+    "No Medicaid change",
+    "Kansas Medicaid uses the nursing part of PDPM only."
+   ]
+  },
+  "foster_medicaid_check": "Depression, restorative and function items on Medicaid MDS before each Kansas picture date"
+ },
+ "NE": {
+  "summary": "Nebraska pays each Medicaid resident by the PDPM nursing care level on the MDS.",
+  "snapshot_kind": "per_resident",
+  "medicaid_capture": {
+   "dep": [
+    "Counts",
+    "Depression moves the PDPM nursing group that Nebraska Medicaid pays on."
+   ],
+   "rest": [
+    "Counts",
+    "Two or more restorative programs move the nursing group in reduced physical function."
+   ],
+   "iv": [
+    "No Medicaid change",
+    "Nebraska Medicaid uses the nursing part of PDPM only."
+   ]
+  },
+  "foster_medicaid_check": "Depression, restorative and function items on every Medicaid MDS, since each one sets that resident's rate"
+ },
+ "SD": {
+  "summary": "South Dakota pays each Medicaid resident's direct care by the PDPM nursing case-mix weight.",
+  "snapshot_kind": "per_resident",
+  "medicaid_capture": {
+   "dep": [
+    "Counts",
+    "Depression moves the PDPM nursing group that South Dakota Medicaid pays on."
+   ],
+   "rest": [
+    "Counts",
+    "Two or more restorative programs move the nursing group in reduced physical function."
+   ],
+   "iv": [
+    "No Medicaid change",
+    "South Dakota Medicaid uses the nursing part of PDPM only."
+   ]
+  },
+  "foster_medicaid_check": "Depression, restorative and function items on every Medicaid MDS, since each one sets that resident's rate"
+ },
+ "ND": {
+  "summary": "North Dakota pays each resident on its own PDPM blend: nursing 60%, SLP 20% and NTA 20%.",
+  "snapshot_kind": "per_resident",
+  "medicaid_capture": {
+   "dep": [
+    "Counts",
+    "Depression moves the PDPM nursing group that North Dakota Medicaid pays on."
+   ],
+   "rest": [
+    "Counts",
+    "Two or more restorative programs move the nursing group in reduced physical function."
+   ],
+   "iv": [
+    "Counts",
+    "North Dakota Medicaid scores NTA points as well as nursing."
+   ]
+  },
+  "foster_medicaid_check": "Nursing and NTA items on every Medicaid MDS, since each one sets that resident's rate"
+ },
+ "CT": {
+  "summary": "Connecticut moved its Medicaid case-mix index to the PDPM nursing component on July 1, 2026, with a phase-in through 2029.",
+  "snapshot_kind": "quarter_end",
+  "snapshot_md": [
+   "03-31",
+   "06-30",
+   "09-30",
+   "12-31"
+  ],
+  "snapshot_note": "Each quarter sets the rate one quarter later.",
+  "medicaid_capture": {
+   "dep": [
+    "Counts",
+    "Depression moves the PDPM nursing group that Connecticut Medicaid pays on."
+   ],
+   "rest": [
+    "Counts",
+    "Two or more restorative programs move the nursing group in reduced physical function."
+   ],
+   "iv": [
+    "No Medicaid change",
+    "Connecticut Medicaid uses the nursing part of PDPM only."
+   ]
+  },
+  "foster_medicaid_check": "Depression, restorative and function items on Medicaid MDS before each quarter closes"
+ },
+ "ME": {
+  "summary": "Maine pays MaineCare on the PDPM nursing component, with Maine weights, since January 1, 2025.",
+  "snapshot_kind": "unknown",
+  "medicaid_capture": {
+   "dep": [
+    "Counts",
+    "Depression moves the PDPM nursing group that Maine Medicaid pays on."
+   ],
+   "rest": [
+    "Counts",
+    "Two or more restorative programs move the nursing group in reduced physical function."
+   ],
+   "iv": [
+    "No Medicaid change",
+    "Maine Medicaid uses the nursing part of PDPM only."
+   ]
+  }
+ },
+ "MA": {
+  "summary": "MassHealth pays each resident a nursing rate by PDPM nursing group, under a 25-row payment table.",
+  "snapshot_kind": "per_resident",
+  "medicaid_capture": {
+   "dep": [
+    "Counts",
+    "Depression moves the PDPM nursing group that Massachusetts Medicaid pays on."
+   ],
+   "rest": [
+    "Counts",
+    "Two or more restorative programs move the nursing group in reduced physical function."
+   ],
+   "iv": [
+    "No Medicaid change",
+    "Massachusetts Medicaid uses the nursing part of PDPM only."
+   ]
+  },
+  "foster_medicaid_check": "Depression, restorative and function items on every Medicaid MDS, since each one sets that resident's rate"
+ },
+ "NH": {
+  "summary": "New Hampshire adjusts the Medicaid patient care rate by an all-payer PDPM nursing case mix on a picture date.",
+  "snapshot_kind": "unknown",
+  "medicaid_capture": {
+   "dep": [
+    "Counts",
+    "Depression moves the PDPM nursing group that New Hampshire Medicaid pays on."
+   ],
+   "rest": [
+    "Counts",
+    "Two or more restorative programs move the nursing group in reduced physical function."
+   ],
+   "iv": [
+    "No Medicaid change",
+    "New Hampshire Medicaid uses the nursing part of PDPM only."
+   ]
+  }
+ },
+ "RI": {
+  "summary": "Rhode Island pays each Medicaid day by the PDPM nursing letter of the HIPPS code on the MDS.",
+  "snapshot_kind": "per_resident",
+  "medicaid_capture": {
+   "dep": [
+    "Counts",
+    "Depression moves the PDPM nursing group that Rhode Island Medicaid pays on."
+   ],
+   "rest": [
+    "Counts",
+    "Two or more restorative programs move the nursing group in reduced physical function."
+   ],
+   "iv": [
+    "No Medicaid change",
+    "Rhode Island Medicaid uses the nursing part of PDPM only."
+   ]
+  },
+  "foster_medicaid_check": "Depression, restorative and function items on every Medicaid MDS, since each one sets that resident's rate"
+ },
+ "VT": {
+  "summary": "Vermont adjusts the Medicaid nursing rate each quarter by the PDPM nursing case mix of Medicaid residents.",
+  "snapshot_kind": "unknown",
+  "medicaid_capture": {
+   "dep": [
+    "Counts",
+    "Depression moves the PDPM nursing group that Vermont Medicaid pays on."
+   ],
+   "rest": [
+    "Counts",
+    "Two or more restorative programs move the nursing group in reduced physical function."
+   ],
+   "iv": [
+    "No Medicaid change",
+    "Vermont Medicaid uses the nursing part of PDPM only."
+   ]
+  }
+ },
+ "NJ": {
+  "summary": "New Jersey's Medicaid rate does not currently move with case mix. The RUG-based rule text appears dormant.",
+  "snapshot_kind": "none",
+  "medicaid_capture": {
+   "dep": [
+    "No Medicaid change",
+    "New Jersey Medicaid does not move with the MDS."
+   ],
+   "iv": [
+    "No Medicaid change",
+    "New Jersey Medicaid does not move with the MDS."
+   ],
+   "rest": [
+    "No Medicaid change",
+    "New Jersey Medicaid does not move with the MDS."
+   ]
+  }
+ },
+ "NY": {
+  "summary": "New York froze its RUG-III Medicaid case mix in July 2023 and has proposed the PDPM nursing component.",
+  "snapshot_kind": "none",
+  "medicaid_capture": {
+   "dep": [
+    "No Medicaid change",
+    "New York Medicaid does not move with the MDS."
+   ],
+   "iv": [
+    "No Medicaid change",
+    "New York Medicaid does not move with the MDS."
+   ],
+   "rest": [
+    "No Medicaid change",
+    "New York Medicaid does not move with the MDS."
+   ]
+  }
+ },
+ "PA": {
+  "summary": "Pennsylvania is blending its Medicaid case mix from RUG-III to PDPM nursing, reaching 100% PDPM on January 1, 2027.",
+  "snapshot_kind": "picture",
+  "snapshot_md": [
+   "02-01",
+   "05-01",
+   "08-01",
+   "11-01"
+  ],
+  "snapshot_note": "It sets the rate two months later.",
+  "medicaid_capture": {
+   "dep": [
+    "Counts",
+    "Depression moves the PDPM nursing group that Pennsylvania Medicaid pays on."
+   ],
+   "rest": [
+    "Counts",
+    "Two or more restorative programs move the nursing group in reduced physical function."
+   ],
+   "iv": [
+    "No Medicaid change",
+    "Pennsylvania Medicaid uses the nursing part of PDPM only."
+   ]
+  },
+  "foster_medicaid_check": "Depression, restorative and function items on Medicaid MDS before each Pennsylvania picture date"
+ },
+ "DE": {
+  "summary": "We could not confirm Delaware's current Medicaid case-mix method from the state's own documents.",
+  "snapshot_kind": "unknown"
+ },
+ "MD": {
+  "summary": "Maryland pays the Medicaid nursing rate on the PDPM nursing component, averaged over each quarter, since July 1, 2025.",
+  "snapshot_kind": "quarter_end",
+  "snapshot_md": [
+   "03-31",
+   "06-30",
+   "09-30",
+   "12-31"
+  ],
+  "medicaid_capture": {
+   "dep": [
+    "Counts",
+    "Depression moves the PDPM nursing group that Maryland Medicaid pays on."
+   ],
+   "rest": [
+    "Counts",
+    "Two or more restorative programs move the nursing group in reduced physical function."
+   ],
+   "iv": [
+    "No Medicaid change",
+    "Maryland Medicaid uses the nursing part of PDPM only."
+   ]
+  },
+  "foster_medicaid_check": "Depression, restorative and function items on Medicaid MDS before each quarter closes"
+ },
+ "DC": {
+  "summary": "DC still pays each Medicaid resident on RUG-IV, from an Optional State Assessment sent with every OBRA MDS.",
+  "snapshot_kind": "per_resident",
+  "medicaid_capture": {
+   "dep": [
+    "No Medicaid change",
+    "DC's nursing groups have no depression split."
+   ],
+   "rest": [
+    "No Medicaid change",
+    "DC's nursing groups have no restorative split."
+   ],
+   "iv": [
+    "No Medicaid change",
+    "DC Medicaid uses the nursing part of PDPM only."
+   ]
+  },
+  "foster_medicaid_check": "Depression, restorative and function items on every Medicaid MDS, since each one sets that resident's rate"
+ },
+ "WA": {
+  "summary": "Washington adjusts the Medicaid direct care rate twice a year by a day-weighted PDPM nursing case mix.",
+  "snapshot_kind": "quarter_end",
+  "snapshot_md": [
+   "03-31",
+   "06-30",
+   "09-30",
+   "12-31"
+  ],
+  "snapshot_note": "Data closes one month after the quarter ends.",
+  "medicaid_capture": {
+   "dep": [
+    "Counts",
+    "Depression moves the PDPM nursing group that Washington Medicaid pays on."
+   ],
+   "rest": [
+    "Counts",
+    "Two or more restorative programs move the nursing group in reduced physical function."
+   ],
+   "iv": [
+    "No Medicaid change",
+    "Washington Medicaid uses the nursing part of PDPM only."
+   ]
+  },
+  "foster_medicaid_check": "Depression, restorative and function items on Medicaid MDS before each quarter closes"
+ },
+ "OR": {
+  "summary": "Oregon pays flat statewide Medicaid rates by level of care, with no MDS case mix.",
+  "snapshot_kind": "none",
+  "medicaid_capture": {
+   "dep": [
+    "No Medicaid change",
+    "Oregon Medicaid does not move with the MDS."
+   ],
+   "iv": [
+    "No Medicaid change",
+    "Oregon Medicaid does not move with the MDS."
+   ],
+   "rest": [
+    "No Medicaid change",
+    "Oregon Medicaid does not move with the MDS."
+   ]
+  }
+ },
+ "CA": {
+  "summary": "California pays a facility-specific, cost-based Medi-Cal rate, with no MDS case mix.",
+  "snapshot_kind": "none",
+  "medicaid_capture": {
+   "dep": [
+    "No Medicaid change",
+    "California Medicaid does not move with the MDS."
+   ],
+   "iv": [
+    "No Medicaid change",
+    "California Medicaid does not move with the MDS."
+   ],
+   "rest": [
+    "No Medicaid change",
+    "California Medicaid does not move with the MDS."
+   ]
+  }
+ },
+ "NV": {
+  "summary": "Nevada is blending its Medicaid case mix from RUG-III to PDPM, reviewed for nursing, NTA and SLP.",
+  "snapshot_kind": "unknown"
+ },
+ "ID": {
+  "summary": "Idaho sets a quarterly Medicaid case-mix index from residents on the first day of each quarter, moving from RUG-III to PDPM.",
+  "snapshot_kind": "picture",
+  "snapshot_md": [
+   "01-01",
+   "04-01",
+   "07-01",
+   "10-01"
+  ],
+  "snapshot_note": "It sets the next quarter's rate."
+ },
+ "MT": {
+  "summary": "Montana pays one flat Medicaid rate to every facility, plus a Five-Star quality add-on.",
+  "snapshot_kind": "none",
+  "medicaid_capture": {
+   "dep": [
+    "No Medicaid change",
+    "Montana Medicaid does not move with the MDS."
+   ],
+   "iv": [
+    "No Medicaid change",
+    "Montana Medicaid does not move with the MDS."
+   ],
+   "rest": [
+    "No Medicaid change",
+    "Montana Medicaid does not move with the MDS."
+   ]
+  }
+ },
+ "WY": {
+  "summary": "Wyoming adjusts Medicaid rates each quarter by a day-weighted PDPM nursing case mix, approved in November 2026.",
+  "snapshot_kind": "quarter_end",
+  "snapshot_md": [
+   "03-31",
+   "06-30",
+   "09-30",
+   "12-31"
+  ],
+  "medicaid_capture": {
+   "dep": [
+    "Counts",
+    "Depression moves the PDPM nursing group that Wyoming Medicaid pays on."
+   ],
+   "rest": [
+    "Counts",
+    "Two or more restorative programs move the nursing group in reduced physical function."
+   ],
+   "iv": [
+    "No Medicaid change",
+    "Wyoming Medicaid uses the nursing part of PDPM only."
+   ]
+  },
+  "foster_medicaid_check": "Depression, restorative and function items on Medicaid MDS before each quarter closes"
+ },
+ "AK": {
+  "summary": "Alaska pays a facility-specific, cost-based Medicaid rate, with no MDS case mix.",
+  "snapshot_kind": "none",
+  "medicaid_capture": {
+   "dep": [
+    "No Medicaid change",
+    "Alaska Medicaid does not move with the MDS."
+   ],
+   "iv": [
+    "No Medicaid change",
+    "Alaska Medicaid does not move with the MDS."
+   ],
+   "rest": [
+    "No Medicaid change",
+    "Alaska Medicaid does not move with the MDS."
+   ]
+  }
+ },
+ "HI": {
+  "summary": "Hawaii adjusts the Medicaid direct care rate by the PDPM case mix of all residents, twice a year.",
+  "snapshot_kind": "picture",
+  "snapshot_md": [
+   "02-01",
+   "05-01",
+   "08-01",
+   "11-01"
+  ],
+  "snapshot_note": "Two dates set each January 1 and July 1 rate."
+ },
+ "VA": {
+  "summary": "Virginia pays each Medicaid claim by the resident's PDPM code, using all five components, since October 1, 2025.",
+  "snapshot_kind": "per_resident",
+  "medicaid_capture": {
+   "dep": [
+    "Counts",
+    "Depression moves the PDPM nursing group that Virginia Medicaid pays on."
+   ],
+   "rest": [
+    "Counts",
+    "Two or more restorative programs move the nursing group in reduced physical function."
+   ],
+   "iv": [
+    "Counts",
+    "Virginia Medicaid scores NTA points as well as nursing."
+   ]
+  },
+  "foster_medicaid_check": "Nursing and NTA items on every Medicaid MDS, since each one sets that resident's rate"
+ },
+ "WV": {
+  "summary": "West Virginia pays each Medicaid claim by the PDPM nursing letter of the HIPPS code, since October 1, 2024.",
+  "snapshot_kind": "per_resident",
+  "medicaid_capture": {
+   "dep": [
+    "Counts",
+    "Depression moves the PDPM nursing group that West Virginia Medicaid pays on."
+   ],
+   "rest": [
+    "Counts",
+    "Two or more restorative programs move the nursing group in reduced physical function."
+   ],
+   "iv": [
+    "No Medicaid change",
+    "West Virginia Medicaid uses the nursing part of PDPM only."
+   ]
+  },
+  "foster_medicaid_check": "Depression, restorative and function items on every Medicaid MDS, since each one sets that resident's rate"
+ },
+ "NC": {
+  "summary": "North Carolina is blending to a PDPM case mix of nursing, NTA and SLP, reaching 100% on January 1, 2028.",
+  "snapshot_kind": "quarter_end",
+  "snapshot_md": [
+   "03-31",
+   "06-30",
+   "09-30",
+   "12-31"
+  ],
+  "snapshot_note": "Each quarter sets the rate two quarters later.",
+  "medicaid_capture": {
+   "dep": [
+    "Counts",
+    "Depression moves the PDPM nursing group that North Carolina Medicaid pays on."
+   ],
+   "rest": [
+    "Counts",
+    "Two or more restorative programs move the nursing group in reduced physical function."
+   ],
+   "iv": [
+    "Counts",
+    "North Carolina Medicaid scores NTA points as well as nursing."
+   ]
+  },
+  "foster_medicaid_check": "Nursing and NTA items on Medicaid MDS before each quarter closes"
+ },
+ "SC": {
+  "summary": "South Carolina pays a cost-based Medicaid rate, with no MDS case mix in the base rate.",
+  "snapshot_kind": "none",
+  "medicaid_capture": {
+   "dep": [
+    "No Medicaid change",
+    "South Carolina Medicaid does not move with the MDS."
+   ],
+   "iv": [
+    "No Medicaid change",
+    "South Carolina Medicaid does not move with the MDS."
+   ],
+   "rest": [
+    "No Medicaid change",
+    "South Carolina Medicaid does not move with the MDS."
+   ]
+  }
+ },
+ "GA": {
+  "summary": "Georgia pays the Medicaid nursing rate on the PDPM nursing component, from a quarterly snapshot, since July 1, 2024.",
+  "snapshot_kind": "picture",
+  "snapshot_md": [
+   "03-31",
+   "06-30",
+   "09-30",
+   "12-31"
+  ],
+  "snapshot_note": "The state picks each resident's MDS by completion date, and the quarter sets the rate about one quarter later.",
+  "medicaid_capture": {
+   "dep": [
+    "Counts",
+    "Depression moves the PDPM nursing group that Georgia Medicaid pays on."
+   ],
+   "rest": [
+    "Counts",
+    "Two or more restorative programs move the nursing group in reduced physical function."
+   ],
+   "iv": [
+    "No Medicaid change",
+    "Georgia Medicaid uses the nursing part of PDPM only."
+   ]
+  },
+  "foster_medicaid_check": "Depression, restorative and function items on Medicaid MDS before each Georgia picture date"
+ },
+ "FL": {
+  "summary": "Florida's Medicaid rate has no acuity adjustment, so it does not move with the MDS.",
+  "snapshot_kind": "none",
+  "medicaid_capture": {
+   "dep": [
+    "No Medicaid change",
+    "Florida Medicaid does not move with the MDS."
+   ],
+   "iv": [
+    "No Medicaid change",
+    "Florida Medicaid does not move with the MDS."
+   ],
+   "rest": [
+    "No Medicaid change",
+    "Florida Medicaid does not move with the MDS."
+   ]
+  }
+ },
+ "AL": {
+  "summary": "Alabama pays a cost-based Medicaid rate with ceilings, with no MDS case mix.",
+  "snapshot_kind": "none",
+  "medicaid_capture": {
+   "dep": [
+    "No Medicaid change",
+    "Alabama Medicaid does not move with the MDS."
+   ],
+   "iv": [
+    "No Medicaid change",
+    "Alabama Medicaid does not move with the MDS."
+   ],
+   "rest": [
+    "No Medicaid change",
+    "Alabama Medicaid does not move with the MDS."
+   ]
+  }
+ },
+ "MS": {
+  "summary": "Mississippi moved to a facility-wide PDPM case mix of all five components on January 1, 2026.",
+  "snapshot_kind": "quarter_end",
+  "snapshot_md": [
+   "03-31",
+   "06-30",
+   "09-30",
+   "12-31"
+  ],
+  "snapshot_note": "Each quarter sets the rate two quarters later.",
+  "medicaid_capture": {
+   "dep": [
+    "Counts",
+    "Depression moves the PDPM nursing group that Mississippi Medicaid pays on."
+   ],
+   "rest": [
+    "Counts",
+    "Two or more restorative programs move the nursing group in reduced physical function."
+   ],
+   "iv": [
+    "Counts",
+    "Mississippi Medicaid scores NTA points as well as nursing."
+   ]
+  },
+  "foster_medicaid_check": "Nursing and NTA items on Medicaid MDS before each quarter closes"
+ },
+ "TN": {
+  "summary": "Tennessee adjusts the Medicaid direct care rate by a time-weighted PDPM nursing case mix, twice a year.",
+  "snapshot_kind": "unknown",
+  "medicaid_capture": {
+   "dep": [
+    "Counts",
+    "Depression moves the PDPM nursing group that Tennessee Medicaid pays on."
+   ],
+   "rest": [
+    "Counts",
+    "Two or more restorative programs move the nursing group in reduced physical function."
+   ],
+   "iv": [
+    "No Medicaid change",
+    "Tennessee Medicaid uses the nursing part of PDPM only."
+   ]
+  }
+ },
+ "KY": {
+  "summary": "Kentucky adjusts the Medicaid rate by a time-weighted PDPM nursing case mix each quarter, at 100% since April 1, 2025.",
+  "snapshot_kind": "quarter_end",
+  "snapshot_md": [
+   "03-31",
+   "06-30",
+   "09-30",
+   "12-31"
+  ],
+  "snapshot_note": "Each quarter sets the rate two quarters later.",
+  "medicaid_capture": {
+   "dep": [
+    "Counts",
+    "Depression moves the PDPM nursing group that Kentucky Medicaid pays on."
+   ],
+   "rest": [
+    "Counts",
+    "Two or more restorative programs move the nursing group in reduced physical function."
+   ],
+   "iv": [
+    "No Medicaid change",
+    "Kentucky Medicaid uses the nursing part of PDPM only."
+   ]
+  },
+  "foster_medicaid_check": "Depression, restorative and function items on Medicaid MDS before each quarter closes"
+ }
+}

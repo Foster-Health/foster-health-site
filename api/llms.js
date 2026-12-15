@@ -43,6 +43,7 @@ function buildIndex(posts, full) {
     "## Tools",
     "",
     `- [FY 2027 PDPM rate calculator](${SITE_URL}/pdpm-rate-calculator): Medicare Part A PDPM rates for any SNF and HIPPS code with the FY 2027 wage index, SNF VBP multiplier, and variable per diem, plus 2027 Part B therapy rates.`,
+    `- [Where Foster works: Medicaid case mix by state](${SITE_URL}/states): how each state's Medicaid pays on the MDS (PDPM, other case mix, or none), the next date that moves the Medicaid rate, picture dates, default rules, and sources for all 50 states and DC.`,
     "",
     "## Optional",
     "",
