@@ -6,7 +6,7 @@
 
 - `data/states/rules.json`: the Medicaid case-mix rules for each state, with sources and a checked date. `merge_research.py` writes it from research JSON files (`states_*.json`) and `data/states/overrides.json`.
 - `overrides_src.py`: the one-line summary, the rate-date schedule, and the Medicaid capture notes for each state. It writes `data/states/overrides.json`.
-- `build.py`: writes `states.html`, `states/*.html`, and `lib/state-pages.js` (the slug list for the sitemap). It reads `data/pdpm-2027/` for the Medicare figures.
+- `build.py`: writes `states/index.html` (served at `/states`), `states/<state>.html`, and `lib/state-pages.js` (the slug list for the sitemap). It reads `data/pdpm-2027/` for the Medicare figures.
 
 ## Update the pages
 
