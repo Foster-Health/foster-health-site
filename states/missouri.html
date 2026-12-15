@@ -43,13 +43,15 @@
       <div>
         <p class="chip s-pdpm"><span class="sdot s-pdpm"></span>Medicaid uses PDPM</p>
         <h1>Missouri</h1>
-        <p class="st-lede">Missouri adjusts the Medicaid patient care rate by the PDPM nursing case mix of Medicaid residents on four dates a year.</p>
+        <p class="st-lede stale-hide">Missouri adjusts the Medicaid patient care rate by the PDPM nursing case mix of Medicaid residents on four dates a year.</p>
       </div>
       <p class="checked">Checked Dec 15, 2026 · <a href="#sources">2 sources</a></p>
     </section>
 
+    <p class="stale-note" id="stale-note" hidden>We are re-checking Missouri's Medicaid rules. We last checked them on Dec 15, 2026, more than 90 days ago, so we hide the rule details until we confirm them with the state's documents.</p>
+
     <section class="snap-band" aria-labelledby="snap-h">
-      <div>
+      <div class="stale-hide">
         <p class="st-eyebrow" id="snap-h">Next date that moves your Medicaid rate</p>
         <p class="snap-days"><span id="snap-days">—</span> <span class="snap-unit">days</span></p><p class="snap-date"><span id="snap-when">Jan 1, 2027</span>. The MDS on file that day sets the Medicaid rate.</p>
       </div>
@@ -78,12 +80,12 @@
       <div class="worth-row">
         <div class="worth-box"><p class="worth-k">Medicare, per day</p><p class="worth-v" id="w-day">—</p><p class="worth-s" id="w-day-s"></p></div>
         <div class="worth-box"><p class="worth-k">Medicare, 30-day stay</p><p class="worth-v" id="w-stay">—</p><p class="worth-s" id="w-stay-s"></p></div>
-        <div class="worth-box worth-mcaid"><p class="worth-k">Missouri Medicaid</p><p class="worth-m" id="w-mcaid">—</p><p class="worth-s" id="w-mcaid-s"></p></div>
+        <div class="worth-box worth-mcaid stale-hide"><p class="worth-k">Missouri Medicaid</p><p class="worth-m" id="w-mcaid">—</p><p class="worth-s" id="w-mcaid-s"></p></div>
       </div>
       <p class="worth-how" id="w-how"></p>
     </section>
 
-    <section class="rules" aria-labelledby="rules-h">
+    <section class="rules stale-hide" aria-labelledby="rules-h">
       <h2 id="rules-h">How Missouri turns the MDS into a Medicaid rate</h2>
       <dl class="rule-grid"><div class="rule"><dt>Which MDS counts</dt><dd>The most recent MDS (by ARD) in a 180-day look-back ending the day before the snapshot, for residents in the midnight census on the snapshot date. Only assessments in the CMS data sent to the state; no extra assessments required.</dd></div><div class="rule"><dt>Snapshot</dt><dd>Quarterly snapshots January 1, April 1, July 1 and October 1.</dd></div><div class="rule"><dt>Late or missing MDS</dt><dd>When facility-specific CMI data are not available, the statewide average CMI is used. Rule for an individual resident with no assessment in the look-back not stated (residents appear to be selected by the 180-day look-back).</dd></div><div class="rule"><dt>Rate changes</dt><dd>Semiannual: January 1 (average of the preceding July 1 and October 1 Medicaid CMIs) and July 1 (average of the preceding January 1 and April 1 Medicaid CMIs).</dd></div><div class="rule"><dt>Case-mix average</dt><dd>Facility average (simple average) Medicaid CMI, including Medicaid pending, Medicaid hospice and Medicaid managed care residents. A total (all-resident) CMI is also computed. Patient care per diem is adjusted by the Medicaid CMI.</dd></div><div class="rule"><dt>State MDS reviews</dt><dd>Yes, from 2024-07-01. The division or contractor reviews selected assessments from the latest final resident listing (e.g., Jan-Mar 2026 reviews look at the October 2025 listing). 5 business days notice; daily entrance and exit conferences; only original legal medical record accepted, no new information after the exit conference; altering records may be referred to the Medicaid Fraud Control Unit. Informal reconsideration within 15 business days; summary letter within 20 business days. Unsupported MDS items are corrected and the CMI recalculated; a Validation Improvement Plan may be required. Rate effect: reviews of January/April listings affect July 1 rates; July/October listings affect January 1 rates (after an initial education period).</dd></div></dl>
       <h3>What the MDS nurse must know</h3><ol class="points"><li>Review the draft resident listing (at least 2 weeks): payer corrections go to the division; MDS corrections must go through iQIES.</li><li>Only the latest assessment with an ARD before the quarterly snapshot (within 180 days) counts; a well-timed, well-documented OBRA assessment before Jan 1, Apr 1, Jul 1 and Oct 1 matters.</li><li>GG function scores without supporting documentation are a known review target; do not add documentation after the review starts.</li></ol>
@@ -116,7 +118,7 @@
     </div>
   </footer>
   <script src="/js/site-nav.js" defer></script>
-  <script id="state-data" type="application/json">{"code":"MO","name":"Missouri","slug":"missouri","status":"pdpm","statusLabel":"Medicaid uses PDPM","summary":"Missouri adjusts the Medicaid patient care rate by the PDPM nursing case mix of Medicaid residents on four dates a year.","components":"PDPM nursing component only, 25 groups, hierarchical classification. CMIs from the CMS FY2024 SNF PPS final rule table effective 2023-10-01. A mental illness diagnosis add-on is tracked on the resident listing. RUG-IV 48-group was used 2022-07-01 to 2024-06-30.","snapshot":"2027-01-01","md":["01-01","04-01","07-01","10-01"],"snapKind":"picture","snapNote":"","checks":["Every Medicare 5-day and IPA against the chart, before the ARD closes","Depression, restorative and function items on Medicaid MDS before each Missouri picture date","Certifications and Triple Check before Medicare claims go out"],"n":486,"urban":289,"wi":0.7908,"wiMin":0.7352,"wiMax":0.9796,"vbp":0.9848,"pd":590.91,"rates":{"pt":77.45,"ot":72.1,"slp":28.92,"nursing":135.01,"nta":101.86,"non_case_mix":120.9},"snapText":"The MDS on file that day sets the Medicaid rate.","mcaid":{"dep":["Counts","Depression moves the PDPM nursing group that Missouri Medicaid pays on."],"iv":["No Medicaid change","Missouri Medicaid uses the nursing part of PDPM only."],"rest":["Counts","Two or more restorative programs move the nursing group in reduced physical function."]},"ls":0.72}</script>
+  <script id="state-data" type="application/json">{"code":"MO","name":"Missouri","slug":"missouri","status":"pdpm","statusLabel":"Medicaid uses PDPM","summary":"Missouri adjusts the Medicaid patient care rate by the PDPM nursing case mix of Medicaid residents on four dates a year.","components":"PDPM nursing component only, 25 groups, hierarchical classification. CMIs from the CMS FY2024 SNF PPS final rule table effective 2023-10-01. A mental illness diagnosis add-on is tracked on the resident listing. RUG-IV 48-group was used 2022-07-01 to 2024-06-30.","snapshot":"2027-01-01","md":["01-01","04-01","07-01","10-01"],"checked":"2026-12-15","snapKind":"picture","snapNote":"","checks":["Every Medicare 5-day and IPA against the chart, before the ARD closes","Depression, restorative and function items on Medicaid MDS before each Missouri picture date","Certifications and Triple Check before Medicare claims go out"],"n":486,"urban":289,"wi":0.7908,"wiMin":0.7352,"wiMax":0.9796,"vbp":0.9848,"pd":590.91,"rates":{"pt":77.45,"ot":72.1,"slp":28.92,"nursing":135.01,"nta":101.86,"non_case_mix":120.9},"snapText":"The MDS on file that day sets the Medicaid rate.","mcaid":{"dep":["Counts","Depression moves the PDPM nursing group that Missouri Medicaid pays on."],"iv":["No Medicaid change","Missouri Medicaid uses the nursing part of PDPM only."],"rest":["Counts","Two or more restorative programs move the nursing group in reduced physical function."]},"ls":0.72}</script>
   <script src="/js/states.js" defer></script>
 </body>
 </html>

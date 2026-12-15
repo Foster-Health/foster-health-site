@@ -43,13 +43,15 @@
       <div>
         <p class="chip s-pdpm"><span class="sdot s-pdpm"></span>Medicaid uses PDPM</p>
         <h1>Utah</h1>
-        <p class="st-lede">Utah sets a quarterly Medicaid case-mix index from PDPM-based MDS data for Medicaid residents.</p>
+        <p class="st-lede stale-hide">Utah sets a quarterly Medicaid case-mix index from PDPM-based MDS data for Medicaid residents.</p>
       </div>
       <p class="checked">Checked Dec 15, 2026 · <a href="#sources">6 sources</a></p>
     </section>
 
+    <p class="stale-note" id="stale-note" hidden>We are re-checking Utah's Medicaid rules. We last checked them on Dec 15, 2026, more than 90 days ago, so we hide the rule details until we confirm them with the state's documents.</p>
+
     <section class="snap-band" aria-labelledby="snap-h">
-      <div>
+      <div class="stale-hide">
         <p class="st-eyebrow" id="snap-h">Next date that moves your Medicaid rate</p>
         <p class="snap-days"><span id="snap-days">—</span> <span class="snap-unit">days</span></p><p class="snap-date"><span id="snap-when">Dec 31, 2026</span>. Assessments with an ARD in the quarter that ends that day set a later Medicaid rate. Each quarter sets the rate two quarters later.</p>
       </div>
@@ -78,12 +80,12 @@
       <div class="worth-row">
         <div class="worth-box"><p class="worth-k">Medicare, per day</p><p class="worth-v" id="w-day">—</p><p class="worth-s" id="w-day-s"></p></div>
         <div class="worth-box"><p class="worth-k">Medicare, 30-day stay</p><p class="worth-v" id="w-stay">—</p><p class="worth-s" id="w-stay-s"></p></div>
-        <div class="worth-box worth-mcaid"><p class="worth-k">Utah Medicaid</p><p class="worth-m" id="w-mcaid">—</p><p class="worth-s" id="w-mcaid-s"></p></div>
+        <div class="worth-box worth-mcaid stale-hide"><p class="worth-k">Utah Medicaid</p><p class="worth-m" id="w-mcaid">—</p><p class="worth-s" id="w-mcaid-s"></p></div>
       </div>
       <p class="worth-how" id="w-how"></p>
     </section>
 
-    <section class="rules" aria-labelledby="rules-h">
+    <section class="rules stale-hide" aria-labelledby="rules-h">
       <h2 id="rules-h">How Utah turns the MDS into a Medicaid rate</h2>
       <dl class="rule-grid"><div class="rule"><dt>Which MDS counts</dt><dd>Three months of MDS assessment data per quarter; assessments for intensive skilled add-on residents excluded; inaccurate or incomplete data excluded. Assessment types not confirmed.</dd></div><div class="rule"><dt>Snapshot</dt><dd>Quarterly, with lag: Jan-Mar MDS sets July 1 rates; Apr-Jun sets Oct 1; Jul-Sep sets Jan 1; Oct-Dec sets Apr 1. Data extracted around the last business day of the second month before the rate date.</dd></div><div class="rule"><dt>Late or missing MDS</dt><dd>Inaccurate or incomplete MDS excluded; state may withhold payments for late or inaccurate MDS. Facilities with under 20% Medicaid FFS days or under six months of data, and new facilities, get the state average CMI.</dd></div><div class="rule"><dt>Rate changes</dt><dd>Quarterly (case mix); inflation and FRV each July 1.</dd></div><div class="rule"><dt>Case-mix average</dt><dd>Facility-wide average case mix score of Medicaid residents, normalized (rate sheet &#x27;Case Mix Normal&#x27;), times a quarterly dollar conversion factor (base $107.64 for Jan-Mar 2026).</dd></div><div class="rule"><dt>State MDS reviews</dt><dd>No onsite case-mix audit program found. Department may exclude inaccurate or incomplete MDS and may withhold Title XIX payments until MDS submission or accuracy issues are fixed. Facilities can request a preview report to correct errors before each quarter.</dd></div></dl>
       <h3>What the MDS nurse must know</h3><ol class="points"><li>Request the MDS Case Mix Preview Report about two months before each rate quarter (around Nov 1, Feb 1, May 1, Aug 1) and correct MDS errors fast; corrections reach Medicaid with about a three-day lag.</li><li>Only Medicaid residents&#x27; assessments count toward the facility case mix, and inaccurate or incomplete records are dropped.</li><li>Late or inaccurate MDS submission can lead the state to withhold Medicaid payments.</li></ol>
@@ -116,7 +118,7 @@
     </div>
   </footer>
   <script src="/js/site-nav.js" defer></script>
-  <script id="state-data" type="application/json">{"code":"UT","name":"Utah","slug":"utah","status":"pdpm","statusLabel":"Medicaid uses PDPM","summary":"Utah sets a quarterly Medicaid case-mix index from PDPM-based MDS data for Medicaid residents.","components":"Not confirmed in primary text. R414-504 defines PDPM and the rate sheet column is 'Case Mix x Base PDPM'. A consultant guide says all five PDPM components with Medicare CMIs and the Salt Lake City wage index (unverified). Rate = case mix component (includes raw food) + flat rate component + property (FRV) component, plus add-ons (SRS, behavioral complex tiers).","snapshot":"2026-12-31","md":["03-31","06-30","09-30","12-31"],"snapKind":"quarter_end","snapNote":"Each quarter sets the rate two quarters later.","checks":["Every Medicare 5-day and IPA against the chart, before the ARD closes","The MDS items Utah Medicaid scores, on the assessments that count","Certifications and Triple Check before Medicare claims go out"],"n":97,"urban":79,"wi":0.9608,"wiMin":0.9107,"wiMax":0.9762,"vbp":0.9996,"pd":641.13,"rates":{"pt":77.45,"ot":72.1,"slp":28.92,"nursing":135.01,"nta":101.86,"non_case_mix":120.9},"snapText":"Assessments with an ARD in the quarter that ends that day set a later Medicaid rate. Each quarter sets the rate two quarters later.","mcaid":{"dep":["See the rules below","How much this moves the Medicaid rate depends on the groups and weights Utah uses."],"iv":["See the rules below","How much this moves the Medicaid rate depends on the groups and weights Utah uses."],"rest":["See the rules below","How much this moves the Medicaid rate depends on the groups and weights Utah uses."]},"ls":0.72}</script>
+  <script id="state-data" type="application/json">{"code":"UT","name":"Utah","slug":"utah","status":"pdpm","statusLabel":"Medicaid uses PDPM","summary":"Utah sets a quarterly Medicaid case-mix index from PDPM-based MDS data for Medicaid residents.","components":"Not confirmed in primary text. R414-504 defines PDPM and the rate sheet column is 'Case Mix x Base PDPM'. A consultant guide says all five PDPM components with Medicare CMIs and the Salt Lake City wage index (unverified). Rate = case mix component (includes raw food) + flat rate component + property (FRV) component, plus add-ons (SRS, behavioral complex tiers).","snapshot":"2026-12-31","md":["03-31","06-30","09-30","12-31"],"checked":"2026-12-15","snapKind":"quarter_end","snapNote":"Each quarter sets the rate two quarters later.","checks":["Every Medicare 5-day and IPA against the chart, before the ARD closes","The MDS items Utah Medicaid scores, on the assessments that count","Certifications and Triple Check before Medicare claims go out"],"n":97,"urban":79,"wi":0.9608,"wiMin":0.9107,"wiMax":0.9762,"vbp":0.9996,"pd":641.13,"rates":{"pt":77.45,"ot":72.1,"slp":28.92,"nursing":135.01,"nta":101.86,"non_case_mix":120.9},"snapText":"Assessments with an ARD in the quarter that ends that day set a later Medicaid rate. Each quarter sets the rate two quarters later.","mcaid":{"dep":["See the rules below","How much this moves the Medicaid rate depends on the groups and weights Utah uses."],"iv":["See the rules below","How much this moves the Medicaid rate depends on the groups and weights Utah uses."],"rest":["See the rules below","How much this moves the Medicaid rate depends on the groups and weights Utah uses."]},"ls":0.72}</script>
   <script src="/js/states.js" defer></script>
 </body>
 </html>

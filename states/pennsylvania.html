@@ -43,13 +43,15 @@
       <div>
         <p class="chip s-transitioning"><span class="sdot s-transitioning"></span>Moving Medicaid to PDPM</p>
         <h1>Pennsylvania</h1>
-        <p class="st-lede">Pennsylvania is blending its Medicaid case mix from RUG-III to PDPM nursing, reaching 100% PDPM on January 1, 2027.</p>
+        <p class="st-lede stale-hide">Pennsylvania is blending its Medicaid case mix from RUG-III to PDPM nursing, reaching 100% PDPM on January 1, 2027.</p>
       </div>
       <p class="checked">Checked Dec 15, 2026 · <a href="#sources">3 sources</a></p>
     </section>
 
+    <p class="stale-note" id="stale-note" hidden>We are re-checking Pennsylvania's Medicaid rules. We last checked them on Dec 15, 2026, more than 90 days ago, so we hide the rule details until we confirm them with the state's documents.</p>
+
     <section class="snap-band" aria-labelledby="snap-h">
-      <div>
+      <div class="stale-hide">
         <p class="st-eyebrow" id="snap-h">Next date that moves your Medicaid rate</p>
         <p class="snap-days"><span id="snap-days">—</span> <span class="snap-unit">days</span></p><p class="snap-date"><span id="snap-when">Feb 1, 2027</span>. The MDS on file that day sets the Medicaid rate. It sets the rate two months later.</p>
       </div>
@@ -78,12 +80,12 @@
       <div class="worth-row">
         <div class="worth-box"><p class="worth-k">Medicare, per day</p><p class="worth-v" id="w-day">—</p><p class="worth-s" id="w-day-s"></p></div>
         <div class="worth-box"><p class="worth-k">Medicare, 30-day stay</p><p class="worth-v" id="w-stay">—</p><p class="worth-s" id="w-stay-s"></p></div>
-        <div class="worth-box worth-mcaid"><p class="worth-k">Pennsylvania Medicaid</p><p class="worth-m" id="w-mcaid">—</p><p class="worth-s" id="w-mcaid-s"></p></div>
+        <div class="worth-box worth-mcaid stale-hide"><p class="worth-k">Pennsylvania Medicaid</p><p class="worth-m" id="w-mcaid">—</p><p class="worth-s" id="w-mcaid-s"></p></div>
       </div>
       <p class="worth-how" id="w-how"></p>
     </section>
 
-    <section class="rules" aria-labelledby="rules-h">
+    <section class="rules stale-hide" aria-labelledby="rules-h">
       <h2 id="rules-h">How Pennsylvania turns the MDS into a Medicaid rate</h2>
       <dl class="rule-grid"><div class="rule"><dt>Which MDS counts</dt><dd>Blend period (Apr-Dec 2026): most recent comprehensive assessment for the PDPM portion. From January 1, 2027: most recent classifiable assessment of any type. Residents in census if admitted on/before the picture date and not discharged return-not-anticipated.</dd></div><div class="rule"><dt>Snapshot</dt><dd>First day of the second month of each quarter: Feb 1 (July 1 rate), May 1 (October 1 rate), Aug 1 (January 1 rate), Nov 1 (April 1 rate).</dd></div><div class="rule"><dt>Late or missing MDS</dt><dd>No valid assessment in the time frame: lowest PDPM CMI for the MA CMI and highest PDPM CMI for the total facility CMI. Uncorrected error on a classifiable item = &#x27;no/not present&#x27;. No valid CMI report in time: same lowest/highest rule.</dd></div><div class="rule"><dt>Rate changes</dt><dd>Quarterly.</dd></div><div class="rule"><dt>Case-mix average</dt><dd>Facility MA CMI = mean of individual PDPM CMIs for MA residents on the picture-date CMI report (sets the quarterly resident care rate); statewide average MA CMI if no MA residents. Total facility CMI (all payers) from the February 1 picture date is used for price setting.</dd></div></dl>
       <h3>What the MDS nurse must know</h3><ol class="points"><li>Know the picture dates (Feb 1, May 1, Aug 1, Nov 1). A resident with no valid assessment gets the lowest PDPM CMI for the MA CMI.</li><li>Correct errors on classifiable items in the time frame; an uncorrected item is treated as &#x27;no/not present&#x27;.</li><li>Through December 2026 the PDPM portion uses the most recent comprehensive assessment; from January 2027 any most recent classifiable assessment (including quarterlies) counts.</li></ol>
@@ -116,7 +118,7 @@
     </div>
   </footer>
   <script src="/js/site-nav.js" defer></script>
-  <script id="state-data" type="application/json">{"code":"PA","name":"Pennsylvania","slug":"pennsylvania","status":"transitioning","statusLabel":"Moving Medicaid to PDPM","summary":"Pennsylvania is blending its Medicaid case mix from RUG-III to PDPM nursing, reaching 100% PDPM on January 1, 2027.","components":"PDPM nursing component only; PDPM CMI scores published by Pennsylvania Bulletin notice as 55 Pa. Code Appendix D (values not verified).","snapshot":"2027-02-01","md":["02-01","05-01","08-01","11-01"],"snapKind":"picture","snapNote":"It sets the rate two months later.","checks":["Every Medicare 5-day and IPA against the chart, before the ARD closes","Depression, restorative and function items on Medicaid MDS before each Pennsylvania picture date","Certifications and Triple Check before Medicare claims go out"],"n":656,"urban":534,"wi":0.8633,"wiMin":0.7903,"wiMax":1.0846,"vbp":0.9882,"pd":618.09,"rates":{"pt":77.45,"ot":72.1,"slp":28.92,"nursing":135.01,"nta":101.86,"non_case_mix":120.9},"snapText":"The MDS on file that day sets the Medicaid rate. It sets the rate two months later.","mcaid":{"dep":["Counts","Depression moves the PDPM nursing group that Pennsylvania Medicaid pays on."],"iv":["No Medicaid change","Pennsylvania Medicaid uses the nursing part of PDPM only."],"rest":["Counts","Two or more restorative programs move the nursing group in reduced physical function."]},"ls":0.72}</script>
+  <script id="state-data" type="application/json">{"code":"PA","name":"Pennsylvania","slug":"pennsylvania","status":"transitioning","statusLabel":"Moving Medicaid to PDPM","summary":"Pennsylvania is blending its Medicaid case mix from RUG-III to PDPM nursing, reaching 100% PDPM on January 1, 2027.","components":"PDPM nursing component only; PDPM CMI scores published by Pennsylvania Bulletin notice as 55 Pa. Code Appendix D (values not verified).","snapshot":"2027-02-01","md":["02-01","05-01","08-01","11-01"],"checked":"2026-12-15","snapKind":"picture","snapNote":"It sets the rate two months later.","checks":["Every Medicare 5-day and IPA against the chart, before the ARD closes","Depression, restorative and function items on Medicaid MDS before each Pennsylvania picture date","Certifications and Triple Check before Medicare claims go out"],"n":656,"urban":534,"wi":0.8633,"wiMin":0.7903,"wiMax":1.0846,"vbp":0.9882,"pd":618.09,"rates":{"pt":77.45,"ot":72.1,"slp":28.92,"nursing":135.01,"nta":101.86,"non_case_mix":120.9},"snapText":"The MDS on file that day sets the Medicaid rate. It sets the rate two months later.","mcaid":{"dep":["Counts","Depression moves the PDPM nursing group that Pennsylvania Medicaid pays on."],"iv":["No Medicaid change","Pennsylvania Medicaid uses the nursing part of PDPM only."],"rest":["Counts","Two or more restorative programs move the nursing group in reduced physical function."]},"ls":0.72}</script>
   <script src="/js/states.js" defer></script>
 </body>
 </html>

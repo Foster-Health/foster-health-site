@@ -43,13 +43,15 @@
       <div>
         <p class="chip s-pdpm"><span class="sdot s-pdpm"></span>Medicaid uses PDPM</p>
         <h1>Wisconsin</h1>
-        <p class="st-lede">Wisconsin prices each Medicaid claim from the HIPPS code on the MDS, using the PDPM nursing and NTA groups.</p>
+        <p class="st-lede stale-hide">Wisconsin prices each Medicaid claim from the HIPPS code on the MDS, using the PDPM nursing and NTA groups.</p>
       </div>
       <p class="checked">Checked Dec 15, 2026 · <a href="#sources">4 sources</a></p>
     </section>
 
+    <p class="stale-note" id="stale-note" hidden>We are re-checking Wisconsin's Medicaid rules. We last checked them on Dec 15, 2026, more than 90 days ago, so we hide the rule details until we confirm them with the state's documents.</p>
+
     <section class="snap-band" aria-labelledby="snap-h">
-      <div>
+      <div class="stale-hide">
         <p class="st-eyebrow" id="snap-h">Next date that moves your Medicaid rate</p>
         <p class="snap-none">No single date. Each new assessment changes that resident&#x27;s Medicaid rate when it takes effect.</p>
       </div>
@@ -78,12 +80,12 @@
       <div class="worth-row">
         <div class="worth-box"><p class="worth-k">Medicare, per day</p><p class="worth-v" id="w-day">—</p><p class="worth-s" id="w-day-s"></p></div>
         <div class="worth-box"><p class="worth-k">Medicare, 30-day stay</p><p class="worth-v" id="w-stay">—</p><p class="worth-s" id="w-stay-s"></p></div>
-        <div class="worth-box worth-mcaid"><p class="worth-k">Wisconsin Medicaid</p><p class="worth-m" id="w-mcaid">—</p><p class="worth-s" id="w-mcaid-s"></p></div>
+        <div class="worth-box worth-mcaid stale-hide"><p class="worth-k">Wisconsin Medicaid</p><p class="worth-m" id="w-mcaid">—</p><p class="worth-s" id="w-mcaid-s"></p></div>
       </div>
       <p class="worth-how" id="w-how"></p>
     </section>
 
-    <section class="rules" aria-labelledby="rules-h">
+    <section class="rules stale-hide" aria-labelledby="rules-h">
       <h2 id="rules-h">How Wisconsin turns the MDS into a Medicaid rate</h2>
       <dl class="rule-grid"><div class="rule"><dt>Which MDS counts</dt><dd>Active OBRA assessments, PPS 5-day, IPA and combined OBRA/PPS assessments. OSAs, Medicare Part A PPS discharge assessments and assessments submitted only to Medicare Advantage plans are not valid for billing. The 5-day may carry over after a Medicare-to-Medicaid change until the next required assessment.</dd></div><div class="rule"><dt>Snapshot</dt><dd>None: HIPPS from the active assessment applies from the ARD (or admission date) to the day before the next assessment&#x27;s ARD.</dd></div><div class="rule"><dt>Late or missing MDS</dt><dd>Default HIPPS ZZZZZ (lowest CMIs) when the assessment is more than 92 days old, for late admission assessments (ARD more than 14 days after admission; default for the late days), and for residents discharged before an assessment.</dd></div><div class="rule"><dt>Rate changes</dt><dd>Per-resident with each new assessment; base allowances set annually (state fiscal year from July 1) in the Methods of Implementation.</dd></div><div class="rule"><dt>Case-mix average</dt><dd>Resident-specific: each Medicaid FFS claim carries the resident&#x27;s 5-character HIPPS code and is priced from its NPG (3rd character) and NTA (4th character) CMIs. All-resident non-DD CMIs per quarter are used only for cost allocation.</dd></div><div class="rule"><dt>State MDS reviews</dt><dd>DHS reviews HIPPS codes and MDS data to check billing at the right PDPM level; over-coding may lead to claim recoupment or referral to the Office of the Inspector General. Facilities correct HIPPS codes by revised claims.</dd></div></dl>
       <h3>What the MDS nurse must know</h3><ol class="points"><li>The full 5-character HIPPS code must be on the Medicaid claim even though OBRA-only MDS shows a shorter code.</li><li>Both the nursing group and the NTA group pay in Wisconsin, so NTA comorbidities coded on OBRA assessments matter for Medicaid.</li><li>Do not bill from an OSA or a Part A PPS discharge assessment; an assessment older than 92 days falls to ZZZZZ.</li></ol>
@@ -116,7 +118,7 @@
     </div>
   </footer>
   <script src="/js/site-nav.js" defer></script>
-  <script id="state-data" type="application/json">{"code":"WI","name":"Wisconsin","slug":"wisconsin","status":"pdpm","statusLabel":"Medicaid uses PDPM","summary":"Wisconsin prices each Medicaid claim from the HIPPS code on the MDS, using the PDPM nursing and NTA groups.","components":"PDPM Nursing Payment Group (NPG) and NTA, using the Medicare PPS CMIs for those components with no variable per diem (durational) factor. NPG CMI weights the Direct Care - Nursing allowance; NTA CMI weights the Direct Care - Other Supplies and Services base. PT, OT and SLP characters are on the claim but are not case-mix adjusted. Special fixed CMIs for bed hold (0.32/0.32), DD, ventilator and hospice room and board classes.","snapshot":null,"md":[],"snapKind":"per_resident","snapNote":"","checks":["Every Medicare 5-day and IPA against the chart, before the ARD closes","Nursing and NTA items on every Medicaid MDS, since each one sets that resident's rate","Certifications and Triple Check before Medicare claims go out"],"n":323,"urban":194,"wi":0.9164,"wiMin":0.8451,"wiMax":1.0686,"vbp":0.9888,"pd":621.4,"rates":{"pt":77.45,"ot":72.1,"slp":28.92,"nursing":135.01,"nta":101.86,"non_case_mix":120.9},"snapText":"No single date. Each new assessment changes that resident's Medicaid rate when it takes effect.","mcaid":{"dep":["Counts","Depression moves the PDPM nursing group that Wisconsin Medicaid pays on."],"iv":["Counts","Wisconsin Medicaid scores NTA points as well as nursing."],"rest":["Counts","Two or more restorative programs move the nursing group in reduced physical function."]},"ls":0.72}</script>
+  <script id="state-data" type="application/json">{"code":"WI","name":"Wisconsin","slug":"wisconsin","status":"pdpm","statusLabel":"Medicaid uses PDPM","summary":"Wisconsin prices each Medicaid claim from the HIPPS code on the MDS, using the PDPM nursing and NTA groups.","components":"PDPM Nursing Payment Group (NPG) and NTA, using the Medicare PPS CMIs for those components with no variable per diem (durational) factor. NPG CMI weights the Direct Care - Nursing allowance; NTA CMI weights the Direct Care - Other Supplies and Services base. PT, OT and SLP characters are on the claim but are not case-mix adjusted. Special fixed CMIs for bed hold (0.32/0.32), DD, ventilator and hospice room and board classes.","snapshot":null,"md":[],"checked":"2026-12-15","snapKind":"per_resident","snapNote":"","checks":["Every Medicare 5-day and IPA against the chart, before the ARD closes","Nursing and NTA items on every Medicaid MDS, since each one sets that resident's rate","Certifications and Triple Check before Medicare claims go out"],"n":323,"urban":194,"wi":0.9164,"wiMin":0.8451,"wiMax":1.0686,"vbp":0.9888,"pd":621.4,"rates":{"pt":77.45,"ot":72.1,"slp":28.92,"nursing":135.01,"nta":101.86,"non_case_mix":120.9},"snapText":"No single date. Each new assessment changes that resident's Medicaid rate when it takes effect.","mcaid":{"dep":["Counts","Depression moves the PDPM nursing group that Wisconsin Medicaid pays on."],"iv":["Counts","Wisconsin Medicaid scores NTA points as well as nursing."],"rest":["Counts","Two or more restorative programs move the nursing group in reduced physical function."]},"ls":0.72}</script>
   <script src="/js/states.js" defer></script>
 </body>
 </html>

@@ -43,13 +43,15 @@
       <div>
         <p class="chip s-pdpm"><span class="sdot s-pdpm"></span>Medicaid uses PDPM</p>
         <h1>Hawaii</h1>
-        <p class="st-lede">Hawaii adjusts the Medicaid direct care rate by the PDPM case mix of all residents, twice a year.</p>
+        <p class="st-lede stale-hide">Hawaii adjusts the Medicaid direct care rate by the PDPM case mix of all residents, twice a year.</p>
       </div>
       <p class="checked">Checked Dec 15, 2026 · <a href="#sources">2 sources</a></p>
     </section>
 
+    <p class="stale-note" id="stale-note" hidden>We are re-checking Hawaii's Medicaid rules. We last checked them on Dec 15, 2026, more than 90 days ago, so we hide the rule details until we confirm them with the state's documents.</p>
+
     <section class="snap-band" aria-labelledby="snap-h">
-      <div>
+      <div class="stale-hide">
         <p class="st-eyebrow" id="snap-h">Next date that moves your Medicaid rate</p>
         <p class="snap-days"><span id="snap-days">—</span> <span class="snap-unit">days</span></p><p class="snap-date"><span id="snap-when">Feb 1, 2027</span>. The MDS on file that day sets the Medicaid rate. Two dates set each January 1 and July 1 rate.</p>
       </div>
@@ -78,12 +80,12 @@
       <div class="worth-row">
         <div class="worth-box"><p class="worth-k">Medicare, per day</p><p class="worth-v" id="w-day">—</p><p class="worth-s" id="w-day-s"></p></div>
         <div class="worth-box"><p class="worth-k">Medicare, 30-day stay</p><p class="worth-v" id="w-stay">—</p><p class="worth-s" id="w-stay-s"></p></div>
-        <div class="worth-box worth-mcaid"><p class="worth-k">Hawaii Medicaid</p><p class="worth-m" id="w-mcaid">—</p><p class="worth-s" id="w-mcaid-s"></p></div>
+        <div class="worth-box worth-mcaid stale-hide"><p class="worth-k">Hawaii Medicaid</p><p class="worth-m" id="w-mcaid">—</p><p class="worth-s" id="w-mcaid-s"></p></div>
       </div>
       <p class="worth-how" id="w-how"></p>
     </section>
 
-    <section class="rules" aria-labelledby="rules-h">
+    <section class="rules stale-hide" aria-labelledby="rules-h">
       <h2 id="rules-h">How Hawaii turns the MDS into a Medicaid rate</h2>
       <dl class="rule-grid"><div class="rule"><dt>Which MDS counts</dt><dd>All residents in the facility at each point-in-time date.</dd></div><div class="rule"><dt>Snapshot</dt><dd>January 1 rate uses May 1 and August 1; July 1 rate uses November 1 and February 1.</dd></div><div class="rule"><dt>Rate changes</dt><dd>Semiannual (January 1 and July 1) for case mix; component prices inflated each rate period.</dd></div><div class="rule"><dt>Case-mix average</dt><dd>Facility-wide weighted average case mix of all residents (not Medicaid-only).</dd></div></dl>
       <h3>What the MDS nurse must know</h3><ol class="points"><li>The CMI uses all residents, so Medicare and private-pay assessments also move the Medicaid rate.</li><li>Residents on May 1, August 1, November 1 and February 1 set the next semiannual rate; have current, accurate assessments for those dates.</li></ol>
@@ -116,7 +118,7 @@
     </div>
   </footer>
   <script src="/js/site-nav.js" defer></script>
-  <script id="state-data" type="application/json">{"code":"HI","name":"Hawaii","slug":"hawaii","status":"pdpm","statusLabel":"Medicaid uses PDPM","summary":"Hawaii adjusts the Medicaid direct care rate by the PDPM case mix of all residents, twice a year.","components":"PDPM case mix applies to the direct care component only; the SPA does not name the PDPM component(s) or CMI version.","snapshot":"2027-02-01","md":["02-01","05-01","08-01","11-01"],"snapKind":"picture","snapNote":"Two dates set each January 1 and July 1 rate.","checks":["Every Medicare 5-day and IPA against the chart, before the ARD closes","The MDS items Hawaii Medicaid scores, on the assessments that count","Certifications and Triple Check before Medicare claims go out"],"n":43,"urban":31,"wi":1.1264,"wiMin":1.1163,"wiMax":1.2208,"vbp":1.0,"pd":722.49,"rates":{"pt":77.45,"ot":72.1,"slp":28.92,"nursing":135.01,"nta":101.86,"non_case_mix":120.9},"snapText":"The MDS on file that day sets the Medicaid rate. Two dates set each January 1 and July 1 rate.","mcaid":{"dep":["See the rules below","How much this moves the Medicaid rate depends on the groups and weights Hawaii uses."],"iv":["See the rules below","How much this moves the Medicaid rate depends on the groups and weights Hawaii uses."],"rest":["See the rules below","How much this moves the Medicaid rate depends on the groups and weights Hawaii uses."]},"ls":0.72}</script>
+  <script id="state-data" type="application/json">{"code":"HI","name":"Hawaii","slug":"hawaii","status":"pdpm","statusLabel":"Medicaid uses PDPM","summary":"Hawaii adjusts the Medicaid direct care rate by the PDPM case mix of all residents, twice a year.","components":"PDPM case mix applies to the direct care component only; the SPA does not name the PDPM component(s) or CMI version.","snapshot":"2027-02-01","md":["02-01","05-01","08-01","11-01"],"checked":"2026-12-15","snapKind":"picture","snapNote":"Two dates set each January 1 and July 1 rate.","checks":["Every Medicare 5-day and IPA against the chart, before the ARD closes","The MDS items Hawaii Medicaid scores, on the assessments that count","Certifications and Triple Check before Medicare claims go out"],"n":43,"urban":31,"wi":1.1264,"wiMin":1.1163,"wiMax":1.2208,"vbp":1.0,"pd":722.49,"rates":{"pt":77.45,"ot":72.1,"slp":28.92,"nursing":135.01,"nta":101.86,"non_case_mix":120.9},"snapText":"The MDS on file that day sets the Medicaid rate. Two dates set each January 1 and July 1 rate.","mcaid":{"dep":["See the rules below","How much this moves the Medicaid rate depends on the groups and weights Hawaii uses."],"iv":["See the rules below","How much this moves the Medicaid rate depends on the groups and weights Hawaii uses."],"rest":["See the rules below","How much this moves the Medicaid rate depends on the groups and weights Hawaii uses."]},"ls":0.72}</script>
   <script src="/js/states.js" defer></script>
 </body>
 </html>

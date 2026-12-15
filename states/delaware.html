@@ -43,13 +43,15 @@
       <div>
         <p class="chip s-unknown"><span class="sdot s-unknown"></span>Being checked</p>
         <h1>Delaware</h1>
-        <p class="st-lede">We could not confirm Delaware&#x27;s current Medicaid case-mix method from the state&#x27;s own documents.</p>
+        <p class="st-lede stale-hide">We could not confirm Delaware&#x27;s current Medicaid case-mix method from the state&#x27;s own documents.</p>
       </div>
       <p class="checked">Checked Dec 15, 2026 · <a href="#sources">3 sources</a></p>
     </section>
 
+    <p class="stale-note" id="stale-note" hidden>We are re-checking Delaware's Medicaid rules. We last checked them on Dec 15, 2026, more than 90 days ago, so we hide the rule details until we confirm them with the state's documents.</p>
+
     <section class="snap-band" aria-labelledby="snap-h">
-      <div>
+      <div class="stale-hide">
         <p class="st-eyebrow" id="snap-h">Next date that moves your Medicaid rate</p>
         <p class="snap-none">Date not confirmed yet.</p>
       </div>
@@ -78,12 +80,12 @@
       <div class="worth-row">
         <div class="worth-box"><p class="worth-k">Medicare, per day</p><p class="worth-v" id="w-day">—</p><p class="worth-s" id="w-day-s"></p></div>
         <div class="worth-box"><p class="worth-k">Medicare, 30-day stay</p><p class="worth-v" id="w-stay">—</p><p class="worth-s" id="w-stay-s"></p></div>
-        <div class="worth-box worth-mcaid"><p class="worth-k">Delaware Medicaid</p><p class="worth-m" id="w-mcaid">—</p><p class="worth-s" id="w-mcaid-s"></p></div>
+        <div class="worth-box worth-mcaid stale-hide"><p class="worth-k">Delaware Medicaid</p><p class="worth-m" id="w-mcaid">—</p><p class="worth-s" id="w-mcaid-s"></p></div>
       </div>
       <p class="worth-how" id="w-how"></p>
     </section>
 
-    <section class="rules" aria-labelledby="rules-h">
+    <section class="rules stale-hide" aria-labelledby="rules-h">
       <h2 id="rules-h">How Delaware turns the MDS into a Medicaid rate</h2>
       <p class="muted">We are checking this state's rules now.</p>
 
@@ -116,7 +118,7 @@
     </div>
   </footer>
   <script src="/js/site-nav.js" defer></script>
-  <script id="state-data" type="application/json">{"code":"DE","name":"Delaware","slug":"delaware","status":"unknown","statusLabel":"Being checked","summary":"We could not confirm Delaware's current Medicaid case-mix method from the state's own documents.","components":"","snapshot":null,"md":[],"snapKind":"unknown","snapNote":"","checks":["Every Medicare 5-day and IPA against the chart, before the ARD closes","Certifications and Triple Check before Medicare claims go out","Diagnosis queries to providers, answered by text or email"],"n":44,"urban":32,"wi":1.0876,"wiMin":0.959,"wiMax":1.1089,"vbp":0.994,"pd":696.06,"rates":{"pt":77.45,"ot":72.1,"slp":28.92,"nursing":135.01,"nta":101.86,"non_case_mix":120.9},"snapText":"Date not confirmed yet.","mcaid":{"dep":["Being checked","We are checking how Delaware Medicaid scores the MDS."],"iv":["Being checked","We are checking how Delaware Medicaid scores the MDS."],"rest":["Being checked","We are checking how Delaware Medicaid scores the MDS."]},"ls":0.72}</script>
+  <script id="state-data" type="application/json">{"code":"DE","name":"Delaware","slug":"delaware","status":"unknown","statusLabel":"Being checked","summary":"We could not confirm Delaware's current Medicaid case-mix method from the state's own documents.","components":"","snapshot":null,"md":[],"checked":"2026-12-15","snapKind":"unknown","snapNote":"","checks":["Every Medicare 5-day and IPA against the chart, before the ARD closes","Certifications and Triple Check before Medicare claims go out","Diagnosis queries to providers, answered by text or email"],"n":44,"urban":32,"wi":1.0876,"wiMin":0.959,"wiMax":1.1089,"vbp":0.994,"pd":696.06,"rates":{"pt":77.45,"ot":72.1,"slp":28.92,"nursing":135.01,"nta":101.86,"non_case_mix":120.9},"snapText":"Date not confirmed yet.","mcaid":{"dep":["Being checked","We are checking how Delaware Medicaid scores the MDS."],"iv":["Being checked","We are checking how Delaware Medicaid scores the MDS."],"rest":["Being checked","We are checking how Delaware Medicaid scores the MDS."]},"ls":0.72}</script>
   <script src="/js/states.js" defer></script>
 </body>
 </html>

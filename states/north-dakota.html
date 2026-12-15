@@ -43,13 +43,15 @@
       <div>
         <p class="chip s-pdpm"><span class="sdot s-pdpm"></span>Medicaid uses PDPM</p>
         <h1>North Dakota</h1>
-        <p class="st-lede">North Dakota pays each resident on its own PDPM blend: nursing 60%, SLP 20% and NTA 20%.</p>
+        <p class="st-lede stale-hide">North Dakota pays each resident on its own PDPM blend: nursing 60%, SLP 20% and NTA 20%.</p>
       </div>
       <p class="checked">Checked Dec 15, 2026 · <a href="#sources">3 sources</a></p>
     </section>
 
+    <p class="stale-note" id="stale-note" hidden>We are re-checking North Dakota's Medicaid rules. We last checked them on Dec 15, 2026, more than 90 days ago, so we hide the rule details until we confirm them with the state's documents.</p>
+
     <section class="snap-band" aria-labelledby="snap-h">
-      <div>
+      <div class="stale-hide">
         <p class="st-eyebrow" id="snap-h">Next date that moves your Medicaid rate</p>
         <p class="snap-none">No single date. Each new assessment changes that resident&#x27;s Medicaid rate when it takes effect.</p>
       </div>
@@ -78,12 +80,12 @@
       <div class="worth-row">
         <div class="worth-box"><p class="worth-k">Medicare, per day</p><p class="worth-v" id="w-day">—</p><p class="worth-s" id="w-day-s"></p></div>
         <div class="worth-box"><p class="worth-k">Medicare, 30-day stay</p><p class="worth-v" id="w-stay">—</p><p class="worth-s" id="w-stay-s"></p></div>
-        <div class="worth-box worth-mcaid"><p class="worth-k">North Dakota Medicaid</p><p class="worth-m" id="w-mcaid">—</p><p class="worth-s" id="w-mcaid-s"></p></div>
+        <div class="worth-box worth-mcaid stale-hide"><p class="worth-k">North Dakota Medicaid</p><p class="worth-m" id="w-mcaid">—</p><p class="worth-s" id="w-mcaid-s"></p></div>
       </div>
       <p class="worth-how" id="w-how"></p>
     </section>
 
-    <section class="rules" aria-labelledby="rules-h">
+    <section class="rules stale-hide" aria-labelledby="rules-h">
       <h2 id="rules-h">How North Dakota turns the MDS into a Medicaid rate</h2>
       <dl class="rule-grid"><div class="rule"><dt>Which MDS counts</dt><dd>Resident MDS assessments; classification can change only within 14 days after admission or return from a hospital stay and every three months after that.</dd></div><div class="rule"><dt>Snapshot</dt><dd>None (resident-specific).</dd></div><div class="rule"><dt>Late or missing MDS</dt><dd>If any component letter is Z (default), the classification is ZZZ. Penalty rules for late assessments not confirmed.</dd></div><div class="rule"><dt>Rate changes</dt><dd>Facility rates change each January 1 (annual cost reports); resident classification changes with assessments.</dd></div><div class="rule"><dt>Case-mix average</dt><dd>Resident-specific: facility daily base rate x the resident&#x27;s blended ND PDPM CMI. Rate equalization: Medicaid and private-pay residents are charged the same rate for the same classification.</dd></div><div class="rule"><dt>State MDS reviews</dt><dd>Not confirmed in this research. Residents may review supporting documentation and appeal their classification; the facility must give the classification notice within three business days (NDCC 50-24.4-01.1(4)).</dd></div></dl>
       <h3>What the MDS nurse must know</h3><ol class="points"><li>SLP and NTA items count in North Dakota (20% each), so swallowing, mechanically altered diet, cognitive status and NTA comorbidities on OBRA assessments affect the Medicaid and private-pay rate.</li><li>Give the resident the classification notice within three business days.</li><li>A default letter in any component makes the whole classification ZZZ.</li></ol>
@@ -116,7 +118,7 @@
     </div>
   </footer>
   <script src="/js/site-nav.js" defer></script>
-  <script id="state-data" type="application/json">{"code":"ND","name":"North Dakota","slug":"north-dakota","status":"pdpm","statusLabel":"Medicaid uses PDPM","summary":"North Dakota pays each resident on its own PDPM blend: nursing 60%, SLP 20% and NTA 20%.","components":"State-adjusted 'ND PDPM' with three PDPM components: SLP (20%), Nursing (60%), NTA (20%). Classification is a three-letter code (SLP, nursing, NTA); 1,801 classifications. Nursing uses the hierarchical method; nursing CMIs in the manual (e.g., PBC1 1.07, PA1/default 0.62) match the current CMS nursing CMIs. Default letters: SLP Z 0.64, nursing Z 0.62, NTA Z 0.68.","snapshot":null,"md":[],"snapKind":"per_resident","snapNote":"","checks":["Every Medicare 5-day and IPA against the chart, before the ARD closes","Nursing and NTA items on every Medicaid MDS, since each one sets that resident's rate","Certifications and Triple Check before Medicare claims go out"],"n":72,"urban":24,"wi":0.812,"wiMin":0.7644,"wiMax":0.8689,"vbp":0.9934,"pd":596.73,"rates":{"pt":88.3,"ot":81.1,"slp":36.44,"nursing":128.99,"nta":97.32,"non_case_mix":123.14},"snapText":"No single date. Each new assessment changes that resident's Medicaid rate when it takes effect.","mcaid":{"dep":["Counts","Depression moves the PDPM nursing group that North Dakota Medicaid pays on."],"iv":["Counts","North Dakota Medicaid scores NTA points as well as nursing."],"rest":["Counts","Two or more restorative programs move the nursing group in reduced physical function."]},"ls":0.72}</script>
+  <script id="state-data" type="application/json">{"code":"ND","name":"North Dakota","slug":"north-dakota","status":"pdpm","statusLabel":"Medicaid uses PDPM","summary":"North Dakota pays each resident on its own PDPM blend: nursing 60%, SLP 20% and NTA 20%.","components":"State-adjusted 'ND PDPM' with three PDPM components: SLP (20%), Nursing (60%), NTA (20%). Classification is a three-letter code (SLP, nursing, NTA); 1,801 classifications. Nursing uses the hierarchical method; nursing CMIs in the manual (e.g., PBC1 1.07, PA1/default 0.62) match the current CMS nursing CMIs. Default letters: SLP Z 0.64, nursing Z 0.62, NTA Z 0.68.","snapshot":null,"md":[],"checked":"2026-12-15","snapKind":"per_resident","snapNote":"","checks":["Every Medicare 5-day and IPA against the chart, before the ARD closes","Nursing and NTA items on every Medicaid MDS, since each one sets that resident's rate","Certifications and Triple Check before Medicare claims go out"],"n":72,"urban":24,"wi":0.812,"wiMin":0.7644,"wiMax":0.8689,"vbp":0.9934,"pd":596.73,"rates":{"pt":88.3,"ot":81.1,"slp":36.44,"nursing":128.99,"nta":97.32,"non_case_mix":123.14},"snapText":"No single date. Each new assessment changes that resident's Medicaid rate when it takes effect.","mcaid":{"dep":["Counts","Depression moves the PDPM nursing group that North Dakota Medicaid pays on."],"iv":["Counts","North Dakota Medicaid scores NTA points as well as nursing."],"rest":["Counts","Two or more restorative programs move the nursing group in reduced physical function."]},"ls":0.72}</script>
   <script src="/js/states.js" defer></script>
 </body>
 </html>

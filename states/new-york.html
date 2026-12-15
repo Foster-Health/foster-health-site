@@ -43,13 +43,15 @@
       <div>
         <p class="chip s-proposed"><span class="sdot s-proposed"></span>PDPM proposed</p>
         <h1>New York</h1>
-        <p class="st-lede">New York froze its RUG-III Medicaid case mix in July 2023 and has proposed the PDPM nursing component.</p>
+        <p class="st-lede stale-hide">New York froze its RUG-III Medicaid case mix in July 2023 and has proposed the PDPM nursing component.</p>
       </div>
       <p class="checked">Checked Dec 15, 2026 · <a href="#sources">3 sources</a></p>
     </section>
 
+    <p class="stale-note" id="stale-note" hidden>We are re-checking New York's Medicaid rules. We last checked them on Dec 15, 2026, more than 90 days ago, so we hide the rule details until we confirm them with the state's documents.</p>
+
     <section class="snap-band" aria-labelledby="snap-h">
-      <div>
+      <div class="stale-hide">
         <p class="st-eyebrow" id="snap-h">Next date that moves your Medicaid rate</p>
         <p class="snap-none">None. The Medicaid rate here does not move with the MDS.</p>
       </div>
@@ -78,12 +80,12 @@
       <div class="worth-row">
         <div class="worth-box"><p class="worth-k">Medicare, per day</p><p class="worth-v" id="w-day">—</p><p class="worth-s" id="w-day-s"></p></div>
         <div class="worth-box"><p class="worth-k">Medicare, 30-day stay</p><p class="worth-v" id="w-stay">—</p><p class="worth-s" id="w-stay-s"></p></div>
-        <div class="worth-box worth-mcaid"><p class="worth-k">New York Medicaid</p><p class="worth-m" id="w-mcaid">—</p><p class="worth-s" id="w-mcaid-s"></p></div>
+        <div class="worth-box worth-mcaid stale-hide"><p class="worth-k">New York Medicaid</p><p class="worth-m" id="w-mcaid">—</p><p class="worth-s" id="w-mcaid-s"></p></div>
       </div>
       <p class="worth-how" id="w-how"></p>
     </section>
 
-    <section class="rules" aria-labelledby="rules-h">
+    <section class="rules stale-hide" aria-labelledby="rules-h">
       <h2 id="rules-h">How New York turns the MDS into a Medicaid rate</h2>
       <dl class="rule-grid"><div class="rule"><dt>Which MDS counts</dt><dd>Before the freeze: all Medicaid-only assessments submitted to CMS in the six-month window. Proposed PDPM method: not found.</dd></div><div class="rule"><dt>Snapshot</dt><dd>No picture date before the freeze (six-month windows: April-September for January; October-March for July). No case-mix updates since July 1, 2023.</dd></div><div class="rule"><dt>Rate changes</dt><dd>Semiannual (January and July) before the freeze; frozen since July 1, 2023.</dd></div><div class="rule"><dt>Case-mix average</dt><dd>Before the freeze: Medicaid-only case mix from all Medicaid assessments submitted to CMS in the prior six months, adjusting the direct component of the price.</dd></div></dl>
       <h3>What the MDS nurse must know</h3><ol class="points"><li>Current MDS coding does not change today&#x27;s NY Medicaid rate because case mix is frozen.</li><li>Complete I0020B, J2100 and O0400D on all assessments; DOH uses this data to build the PDPM method.</li><li>The proposed method is nursing-component based, so nursing items will matter most when acuity adjustment resumes.</li></ol>
@@ -116,7 +118,7 @@
     </div>
   </footer>
   <script src="/js/site-nav.js" defer></script>
-  <script id="state-data" type="application/json">{"code":"NY","name":"New York","slug":"new-york","status":"proposed","statusLabel":"PDPM proposed","summary":"New York froze its RUG-III Medicaid case mix in July 2023 and has proposed the PDPM nursing component.","components":"Current: RUG-III case mix frozen at the July 1, 2023 adjustment. Proposed (August 2026, per LeadingAge NY): PDPM nursing component. DOH/MSLC analysis found only nursing and NTA reliably derivable.","snapshot":null,"md":[],"snapKind":"none","snapNote":"","checks":["Every Medicare 5-day and IPA against the chart, before the ARD closes","Certifications and Triple Check before Medicare claims go out","Ready for PDPM-based Medicaid when New York switches"],"n":592,"urban":515,"wi":1.2632,"wiMin":0.8451,"wiMax":1.3354,"vbp":0.9891,"pd":771.12,"rates":{"pt":77.45,"ot":72.1,"slp":28.92,"nursing":135.01,"nta":101.86,"non_case_mix":120.9},"snapText":"None. The Medicaid rate here does not move with the MDS.","mcaid":{"dep":["No Medicaid change","New York Medicaid does not move with the MDS."],"iv":["No Medicaid change","New York Medicaid does not move with the MDS."],"rest":["No Medicaid change","New York Medicaid does not move with the MDS."]},"ls":0.72}</script>
+  <script id="state-data" type="application/json">{"code":"NY","name":"New York","slug":"new-york","status":"proposed","statusLabel":"PDPM proposed","summary":"New York froze its RUG-III Medicaid case mix in July 2023 and has proposed the PDPM nursing component.","components":"Current: RUG-III case mix frozen at the July 1, 2023 adjustment. Proposed (August 2026, per LeadingAge NY): PDPM nursing component. DOH/MSLC analysis found only nursing and NTA reliably derivable.","snapshot":null,"md":[],"checked":"2026-12-15","snapKind":"none","snapNote":"","checks":["Every Medicare 5-day and IPA against the chart, before the ARD closes","Certifications and Triple Check before Medicare claims go out","Ready for PDPM-based Medicaid when New York switches"],"n":592,"urban":515,"wi":1.2632,"wiMin":0.8451,"wiMax":1.3354,"vbp":0.9891,"pd":771.12,"rates":{"pt":77.45,"ot":72.1,"slp":28.92,"nursing":135.01,"nta":101.86,"non_case_mix":120.9},"snapText":"None. The Medicaid rate here does not move with the MDS.","mcaid":{"dep":["No Medicaid change","New York Medicaid does not move with the MDS."],"iv":["No Medicaid change","New York Medicaid does not move with the MDS."],"rest":["No Medicaid change","New York Medicaid does not move with the MDS."]},"ls":0.72}</script>
   <script src="/js/states.js" defer></script>
 </body>
 </html>

@@ -1,0 +1,60 @@
+name: States watch
+
+# Every Monday, read each source behind the /states pages and report what changed.
+# See scripts/states/README.md. Saved copies live on the states-watch-data branch.
+
+on:
+  schedule:
+    - cron: "0 13 * * 1"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: states-watch
+  cancel-in-progress: false
+
+jobs:
+  watch:
+    name: Check state sources
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - name: Check out code
+        uses: actions/checkout@v6
+
+      - name: Check out saved copies
+        run: |
+          if git ls-remote --exit-code --heads origin states-watch-data >/dev/null; then
+            git clone --quiet --depth 1 --branch states-watch-data \
+              "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" .states-watch
+          else
+            git init --quiet -b states-watch-data .states-watch
+            git -C .states-watch remote add origin "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          fi
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Set up Node
+        uses: actions/setup-node@v6
+        with:
+          node-version: 22
+
+      - name: Read sources and report
+        run: node scripts/states/watch.js --state-dir .states-watch
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          STATES_WATCH_ASSIGNEE: pgargfoster98
+          RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          STATES_WATCH_TO: ${{ secrets.STATES_WATCH_TO }}
+
+      - name: Save copies
+        run: |
+          cd .states-watch
+          git config user.name "states-watch"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git diff --cached --quiet || git commit --quiet -m "States watch $(date -u +%F)"
+          git push --quiet origin states-watch-data

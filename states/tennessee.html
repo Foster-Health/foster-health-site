@@ -43,13 +43,15 @@
       <div>
         <p class="chip s-pdpm"><span class="sdot s-pdpm"></span>Medicaid uses PDPM</p>
         <h1>Tennessee</h1>
-        <p class="st-lede">Tennessee adjusts the Medicaid direct care rate by a time-weighted PDPM nursing case mix, twice a year.</p>
+        <p class="st-lede stale-hide">Tennessee adjusts the Medicaid direct care rate by a time-weighted PDPM nursing case mix, twice a year.</p>
       </div>
       <p class="checked">Checked Dec 15, 2026 · <a href="#sources">5 sources</a></p>
     </section>
 
+    <p class="stale-note" id="stale-note" hidden>We are re-checking Tennessee's Medicaid rules. We last checked them on Dec 15, 2026, more than 90 days ago, so we hide the rule details until we confirm them with the state's documents.</p>
+
     <section class="snap-band" aria-labelledby="snap-h">
-      <div>
+      <div class="stale-hide">
         <p class="st-eyebrow" id="snap-h">Next date that moves your Medicaid rate</p>
         <p class="snap-none">Date not confirmed yet.</p>
       </div>
@@ -78,12 +80,12 @@
       <div class="worth-row">
         <div class="worth-box"><p class="worth-k">Medicare, per day</p><p class="worth-v" id="w-day">—</p><p class="worth-s" id="w-day-s"></p></div>
         <div class="worth-box"><p class="worth-k">Medicare, 30-day stay</p><p class="worth-v" id="w-stay">—</p><p class="worth-s" id="w-stay-s"></p></div>
-        <div class="worth-box worth-mcaid"><p class="worth-k">Tennessee Medicaid</p><p class="worth-m" id="w-mcaid">—</p><p class="worth-s" id="w-mcaid-s"></p></div>
+        <div class="worth-box worth-mcaid stale-hide"><p class="worth-k">Tennessee Medicaid</p><p class="worth-m" id="w-mcaid">—</p><p class="worth-s" id="w-mcaid-s"></p></div>
       </div>
       <p class="worth-how" id="w-how"></p>
     </section>
 
-    <section class="rules" aria-labelledby="rules-h">
+    <section class="rules stale-hide" aria-labelledby="rules-h">
       <h2 id="rules-h">How Tennessee turns the MDS into a Medicaid rate</h2>
       <dl class="rule-grid"><div class="rule"><dt>Which MDS counts</dt><dd>MDS assessments transmitted and accepted by CMS in a window that starts 10 months and ends 4 months before the semiannual rate period.</dd></div><div class="rule"><dt>Snapshot</dt><dd>None (time-weighted MDS collection period).</dd></div><div class="rule"><dt>Late or missing MDS</dt><dd>Delinquent MDS gets the lowest CMI (BC1-Delinquent or successor).</dd></div><div class="rule"><dt>Rate changes</dt><dd>Semiannual.</dd></div><div class="rule"><dt>Case-mix average</dt><dd>Facility-wide and Medicaid semiannual time-weighted average CMIs; direct care price x Medicaid semiannual average CMI.</dd></div><div class="rule"><dt>State MDS reviews</dt><dd>Yes (rule 1200-13-02-.18): random-sample MDS case-mix reviews; if the unsupported share exceeds a threshold, an expanded sample; if still above, the Administrative and Operating cost component is reduced by a percentage that grows with consecutive unsupported reviews (first review about 0.50% to 1.50%); lost pay not recoverable. Exact table not verified.</dd></div></dl>
       <h3>What the MDS nurse must know</h3><ol class="points"><li>Rates change twice a year from a fixed MDS window, so late or weak assessments can affect a full six-month rate.</li><li>Use the 10-business-day window after the Preliminary Case Mix Index Report to fix missing or wrong MDS records.</li><li>From July 2026, unsupported MDS coding in a case-mix review can cut the Administrative and Operating rate component.</li></ol>
@@ -116,7 +118,7 @@
     </div>
   </footer>
   <script src="/js/site-nav.js" defer></script>
-  <script id="state-data" type="application/json">{"code":"TN","name":"Tennessee","slug":"tennessee","status":"pdpm","statusLabel":"Medicaid uses PDPM","summary":"Tennessee adjusts the Medicaid direct care rate by a time-weighted PDPM nursing case mix, twice a year.","components":"PDPM nursing component (hierarchy over 25 nursing groups). CMI version not confirmed.","snapshot":null,"md":[],"snapKind":"unknown","snapNote":"","checks":["Every Medicare 5-day and IPA against the chart, before the ARD closes","The MDS items Tennessee Medicaid scores, on the assessments that count","Certifications and Triple Check before Medicare claims go out"],"n":303,"urban":195,"wi":0.7546,"wiMin":0.6793,"wiMax":0.9112,"vbp":0.9871,"pd":560.73,"rates":{"pt":77.45,"ot":72.1,"slp":28.92,"nursing":135.01,"nta":101.86,"non_case_mix":120.9},"snapText":"Date not confirmed yet.","mcaid":{"dep":["Counts","Depression moves the PDPM nursing group that Tennessee Medicaid pays on."],"iv":["No Medicaid change","Tennessee Medicaid uses the nursing part of PDPM only."],"rest":["Counts","Two or more restorative programs move the nursing group in reduced physical function."]},"ls":0.72}</script>
+  <script id="state-data" type="application/json">{"code":"TN","name":"Tennessee","slug":"tennessee","status":"pdpm","statusLabel":"Medicaid uses PDPM","summary":"Tennessee adjusts the Medicaid direct care rate by a time-weighted PDPM nursing case mix, twice a year.","components":"PDPM nursing component (hierarchy over 25 nursing groups). CMI version not confirmed.","snapshot":null,"md":[],"checked":"2026-12-15","snapKind":"unknown","snapNote":"","checks":["Every Medicare 5-day and IPA against the chart, before the ARD closes","The MDS items Tennessee Medicaid scores, on the assessments that count","Certifications and Triple Check before Medicare claims go out"],"n":303,"urban":195,"wi":0.7546,"wiMin":0.6793,"wiMax":0.9112,"vbp":0.9871,"pd":560.73,"rates":{"pt":77.45,"ot":72.1,"slp":28.92,"nursing":135.01,"nta":101.86,"non_case_mix":120.9},"snapText":"Date not confirmed yet.","mcaid":{"dep":["Counts","Depression moves the PDPM nursing group that Tennessee Medicaid pays on."],"iv":["No Medicaid change","Tennessee Medicaid uses the nursing part of PDPM only."],"rest":["Counts","Two or more restorative programs move the nursing group in reduced physical function."]},"ls":0.72}</script>
   <script src="/js/states.js" defer></script>
 </body>
 </html>

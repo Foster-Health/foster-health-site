@@ -43,13 +43,15 @@
       <div>
         <p class="chip s-pdpm"><span class="sdot s-pdpm"></span>Medicaid uses PDPM</p>
         <h1>West Virginia</h1>
-        <p class="st-lede">West Virginia pays each Medicaid claim by the PDPM nursing letter of the HIPPS code, since October 1, 2024.</p>
+        <p class="st-lede stale-hide">West Virginia pays each Medicaid claim by the PDPM nursing letter of the HIPPS code, since October 1, 2024.</p>
       </div>
       <p class="checked">Checked Dec 15, 2026 · <a href="#sources">6 sources</a></p>
     </section>
 
+    <p class="stale-note" id="stale-note" hidden>We are re-checking West Virginia's Medicaid rules. We last checked them on Dec 15, 2026, more than 90 days ago, so we hide the rule details until we confirm them with the state's documents.</p>
+
     <section class="snap-band" aria-labelledby="snap-h">
-      <div>
+      <div class="stale-hide">
         <p class="st-eyebrow" id="snap-h">Next date that moves your Medicaid rate</p>
         <p class="snap-none">No single date. Each new assessment changes that resident&#x27;s Medicaid rate when it takes effect.</p>
       </div>
@@ -78,12 +80,12 @@
       <div class="worth-row">
         <div class="worth-box"><p class="worth-k">Medicare, per day</p><p class="worth-v" id="w-day">—</p><p class="worth-s" id="w-day-s"></p></div>
         <div class="worth-box"><p class="worth-k">Medicare, 30-day stay</p><p class="worth-v" id="w-stay">—</p><p class="worth-s" id="w-stay-s"></p></div>
-        <div class="worth-box worth-mcaid"><p class="worth-k">West Virginia Medicaid</p><p class="worth-m" id="w-mcaid">—</p><p class="worth-s" id="w-mcaid-s"></p></div>
+        <div class="worth-box worth-mcaid stale-hide"><p class="worth-k">West Virginia Medicaid</p><p class="worth-m" id="w-mcaid">—</p><p class="worth-s" id="w-mcaid-s"></p></div>
       </div>
       <p class="worth-how" id="w-how"></p>
     </section>
 
-    <section class="rules" aria-labelledby="rules-h">
+    <section class="rules stale-hide" aria-labelledby="rules-h">
       <h2 id="rules-h">How West Virginia turns the MDS into a Medicaid rate</h2>
       <dl class="rule-grid"><div class="rule"><dt>Which MDS counts</dt><dd>Normal RAI assessments; PDPM items required on stand-alone OBRA assessments since 10/1/2020. WV Section S still required.</dd></div><div class="rule"><dt>Late or missing MDS</dt><dd>HIPPS ZZZZZ identifies that no MDS is available (pay level not confirmed).</dd></div><div class="rule"><dt>Rate changes</dt><dd>Semiannual (July 1 and January 1); components rebased every two years; quality component semiannual.</dd></div><div class="rule"><dt>Case-mix average</dt><dd>Resident-specific at the claim level (HIPPS code on revenue code 0550). Facility cost report period CMI is used to normalize direct care cost.</dd></div></dl>
       <h3>What the MDS nurse must know</h3><ol class="points"><li>Only the nursing group (third HIPPS character) changes Medicaid pay; PT/OT/SLP/NTA do not.</li><li>Bill the full 5-character HIPPS code; add &#x27;0&#x27; if the code has 4 characters.</li><li>Complete the WV Section S and PDPM items on stand-alone OBRA assessments.</li></ol>
@@ -116,7 +118,7 @@
     </div>
   </footer>
   <script src="/js/site-nav.js" defer></script>
-  <script id="state-data" type="application/json">{"code":"WV","name":"West Virginia","slug":"west-virginia","status":"pdpm","statusLabel":"Medicaid uses PDPM","summary":"West Virginia pays each Medicaid claim by the PDPM nursing letter of the HIPPS code, since October 1, 2024.","components":"PDPM nursing component only (third HIPPS character). CMS nursing CMIs effective October 1, 2023 (FY 2024), held until a rebase.","snapshot":null,"md":[],"snapKind":"per_resident","snapNote":"","checks":["Every Medicare 5-day and IPA against the chart, before the ARD closes","Depression, restorative and function items on every Medicaid MDS, since each one sets that resident's rate","Certifications and Triple Check before Medicare claims go out"],"n":123,"urban":62,"wi":0.7717,"wiMin":0.7441,"wiMax":1.0297,"vbp":0.9858,"pd":575.53,"rates":{"pt":77.45,"ot":72.1,"slp":28.92,"nursing":135.01,"nta":101.86,"non_case_mix":120.9},"snapText":"No single date. Each new assessment changes that resident's Medicaid rate when it takes effect.","mcaid":{"dep":["Counts","Depression moves the PDPM nursing group that West Virginia Medicaid pays on."],"iv":["No Medicaid change","West Virginia Medicaid uses the nursing part of PDPM only."],"rest":["Counts","Two or more restorative programs move the nursing group in reduced physical function."]},"ls":0.72}</script>
+  <script id="state-data" type="application/json">{"code":"WV","name":"West Virginia","slug":"west-virginia","status":"pdpm","statusLabel":"Medicaid uses PDPM","summary":"West Virginia pays each Medicaid claim by the PDPM nursing letter of the HIPPS code, since October 1, 2024.","components":"PDPM nursing component only (third HIPPS character). CMS nursing CMIs effective October 1, 2023 (FY 2024), held until a rebase.","snapshot":null,"md":[],"checked":"2026-12-15","snapKind":"per_resident","snapNote":"","checks":["Every Medicare 5-day and IPA against the chart, before the ARD closes","Depression, restorative and function items on every Medicaid MDS, since each one sets that resident's rate","Certifications and Triple Check before Medicare claims go out"],"n":123,"urban":62,"wi":0.7717,"wiMin":0.7441,"wiMax":1.0297,"vbp":0.9858,"pd":575.53,"rates":{"pt":77.45,"ot":72.1,"slp":28.92,"nursing":135.01,"nta":101.86,"non_case_mix":120.9},"snapText":"No single date. Each new assessment changes that resident's Medicaid rate when it takes effect.","mcaid":{"dep":["Counts","Depression moves the PDPM nursing group that West Virginia Medicaid pays on."],"iv":["No Medicaid change","West Virginia Medicaid uses the nursing part of PDPM only."],"rest":["Counts","Two or more restorative programs move the nursing group in reduced physical function."]},"ls":0.72}</script>
   <script src="/js/states.js" defer></script>
 </body>
 </html>

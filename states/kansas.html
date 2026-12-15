@@ -43,13 +43,15 @@
       <div>
         <p class="chip s-pdpm"><span class="sdot s-pdpm"></span>Medicaid uses PDPM</p>
         <h1>Kansas</h1>
-        <p class="st-lede">Kansas adjusts Medicaid rates by the PDPM nursing case mix of Medicaid residents on the first day of each quarter.</p>
+        <p class="st-lede stale-hide">Kansas adjusts Medicaid rates by the PDPM nursing case mix of Medicaid residents on the first day of each quarter.</p>
       </div>
       <p class="checked">Checked Dec 15, 2026 · <a href="#sources">4 sources</a></p>
     </section>
 
+    <p class="stale-note" id="stale-note" hidden>We are re-checking Kansas's Medicaid rules. We last checked them on Dec 15, 2026, more than 90 days ago, so we hide the rule details until we confirm them with the state's documents.</p>
+
     <section class="snap-band" aria-labelledby="snap-h">
-      <div>
+      <div class="stale-hide">
         <p class="st-eyebrow" id="snap-h">Next date that moves your Medicaid rate</p>
         <p class="snap-days"><span id="snap-days">—</span> <span class="snap-unit">days</span></p><p class="snap-date"><span id="snap-when">Jan 1, 2027</span>. The MDS on file that day sets the Medicaid rate.</p>
       </div>
@@ -78,12 +80,12 @@
       <div class="worth-row">
         <div class="worth-box"><p class="worth-k">Medicare, per day</p><p class="worth-v" id="w-day">—</p><p class="worth-s" id="w-day-s"></p></div>
         <div class="worth-box"><p class="worth-k">Medicare, 30-day stay</p><p class="worth-v" id="w-stay">—</p><p class="worth-s" id="w-stay-s"></p></div>
-        <div class="worth-box worth-mcaid"><p class="worth-k">Kansas Medicaid</p><p class="worth-m" id="w-mcaid">—</p><p class="worth-s" id="w-mcaid-s"></p></div>
+        <div class="worth-box worth-mcaid stale-hide"><p class="worth-k">Kansas Medicaid</p><p class="worth-m" id="w-mcaid">—</p><p class="worth-s" id="w-mcaid-s"></p></div>
       </div>
       <p class="worth-how" id="w-how"></p>
     </section>
 
-    <section class="rules" aria-labelledby="rules-h">
+    <section class="rules stale-hide" aria-labelledby="rules-h">
       <h2 id="rules-h">How Kansas turns the MDS into a Medicaid rate</h2>
       <dl class="rule-grid"><div class="rule"><dt>Which MDS counts</dt><dd>Most current completed and submitted assessment on the first day of each calendar quarter (assessment types not listed in the notice).</dd></div><div class="rule"><dt>Snapshot</dt><dd>First day of each calendar quarter (January 1, April 1, July 1, October 1).</dd></div><div class="rule"><dt>Late or missing MDS</dt><dd>Assessments that cannot be classified get the lowest CMI in the state.</dd></div><div class="rule"><dt>Rate changes</dt><dd>Semiannual: July 1 rates use the January 1 and April 1 cut-offs; January 1 rates use the July 1 and October 1 cut-offs.</dd></div><div class="rule"><dt>Case-mix average</dt><dd>Facility average. Medicaid CMI = simple average for residents whose Medicaid per diem status is known on the first day of the quarter or at any point in the prior quarter (hospice included); ventilator residents with extra payment excluded. Facility-wide average also computed. Direct Health Care cost x (facility Medicaid CMI / statewide average CMI); statewide average 1.2921 for SFY 2026.</dd></div><div class="rule"><dt>State MDS reviews</dt><dd>Not confirmed. KDADS sends resident listings before rates are final so providers can review and correct them. No primary source on Kansas MDS validation audits was found.</dd></div></dl>
       <h3>What the MDS nurse must know</h3><ol class="points"><li>The assessment on file on the first day of each quarter sets the resident&#x27;s CMI for that quarter&#x27;s snapshot.</li><li>Check the resident listing before rates are finalized; payer status (Medicaid known at the snapshot or in the prior quarter) changes the Medicaid CMI.</li><li>Case-mix-adjusted nurse staffing also feeds the Kansas incentive factor.</li></ol>
@@ -116,7 +118,7 @@
     </div>
   </footer>
   <script src="/js/site-nav.js" defer></script>
-  <script id="state-data" type="application/json">{"code":"KS","name":"Kansas","slug":"kansas","status":"pdpm","statusLabel":"Medicaid uses PDPM","summary":"Kansas adjusts Medicaid rates by the PDPM nursing case mix of Medicaid residents on the first day of each quarter.","components":"PDPM nursing component only, 25 groups. CMI translation uses the CMS weights effective 2019-10-01 (the original PDPM nursing CMIs).","snapshot":"2027-01-01","md":["01-01","04-01","07-01","10-01"],"snapKind":"picture","snapNote":"","checks":["Every Medicare 5-day and IPA against the chart, before the ARD closes","Depression, restorative and function items on Medicaid MDS before each Kansas picture date","Certifications and Triple Check before Medicare claims go out"],"n":297,"urban":140,"wi":0.8037,"wiMin":0.7352,"wiMax":0.9251,"vbp":0.9904,"pd":592.81,"rates":{"pt":88.3,"ot":81.1,"slp":36.44,"nursing":128.99,"nta":97.32,"non_case_mix":123.14},"snapText":"The MDS on file that day sets the Medicaid rate.","mcaid":{"dep":["Counts","Depression moves the PDPM nursing group that Kansas Medicaid pays on."],"iv":["No Medicaid change","Kansas Medicaid uses the nursing part of PDPM only."],"rest":["Counts","Two or more restorative programs move the nursing group in reduced physical function."]},"ls":0.72}</script>
+  <script id="state-data" type="application/json">{"code":"KS","name":"Kansas","slug":"kansas","status":"pdpm","statusLabel":"Medicaid uses PDPM","summary":"Kansas adjusts Medicaid rates by the PDPM nursing case mix of Medicaid residents on the first day of each quarter.","components":"PDPM nursing component only, 25 groups. CMI translation uses the CMS weights effective 2019-10-01 (the original PDPM nursing CMIs).","snapshot":"2027-01-01","md":["01-01","04-01","07-01","10-01"],"checked":"2026-12-15","snapKind":"picture","snapNote":"","checks":["Every Medicare 5-day and IPA against the chart, before the ARD closes","Depression, restorative and function items on Medicaid MDS before each Kansas picture date","Certifications and Triple Check before Medicare claims go out"],"n":297,"urban":140,"wi":0.8037,"wiMin":0.7352,"wiMax":0.9251,"vbp":0.9904,"pd":592.81,"rates":{"pt":88.3,"ot":81.1,"slp":36.44,"nursing":128.99,"nta":97.32,"non_case_mix":123.14},"snapText":"The MDS on file that day sets the Medicaid rate.","mcaid":{"dep":["Counts","Depression moves the PDPM nursing group that Kansas Medicaid pays on."],"iv":["No Medicaid change","Kansas Medicaid uses the nursing part of PDPM only."],"rest":["Counts","Two or more restorative programs move the nursing group in reduced physical function."]},"ls":0.72}</script>
   <script src="/js/states.js" defer></script>
 </body>
 </html>

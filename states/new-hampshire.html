@@ -43,13 +43,15 @@
       <div>
         <p class="chip s-pdpm"><span class="sdot s-pdpm"></span>Medicaid uses PDPM</p>
         <h1>New Hampshire</h1>
-        <p class="st-lede">New Hampshire adjusts the Medicaid patient care rate by an all-payer PDPM nursing case mix on a picture date.</p>
+        <p class="st-lede stale-hide">New Hampshire adjusts the Medicaid patient care rate by an all-payer PDPM nursing case mix on a picture date.</p>
       </div>
       <p class="checked">Checked Dec 15, 2026 · <a href="#sources">3 sources</a></p>
     </section>
 
+    <p class="stale-note" id="stale-note" hidden>We are re-checking New Hampshire's Medicaid rules. We last checked them on Dec 15, 2026, more than 90 days ago, so we hide the rule details until we confirm them with the state's documents.</p>
+
     <section class="snap-band" aria-labelledby="snap-h">
-      <div>
+      <div class="stale-hide">
         <p class="st-eyebrow" id="snap-h">Next date that moves your Medicaid rate</p>
         <p class="snap-none">Date not confirmed yet.</p>
       </div>
@@ -78,12 +80,12 @@
       <div class="worth-row">
         <div class="worth-box"><p class="worth-k">Medicare, per day</p><p class="worth-v" id="w-day">—</p><p class="worth-s" id="w-day-s"></p></div>
         <div class="worth-box"><p class="worth-k">Medicare, 30-day stay</p><p class="worth-v" id="w-stay">—</p><p class="worth-s" id="w-stay-s"></p></div>
-        <div class="worth-box worth-mcaid"><p class="worth-k">New Hampshire Medicaid</p><p class="worth-m" id="w-mcaid">—</p><p class="worth-s" id="w-mcaid-s"></p></div>
+        <div class="worth-box worth-mcaid stale-hide"><p class="worth-k">New Hampshire Medicaid</p><p class="worth-m" id="w-mcaid">—</p><p class="worth-s" id="w-mcaid-s"></p></div>
       </div>
       <p class="worth-how" id="w-how"></p>
     </section>
 
-    <section class="rules" aria-labelledby="rules-h">
+    <section class="rules stale-hide" aria-labelledby="rules-h">
       <h2 id="rules-h">How New Hampshire turns the MDS into a Medicaid rate</h2>
       <dl class="rule-grid"><div class="rule"><dt>Which MDS counts</dt><dd>CMS-required OBRA and PPS assessments: admission, annual, significant change, quarterly, and PPS-only.</dd></div><div class="rule"><dt>Snapshot</dt><dd>Picture date = last day of the fifth month before the Medicaid rate date. Uses an admission assessment (entry on/before picture date) or the most recent quarterly, annual or significant change with ARD no later than 5 days after the picture date. Must be accepted in the state database by the 20th of the month after the picture date.</dd></div><div class="rule"><dt>Rate changes</dt><dd>Acuity-based rates reviewed at least every six months.</dd></div><div class="rule"><dt>Case-mix average</dt><dd>Facility-wide. An all-payor CMI (residents x weights / residents) case-mix-adjusts the cost-based patient care component (lower of facility case-mix-adjusted cost or statewide median). Trade press reports a picture-date case mix compared with the all-payer mix; the Medicaid-CMI step was not seen in the SPA pages read.</dd></div><div class="rule"><dt>State MDS reviews</dt><dd>SPA says rates use MDS data &#x27;after review and validation&#x27;. No audit program details found.</dd></div></dl>
       <h3>What the MDS nurse must know</h3><ol class="points"><li>PPS-only assessments count in NH, so Medicare assessments feed the Medicaid case mix.</li><li>Assessments must be accepted in the state database by the 20th of the month after the picture date.</li><li>An all-payer CMI is in the formula, so MDS accuracy for every payer affects the Medicaid rate.</li></ol>
@@ -116,7 +118,7 @@
     </div>
   </footer>
   <script src="/js/site-nav.js" defer></script>
-  <script id="state-data" type="application/json">{"code":"NH","name":"New Hampshire","slug":"new-hampshire","status":"pdpm","statusLabel":"Medicaid uses PDPM","summary":"New Hampshire adjusts the Medicaid patient care rate by an all-payer PDPM nursing case mix on a picture date.","components":"PDPM nursing component only, called 'State of New Hampshire Acuity Group Classifications', with federal CMS relative weights published each year in the Federal Register. Atypical (special needs) residents excluded.","snapshot":null,"md":[],"snapKind":"unknown","snapNote":"","checks":["Every Medicare 5-day and IPA against the chart, before the ARD closes","The MDS items New Hampshire Medicaid scores, on the assessments that count","Certifications and Triple Check before Medicare claims go out"],"n":73,"urban":39,"wi":0.9891,"wiMin":0.9854,"wiMax":1.0486,"vbp":0.9887,"pd":653.9,"rates":{"pt":77.45,"ot":72.1,"slp":28.92,"nursing":135.01,"nta":101.86,"non_case_mix":120.9},"snapText":"Date not confirmed yet.","mcaid":{"dep":["Counts","Depression moves the PDPM nursing group that New Hampshire Medicaid pays on."],"iv":["No Medicaid change","New Hampshire Medicaid uses the nursing part of PDPM only."],"rest":["Counts","Two or more restorative programs move the nursing group in reduced physical function."]},"ls":0.72}</script>
+  <script id="state-data" type="application/json">{"code":"NH","name":"New Hampshire","slug":"new-hampshire","status":"pdpm","statusLabel":"Medicaid uses PDPM","summary":"New Hampshire adjusts the Medicaid patient care rate by an all-payer PDPM nursing case mix on a picture date.","components":"PDPM nursing component only, called 'State of New Hampshire Acuity Group Classifications', with federal CMS relative weights published each year in the Federal Register. Atypical (special needs) residents excluded.","snapshot":null,"md":[],"checked":"2026-12-15","snapKind":"unknown","snapNote":"","checks":["Every Medicare 5-day and IPA against the chart, before the ARD closes","The MDS items New Hampshire Medicaid scores, on the assessments that count","Certifications and Triple Check before Medicare claims go out"],"n":73,"urban":39,"wi":0.9891,"wiMin":0.9854,"wiMax":1.0486,"vbp":0.9887,"pd":653.9,"rates":{"pt":77.45,"ot":72.1,"slp":28.92,"nursing":135.01,"nta":101.86,"non_case_mix":120.9},"snapText":"Date not confirmed yet.","mcaid":{"dep":["Counts","Depression moves the PDPM nursing group that New Hampshire Medicaid pays on."],"iv":["No Medicaid change","New Hampshire Medicaid uses the nursing part of PDPM only."],"rest":["Counts","Two or more restorative programs move the nursing group in reduced physical function."]},"ls":0.72}</script>
   <script src="/js/states.js" defer></script>
 </body>
 </html>
