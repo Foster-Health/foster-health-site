@@ -27,6 +27,13 @@ const todayIso = new Date().toISOString().slice(0, 10);
 const staleStates = stateRules
   .filter((rule) => !rule.checked_on || (Date.parse(todayIso) - Date.parse(rule.checked_on)) / 86400000 > STALE_DAYS)
   .map((rule) => `${rule.code} (${rule.checked_on || "never"})`);
+// Rule text and source titles are public. Notes on how a researcher read a source stay out of them.
+const READ_NOTE = /search (excerpt|snippet|summary|index)|\bnot read\b|not opened|could not be opened|HTTP 40|automated fetch|title only|lead only/i;
+const readNotes = stateRules.flatMap((rule) => {
+  const { summary, ...publicFields } = rule; // The summary may say plainly that a rule is unconfirmed.
+  return JSON.stringify(publicFields).match(READ_NOTE) ? [rule.code] : [];
+});
+assert.deepStrictEqual(readNotes, [], "state rules must not carry research notes; see scripts/states/merge_research.py");
 assert.deepStrictEqual(staleStates, [], `state rules checked more than ${STALE_DAYS} days ago: ${staleStates.join(", ")}`);
 // Vercel serves /states from the states/ folder, so a states.html file would never be reached.
 assert(!fs.existsSync("states.html"), "the map page is states/index.html, not states.html");

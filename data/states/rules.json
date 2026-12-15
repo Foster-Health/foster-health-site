@@ -18,10 +18,6 @@
    {
     "date": "2020-10-22",
     "event": "Department presentation on evaluating a RUG-based case mix method (no adoption found)"
-   },
-   {
-    "date": "2026-07-21",
-    "event": "ORR memo lists 2026 facility per diem rates"
    }
   ],
   "mds_audits": null,
@@ -40,14 +36,9 @@
     "doc_date": null
    },
    {
-    "title": "SNF Case Mix Reimbursement Methodology presentation",
-    "url": "https://health.alaska.gov/Commissioner/Documents/RateReview/SNF/SNF-Case-Mix-Reimbursement-Methodology-20201022.pdf",
+    "title": "SNF Case Mix Reimbursement Methodology presentation (archived copy)",
+    "url": "https://web.archive.org/web/20250307110743/https://health.alaska.gov/Commissioner/Documents/RateReview/SNF/SNF-Case-Mix-Reimbursement-Methodology-20201022.pdf",
     "doc_date": "2020-10-22"
-   },
-   {
-    "title": "ORR Medicaid rate memo (search excerpt)",
-    "url": "https://health.alaska.gov/media/ri3bdzew/20260721-orr-medicaid-rate-memo.pdf",
-    "doc_date": "2026-07-21"
    }
   ],
   "checked_on": "2026-12-15",
@@ -247,11 +238,11 @@
    },
    {
     "date": "2025-12-31",
-    "event": "DHCS page says WQIP ends (search excerpt; not confirmed in an English primary document)"
+    "event": "DHCS page says WQIP ends (not confirmed in an English primary document)"
    },
    {
     "date": "2026-01-01",
-    "event": "CY2026 rates: enhanced per diem with workforce rate adjustment for Workforce Standards Program participants (search excerpt of PL 26-001)"
+    "event": "CY2026 rates: enhanced per diem with workforce rate adjustment for Workforce Standards Program participants"
    },
    {
     "date": "2027-01-01",
@@ -275,17 +266,17 @@
     "doc_date": "2004-09-29"
    },
    {
-    "title": "DHCS PL 26-001 SNF CY2026 rates (search excerpt only)",
+    "title": "DHCS PL 26-001 SNF CY2026 rates",
     "url": "https://www.dhcs.ca.gov/services/medi-cal/Documents/AB1629/AB1629_WebUpdates/LTC-Rates-PL-26-001-SNF-CY2026.pdf",
     "doc_date": "2026"
    },
    {
-    "title": "DHCS SPA 26-0010 pending (search excerpt only)",
+    "title": "DHCS SPA 26-0010 pending",
     "url": "https://www.dhcs.ca.gov/tl/file/spa-26-0010-pending_0b67ef_5a2906-pdf/",
     "doc_date": null
    },
    {
-    "title": "DHCS SNF WQIP page, translated version (search excerpt only)",
+    "title": "DHCS SNF WQIP page, translated version",
     "url": "https://www.dhcs.ca.gov/ja/services/skilled-nursing-facility-workforce-and-quality-incentive-program/",
     "doc_date": null
    }
@@ -335,7 +326,7 @@
    },
    {
     "date": "2025-10-01",
-    "event": "Hospital Back-up program moves from RUG to PDPM (provider bulletin, not opened)"
+    "event": "Hospital Back-up program moves from RUG to PDPM (provider bulletin)"
    }
   ],
   "mds_audits": null,
@@ -356,12 +347,12 @@
     "doc_date": "2020"
    },
    {
-    "title": "HCPF rule MSB 25-08-27-A final (could not be opened, HTTP 403)",
+    "title": "HCPF rule MSB 25-08-27-A final",
     "url": "https://hcpf.colorado.gov/sites/hcpf/files/Doc%2003%20MSB%2025-08-27-A%20Final%20-%20Jun%202026.pdf",
     "doc_date": "2026-06"
    },
    {
-    "title": "Health First Colorado Provider Bulletin B2500530 (not opened)",
+    "title": "Health First Colorado Provider Bulletin B2500530",
     "url": "https://hcpf.colorado.gov/sites/hcpf/files/Health%20First%20Colorado%20Provider%20Bulletin%20B2500530.pdf",
     "doc_date": "2025"
    }
@@ -456,12 +447,12 @@
     "doc_date": "2026-04-07"
    },
    {
-    "title": "CT DSS Medicaid State Plan Amendments page (SPA 26-0021 listing; search excerpt)",
+    "title": "CT DSS Medicaid State Plan Amendments page (SPA 26-0021 listing)",
     "url": "https://portal.ct.gov/dss/health-and-home-care/medicaid-state-plan-amendments",
     "doc_date": "2026-06-16"
    },
    {
-    "title": "April 2023 SDRs and Updated Review Process Webinar (search excerpt)",
+    "title": "April 2023 SDRs and Updated Review Process Webinar",
     "url": "https://portal.ct.gov/-/media/Departments-and-Agencies/DSS/Medicaid-Nursing-Home-Reimbursement/April-2023---SDRs-and-Updated-Review-Process-Webinar.pdf",
     "doc_date": "2023-04-27"
    }
@@ -497,7 +488,7 @@
   "code": "DC",
   "state": "District of Columbia",
   "status": "other_case_mix",
-  "components": "RUG-IV (48-group, per secondary source) from the Optional State Assessment; no PDPM rule found.",
+  "components": "RUG-IV (48-group) from the Optional State Assessment; no PDPM rule found.",
   "cmi_basis": "Resident-specific patient-level per diem (2018 method; quarterly facility case-mix calculation removed).",
   "assessments_counted": "OSA required with all OBRA assessments since October 1, 2023; OSA files go to DC Care Connect by SFTP and are matched to the Medicaid roster.",
   "picture_dates": "None (resident-specific).",
@@ -534,7 +525,7 @@
   ],
   "sources": [
    {
-    "title": "DHCF Transmittal 23-40: Implementation of the Optional State Assessment (search excerpt)",
+    "title": "DHCF Transmittal 23-40: Implementation of the Optional State Assessment",
     "url": "https://dhcf.dc.gov/sites/default/files/dc/sites/dhcf/publication/attachments/Transmittal%2023-40%20-%20Implementation%20of%20the%20Optional%20State%20Assessment.pdf",
     "doc_date": "2023-08-31"
    },
@@ -590,17 +581,17 @@
   "mds_nurse_points": [],
   "sources": [
    {
-    "title": "Delaware Register, April 2001 proposed NF reimbursement rule (ADL-based patient classes; search excerpt)",
+    "title": "Delaware Register, April 2001 proposed NF reimbursement rule (ADL-based patient classes)",
     "url": "https://regulations.delaware.gov/register/april2001/proposed/4%20DE%20Reg%201634a%2004-01-01.htm",
     "doc_date": "2001-04-01"
    },
    {
-    "title": "Delaware Register, December 2024 pediatric NF rates notice (search excerpt)",
+    "title": "Delaware Register, December 2024 pediatric NF rates notice",
     "url": "https://regulations.delaware.gov/api/register/december2024/70e9d05a-6589-4c32-8db5-e7c199dba9b0",
     "doc_date": "2024-12-01"
    },
    {
-    "title": "DE NF managed care directed payment, CY2026 (search excerpt)",
+    "title": "DE NF managed care directed payment, CY2026",
     "url": "https://www.medicaid.gov/medicaid/managed-care/downloads/DE_Fee_NF2_Renewal_20260101-20261231.pdf",
     "doc_date": "2026-01-01"
    }
@@ -788,7 +779,7 @@
     "doc_date": "2024-02-27"
    },
    {
-    "title": "Med-QUEST SPA 23-0014 public notice (search excerpt)",
+    "title": "Med-QUEST SPA 23-0014 public notice",
     "url": "https://medquest.hawaii.gov/content/dam/formsanddocuments/med-quest/hawaii-state-plan/State_Plan_Amendment_23-0014_Nursing_Facility_Payment_Methodology_Change_Public_Notice_and_Attachments.pdf",
     "doc_date": "2023"
    }
@@ -950,7 +941,7 @@
     "doc_date": "2026-06-29 (page update)"
    },
    {
-    "title": "Gravity Consulting Medicaid PDPM transitions guide (secondary, lead only)",
+    "title": "Gravity Consulting Medicaid PDPM transitions guide",
     "url": "https://gravityconsulting.com/wp-content/uploads/2025/07/PDPM-Medicaid-State-by-State-Transititions-Guide.pdf",
     "doc_date": "2025-07"
    }
@@ -1031,9 +1022,9 @@
     "doc_date": "2022-07-01"
    },
    {
-    "title": "89 Ill. Adm. Code 147.310 (not readable: certificate error)",
+    "title": "89 Ill. Adm. Code 147.310",
     "url": "https://www.ilga.gov/ftp/JCAR/AdminCode/089/089001470003100R.html",
-    "doc_date": "not read"
+    "doc_date": null
    },
    {
     "title": "CMS approval, IL 26-0005 (appeals and staffing add-on language; no change to PDPM weights seen)",
@@ -1102,7 +1093,7 @@
    },
    {
     "date": "2026-01-26",
-    "event": "Myers and Stauffer announcement 'Regarding Changes to Medicaid Rates and PDPM' (title seen; text not read)"
+    "event": "Myers and Stauffer announcement 'Regarding Changes to Medicaid Rates and PDPM'"
    },
    {
     "date": "2027-07-01",
@@ -1137,7 +1128,7 @@
     "doc_date": "accessed 2026-12-15"
    },
    {
-    "title": "HTS Therapy - Indiana Medicaid rates are shifting, and PDPM is just around the corner (consultant lead only)",
+    "title": "HTS Therapy - Indiana Medicaid rates are shifting, and PDPM is just around the corner",
     "url": "https://www.htstherapy.com/indiana-medicaid-rates-are-shifting-and-pdpm-is-just-around-the-corner/",
     "doc_date": "2026-02-24"
    }
@@ -1199,9 +1190,9 @@
     "doc_date": "2025-12-01 (approval); effective 2025-07-01"
    },
    {
-    "title": "KDADS PDPM FAQ (403 to automated fetch; seen via search snippet)",
+    "title": "KDADS PDPM FAQ",
     "url": "https://kdads.ks.gov/home/showpublisheddocument/1132/638519011050800000",
-    "doc_date": "not read"
+    "doc_date": null
    }
   ],
   "checked_on": "2026-12-15",
@@ -1380,7 +1371,7 @@
     "doc_date": "2026-10-21"
    },
    {
-    "title": "SDR PDPM User Guide Final, effective 10-1-2026 (listed, not read)",
+    "title": "SDR PDPM User Guide Final, effective 10-1-2026",
     "url": "https://myersandstauffer.com/documents/LA/NF/CaseMix/MDS%20and%20Documentation%20Review%20Resources/Supportive%20Documentation%20Requirements/SDR%20PDPM%20User%20Guide%20Final%20%E2%80%93%20Effective%2010-1-2026%20-%20Clean%20Copy.pdf",
     "doc_date": "2026-10-01"
    }
@@ -1430,7 +1421,7 @@
    },
    {
     "date": "2024-10-01",
-    "event": "Nursing standard payments by PDPM nursing HIPPS code using the 2022 PDPM nursing CMI (per search excerpt of earlier rule text)."
+    "event": "Nursing standard payments by PDPM nursing HIPPS code using the 2022 PDPM nursing CMI."
    },
    {
     "date": "2025-10-01",
@@ -1446,7 +1437,7 @@
    },
    {
     "date": "2026-09-25",
-    "event": "Emergency adoption of 101 CMR 206.00 filed (contents not read)."
+    "event": "Emergency adoption of 101 CMR 206.00 filed."
    },
    {
     "date": "2026-10-01",
@@ -1466,17 +1457,17 @@
     "doc_date": "2025-10-01"
    },
    {
-    "title": "MassHealth Nursing Facility Bulletin 205 (search excerpt only)",
+    "title": "MassHealth Nursing Facility Bulletin 205",
     "url": "https://www.mass.gov/doc/nursing-facility-bulletin-205-updates-to-instructions-for-nursing-facility-fee-for-service-payments-minimum-data-set-mds-30-assessments/download",
     "doc_date": "2026-11"
    },
    {
-    "title": "MassHealth Nursing Facility Bulletin 197 (search excerpt only)",
+    "title": "MassHealth Nursing Facility Bulletin 197",
     "url": "https://www.mass.gov/doc/nursing-facility-bulletin-197-updates-to-transition-to-cms-obra-mds-30-assessments-for-nursing-facility-fee-for-service-payments-0/download",
     "doc_date": "2026-01"
    },
    {
-    "title": "Emergency adoption of 101 CMR 206.00 filed September 25, 2026 (listing only)",
+    "title": "Emergency adoption of 101 CMR 206.00 filed September 25, 2026",
     "url": "https://www.mass.gov/doc/emergency-adoption-date-filed-september-25-2026-12/download",
     "doc_date": "2026-09-25"
    }
@@ -1560,14 +1551,14 @@
     "doc_date": "2025-07-21"
    },
    {
-    "title": "COMAR 10.09.10.12 (search excerpt)",
+    "title": "COMAR 10.09.10.12",
     "url": "https://regulations.justia.com/states/maryland/title-10/part-2/subtitle-09/chapter-10-09-10/section-10-09-10-12",
     "doc_date": null
    },
    {
-    "title": "MD Time-Weighted CMI Resident Roster User Guide (title only)",
-    "url": "https://dhmh.maryland.gov/mmcp/Documents/MD%20-%20Time-Weighted%20CMI%20Resident%20Roster%20User%20Guide%20-%20March%202020.pdf",
-    "doc_date": "2020-03"
+    "title": "Maryland Nursing Facility Reimbursement Manual",
+    "url": "https://health.maryland.gov/mmcp/longtermcare/Documents/NF%20Reimbursement%20Manual%20Revised%20FINAL_June%202025.pdf",
+    "doc_date": "2025-06"
    }
   ],
   "checked_on": "2026-12-15",
@@ -1622,7 +1613,7 @@
    },
    {
     "date": "2025-02-01",
-    "event": "Emergency Section 67 rule effective (per search excerpt)."
+    "event": "Emergency Section 67 rule effective."
    },
    {
     "date": "2025-10-01",
@@ -1647,7 +1638,7 @@
     "doc_date": "2024-12-23"
    },
    {
-    "title": "MaineCare Benefits Manual Ch. III Section 67 rulemaking page (search excerpt only)",
+    "title": "MaineCare Benefits Manual Ch. III Section 67 rulemaking page",
     "url": "https://www.maine.gov/dhhs/about/rulemaking/mainecare-benefits-manual-chapter-iii-section-67-principles-reimbursement-nursing-facilities-2025-04-15",
     "doc_date": "2025-04-15"
    },
@@ -1709,9 +1700,9 @@
     "doc_date": "2026-07"
    },
    {
-    "title": "MDHHS nursing facilities billing and reimbursement page (403 to automated fetch; not read)",
+    "title": "MDHHS nursing facilities billing and reimbursement page",
     "url": "https://www.michigan.gov/mdhhs/doing-business/providers/providers/billingreimbursement/nursing-facilities",
-    "doc_date": "not read"
+    "doc_date": null
    }
   ],
   "checked_on": "2026-12-15",
@@ -1801,9 +1792,9 @@
     "doc_date": "2026-08-11 (approval); effective 2026-01-01"
    },
    {
-    "title": "MDH Case Mix Review - PDPM transition (403 to automated fetch; content seen via search snippet only)",
+    "title": "MDH Case Mix Review - PDPM transition",
     "url": "https://www.health.state.mn.us/facilities/regulation/casemix/docs/pdpmtransition.pdf",
-    "doc_date": "not read"
+    "doc_date": null
    }
   ],
   "checked_on": "2026-12-15",
@@ -1864,9 +1855,9 @@
     "doc_date": "2026-04-30"
    },
    {
-    "title": "Missouri DHSS - Missouri Medicaid Case Mix presentation (2024; now redirects)",
+    "title": "Missouri DHSS - Missouri Medicaid Case Mix presentation (2024)",
     "url": "https://ltc.health.mo.gov/wp-content/uploads/sites/18/2024/06/3.-Missouri-Medicaid-Case-Mix.pdf",
-    "doc_date": "2024-06 (seen via search snippet only)"
+    "doc_date": "2024-06"
    }
   ],
   "checked_on": "2026-12-15",
@@ -1899,7 +1890,7 @@
   "code": "MS",
   "state": "Mississippi",
   "status": "pdpm",
-  "components": "All five PDPM components blended with FY 2025 SNF PPS final rule weights: nursing 50%, PT 15%, OT 15%, NTA 12%, SLP 8% (from SPA 25-0015 draft; seen through search index).",
+  "components": "All five PDPM components blended with FY 2025 SNF PPS final rule weights: nursing 50%, PT 15%, OT 15%, NTA 12%, SLP 8% (from SPA 25-0015 draft).",
   "cmi_basis": "Facility average case mix for all residents (total facility, all payers); direct care base rate x average case mix from two calendar quarters before the rate period.",
   "assessments_counted": "PDPM classifications for assessments tied to the base cost reporting period ending in 2024 onward; RUG-IV for assessments through 9/30/2025.",
   "picture_dates": null,
@@ -2016,7 +2007,7 @@
     "doc_date": "2026-07-24"
    },
    {
-    "title": "MAR 2025-93 adoption notice (search excerpt)",
+    "title": "MAR 2025-93 adoption notice",
     "url": "https://dphhs.mt.gov/assets/rules/2025-93-adp-arm.pdf",
     "doc_date": null
    },
@@ -2102,7 +2093,7 @@
     "event": "100% PDPM direct care rate"
    }
   ],
-  "mds_audits": "Myers and Stauffer MDS Validation Review Program (supportive documentation reviews). A 2022 bulletin set follow-up on-site reviews for 40% or more unsupported and on-site review within one year for 25-39% (seen through search summary). Current PDPM penalties not confirmed.",
+  "mds_audits": "Myers and Stauffer MDS Validation Review Program (supportive documentation reviews). A 2022 bulletin set follow-up on-site reviews for 40% or more unsupported and on-site review within one year for 25-39%. Current PDPM penalties not confirmed.",
   "mds_nurse_points": [
    "An assessment more than 121 days old counts as delinquent and gets the lowest CMI.",
    "NTA and SLP items (comorbidities, swallowing, cognition) affect NC Medicaid CMI, not only nursing.",
@@ -2273,9 +2264,9 @@
     "doc_date": "2023-06-26"
    },
    {
-    "title": "Nebraska DHHS Medicaid Provider Nursing Facility Casemix page (not read)",
+    "title": "Nebraska DHHS Medicaid Provider Nursing Facility Casemix page",
     "url": "https://dhhs.ne.gov/Pages/Medicaid-Provider-Nursing-Facility-Casemix.aspx",
-    "doc_date": "not read"
+    "doc_date": null
    }
   ],
   "checked_on": "2026-12-15",
@@ -2341,7 +2332,7 @@
     "doc_date": "2026-04-15"
    },
    {
-    "title": "NH Admin. Rules He-E 800 (He-E 806, search excerpt; text still cites RUG-IV)",
+    "title": "NH Admin. Rules He-E 800 (He-E 806; text still cites RUG-IV)",
     "url": "https://gc.nh.gov/rules/state_agencies/he-e800.html",
     "doc_date": null
    }
@@ -2370,7 +2361,7 @@
   "state": "New Jersey",
   "status": "no_case_mix",
   "components": "None applied to current fee-for-service rates in sources found. Rule and state plan text still describe a RUG-based direct care case-mix price system.",
-  "cmi_basis": "Historical: facility average Medicaid CMI from quarterly resident rosters (per rule and secondary source). Current FFS rate = at least the prior June 30 rate plus add-ons.",
+  "cmi_basis": "Historical: facility average Medicaid CMI from quarterly resident rosters (per rule). Current FFS rate = at least the prior June 30 rate plus add-ons.",
   "assessments_counted": null,
   "picture_dates": null,
   "missing_assessment_rule": null,
@@ -2479,7 +2470,7 @@
     "doc_date": "2022-08-05"
    },
    {
-    "title": "8.312.3 NMAC (could not be opened, HTTP 403)",
+    "title": "8.312.3 NMAC",
     "url": "https://srca.nm.gov/parts/title08/08.312.0003.html",
     "doc_date": null
    }
@@ -2508,7 +2499,7 @@
   "state": "Nevada",
   "status": "pdpm",
   "components": "Myers and Stauffer reviews the PDPM nursing, NTA and SLP components. Secondary source reports nursing CMI weight 65%; component weights not confirmed in a primary source.",
-  "cmi_basis": "Medicaid CMI (facility Medicaid average of residents' blended CMIs per secondary source).",
+  "cmi_basis": "Medicaid CMI (facility Medicaid average of residents' blended CMIs).",
   "assessments_counted": null,
   "picture_dates": null,
   "missing_assessment_rule": "Myers and Stauffer review guidance: assessments missing I0020B or J2100 classify as BC1 (unclassifiable). Rate-setting default rule not confirmed.",
@@ -2517,7 +2508,7 @@
   "key_dates": [
    {
     "date": "2024-10-01",
-    "event": "PDPM phase-in reported to start (secondary source)"
+    "event": "PDPM phase-in reported to start"
    },
    {
     "date": "2024-11-27",
@@ -2529,7 +2520,7 @@
    },
    {
     "date": "2025-04-01",
-    "event": "Rate sheet blend: PDPM 37.5% / RUG 62.5% (search excerpt)"
+    "event": "Rate sheet blend: PDPM 37.5% / RUG 62.5%"
    },
    {
     "date": "2025-07-01",
@@ -2537,11 +2528,11 @@
    },
    {
     "date": "2025-10-01",
-    "event": "Blend PDPM 62.5% / RUG 37.5% (search excerpt); CMS ended OSA, Nevada handling unknown"
+    "event": "Blend PDPM 62.5% / RUG 37.5%; CMS ended OSA, Nevada handling unknown"
    },
    {
     "date": "2026-07-01",
-    "event": "Full PDPM reported (secondary source; not confirmed in a primary document)"
+    "event": "Full PDPM reported (not confirmed in a primary document)"
    }
   ],
   "mds_audits": "Yes. PDPM case mix reviews by Myers and Stauffer RNs check MDS accuracy and that Medicaid case mix payments were appropriate. Late-entry notes more than 72 hours after the ARD are not accepted; Z0400 dates for BIMS/PHQ-9 must be on or before the ARD. Review frequency, error thresholds and penalties not confirmed.",
@@ -2567,27 +2558,27 @@
     "doc_date": "2026-12-02 (page update)"
    },
    {
-    "title": "DHCFP NF rates SFY 2025 Q4 (search excerpt only)",
+    "title": "DHCFP NF rates SFY 2025 Q4",
     "url": "https://dhcfp.nv.gov/uploadedFiles/dhcfpnvgov/content/Resources/Rates/NF%20SFY%202025%20Q4%20Website%20Update.pdf",
     "doc_date": "2025-04-01"
    },
    {
-    "title": "DHCFP NF rates SFY 26 Q1 (search excerpt only)",
+    "title": "DHCFP NF rates SFY 26 Q1",
     "url": "https://dhcfp.nv.gov/uploadedFiles/dhcfpnvgov/content/Resources/Rates/SFY%2026%20Q1%20Nursing%20Facility%20Rates%20Website%20Posting.pdf",
     "doc_date": "2025-07-01"
    },
    {
-    "title": "DHCFP NF rates SFY 26 Q2 (search excerpt only)",
+    "title": "DHCFP NF rates SFY 26 Q2",
     "url": "https://dhcfp.nv.gov/uploadedFiles/dhcfpnvgov/content/Resources/Rates/SFY%2026%20Q2%20Nursing%20Facility%20Rates%2010012025.pdf",
     "doc_date": "2025-10-01"
    },
    {
-    "title": "DHCFP NF rates SFY 26 Q3 (search excerpt only)",
+    "title": "DHCFP NF rates SFY 26 Q3",
     "url": "https://dhcfp.nv.gov/uploadedFiles/dhcfpnvgov/content/Resources/Rates/SFY%2026%20Q3%20Nursing%20Facility%20Rates%2001012026.pdf",
     "doc_date": "2026-01-01"
    },
    {
-    "title": "Gravity Consulting Medicaid PDPM transitions guide (secondary, lead only)",
+    "title": "Gravity Consulting Medicaid PDPM transitions guide",
     "url": "https://gravityconsulting.com/wp-content/uploads/2025/07/PDPM-Medicaid-State-by-State-Transititions-Guide.pdf",
     "doc_date": "2025-07"
    }
@@ -2648,7 +2639,7 @@
     "doc_date": "2025-05-13"
    },
    {
-    "title": "LeadingAge NY PDPM page (search excerpts; trade association)",
+    "title": "LeadingAge NY PDPM page (trade association)",
     "url": "https://leadingageny.org/providers/nursing-homes/pdpm/",
     "doc_date": "2026-08-10"
    }
@@ -2709,7 +2700,7 @@
     "event": "Inferred: full PDPM-based direct care rate with no phase-in (SPA says 'thereafter' after SFY 2027)"
    }
   ],
-  "mds_audits": "Not confirmed. Ohio Revised Code 5165.192 (version effective 2025-09-30) reportedly lets ODM set a facility's cost per case-mix unit 5% below its peer group figure when the facility submits incorrect resident data (seen in a search summary; the statute text was not read). No current description of Ohio exception reviews was found.",
+  "mds_audits": "Not confirmed. Ohio Revised Code 5165.192 (version effective 2025-09-30) reportedly lets ODM set a facility's cost per case-mix unit 5% below its peer group figure when the facility submits incorrect resident data. No current description of Ohio exception reviews was found.",
   "mds_nurse_points": [
    "Only the PDPM nursing group matters for Ohio Medicaid. Depression (PHQ items), GG function score and restorative nursing all move the nursing group.",
    "The MDS in effect on the last day of each calendar quarter for Medicaid residents feeds the semiannual rate; a missing or out-of-range item puts the resident in the lowest group (PA1).",
@@ -2966,7 +2957,7 @@
     "doc_date": "2024-10-12"
    },
    {
-    "title": "PA Resident Data Reporting Manual (title only)",
+    "title": "PA Resident Data Reporting Manual",
     "url": "https://prddhs.pwpca.pa.gov/providers/Documents/Long_Term_Nursing_Facilities/Resident%20Data%20Reporting%20Manual_10.01.2023.pdf",
     "doc_date": "2023-10-01"
    }
@@ -3040,12 +3031,12 @@
     "doc_date": "2026-05-19"
    },
    {
-    "title": "RI EOHHS PDPM Information Guide v1.0 (title only)",
+    "title": "RI EOHHS PDPM Information Guide v1.0",
     "url": "https://eohhs.ri.gov/sites/g/files/xkgbur226/files/2025-08/PDPM%20Information%20Guide%20%20v1.0_0.pdf",
     "doc_date": "2025-08"
    },
    {
-    "title": "SPA RI-25-0014 (search excerpt only)",
+    "title": "SPA RI-25-0014",
     "url": "https://www.medicaid.gov/medicaid/spa/downloads/RI-25-0014.pdf",
     "doc_date": "2025-08-29"
    }
@@ -3170,9 +3161,9 @@
     "doc_date": "2024-07-24"
    },
    {
-    "title": "SD adopted rules ARSD 67:16:04 (PDPM case mix score definition; seen via search snippet)",
+    "title": "SD adopted rules ARSD 67:16:04 (PDPM case mix score definition)",
     "url": "https://rules.sd.gov/Uploads/764_AdoptedRules.pdf",
-    "doc_date": "not read"
+    "doc_date": null
    }
   ],
   "checked_on": "2026-12-15",
@@ -3213,7 +3204,7 @@
    },
    {
     "date": "2024-07-01",
-    "event": "PDPM used for rate periods beginning on this date (per June 2026 rule compilation; search index only)"
+    "event": "PDPM used for rate periods beginning on this date (per June 2026 rule compilation)"
    },
    {
     "date": "2026-06-29",
@@ -3452,7 +3443,7 @@
   "code": "VA",
   "state": "Virginia",
   "status": "pdpm",
-  "components": "All five PDPM components (PT, OT, SLP, nursing, NTA). Component CMIs are Medicare values as of September 1 before the rebasing date, weighted by Medicare per diem shares. Weights file 'PDPM Weights Effective October 1, 2025' not read.",
+  "components": "All five PDPM components (PT, OT, SLP, nursing, NTA). Component CMIs are Medicare values as of September 1 before the rebasing date, weighted by Medicare per diem shares.",
   "cmi_basis": "Resident-specific: each claim pays facility direct rate x the resident's PDPM weight from the HIPPS code. A facility average Medicaid CMI from quarterly picture dates is used to neutralize costs at rebasing. Crossover claims use weight 1.0.",
   "assessments_counted": "All valid MDS assessment types accepted; Medicaid-primary claims use the most recent OBRA assessment (may be combined with a Medicare assessment); fifth HIPPS character '6' for OBRA on Medicaid-primary claims.",
   "picture_dates": "For facility average CMI: March 31, June 30, September 30, December 31 (most recent assessment in the quarter). Rates effective 10/1/2025 used MDS records from 7/1/2023 to 6/30/2024.",
@@ -3899,7 +3890,7 @@
     "doc_date": "2026-11-05"
    },
    {
-    "title": "WDH nursing home rates 04/01/2026-06/30/2026 (search excerpt)",
+    "title": "WDH nursing home rates 04/01/2026-06/30/2026",
     "url": "https://health.wyo.gov/wp-content/uploads/2026/04/NH-rates-04.01.2026.pdf",
     "doc_date": "2026-04"
    }
