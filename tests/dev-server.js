@@ -85,8 +85,10 @@ function fillDestination(destination, params) {
 function staticFile(pathname) {
   const safe = path.normalize(decodeURIComponent(pathname)).replace(/^(\.\.[/\\])+/, "");
   const candidates = [path.join(ROOT, safe)];
-  if (config.cleanUrls && !path.extname(safe)) candidates.push(path.join(ROOT, `${safe}.html`));
-  if (safe.endsWith(path.sep) || safe === path.sep) candidates.push(path.join(ROOT, safe, "index.html"));
+  const dir = path.join(ROOT, safe);
+  // Like Vercel, a folder takes the address: "/x" serves x/index.html, never x.html, when x/ exists.
+  if (fs.existsSync(dir) && fs.statSync(dir).isDirectory()) candidates.push(path.join(dir, "index.html"));
+  else if (config.cleanUrls && !path.extname(safe)) candidates.push(path.join(ROOT, `${safe}.html`));
   return candidates.find((file) => {
     if (!file.startsWith(ROOT) || file.startsWith(path.join(ROOT, "api"))) return false;
     return fs.existsSync(file) && fs.statSync(file).isFile();
