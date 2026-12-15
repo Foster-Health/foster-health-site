@@ -1,0 +1,88 @@
+PDPM | Georgia Department of Community Health
+Skip to main content
+On October 1, 2019, the Centers for Medicare and Medicaid Services replaced the Resource Utilization Group (RUG)-based resident classification system with the Patient Driven Payment Model (PDPM) for Medicare. In doing so, the PDPM increased the number of components with acuity adjustment from two to five, and based therapy payments on the expected needs of residents as opposed to the actual minutes of therapy provided.
+PDPM Use for Medicaid Programs
+Of the five PDPM acuity components, the Department of Community Health is implementing only one, the nursing component. The nursing component measures the estimated nursing resource (RN/LPN/CNA) needs a resident may have based on their presenting conditions and functional status. This component very closely aligns with the costs in the current nursing facility reimbursement methodology that are adjusted by acuity.
+The Department is not considering the other four acuity adjusted components --Physical Therapy (PT), Occupational Therapy (OT), Speech Language Pathology (SLP), and Non-Therapy Ancillary (NTA) -- for the following reasons:
+Therapies (PT/OT/SLP)
+Therapy services are primarily reimbursed outside of the Medicaid nursing facility inpatient per diem. These expenditures are covered and paid by Medicare Part B or other third-party payers.
+NTA Component
+The NTA costs are primarily reimbursed outside of the Medicaid nursing facility inpatient per diem. These expenditures are covered and paid by Medicare part D (Drugs), the Medicaid pharmacy benefit, or reimbursement separately through the Medicaid fee schedule (laboratory/radiology services).
+Timeline for PDPM implementation
+The Department will transition to PDPM on July 1, 2024. Providers will receive a "Shadow" Rate Sheet for demonstration purposes only beginning July 1, 2023.
+Please see the chart below detailing the quarterly data utilized for each reimbursement calculation.
+Rates Effective
+CMI Data
+PDPM Data
+Comments
+7/1/2023
+3/31/2023
+N/A
+10/1/2023
+6/30/2023
+N/A
+1/1/2024
+9/30/2023
+N/A
+CMS will no longer support RUG data effective 10/01/2023.
+4/1/2024
+N/A
+N/A
+Continue to reimburse at the 1/1/2024 Rate with quarterly incentive updates. CMI Index from quarter ending 09/30/2023 will remain the same.
+7/1/2024
+N/A
+3/31/2024
+State reimbursing using PDPM.
+PDPM Presentation
+The Department held a PDPM Presentation on November 6, 2023. Attached below are Presentation Slides and a Frequently Asked Questions document for reference.
+Note there was a typo on slide 27. It has been revised for MDS item information on the PDMP Resident Listings. The slide has been updated to show the correct MDS information as:
+GG0130A > 1
+GG0130A = 1
+Using walking and the code of 4 which is supervision or touching for GG coding is incorrect. This should use GG0130 (eating) and if greater that 1 with the other conditions, CPD would equal a 5. Use GG0130 (eating) and if equal to 1 with the other conditions, CPD would equal a 6.
+Presentation
+PDPM Implementation and Calculation
+(PDF, 514.71 KB)
+- Updated 12/04/23
+PDPM
+FAQs
+(PDF, 173.77 KB)
+- Posted 11/06/23
+Shadow Rates
+In advance of that effective date, the Department has attached shadow rates of the PDPM rates that are not effective and will not be entered into the Georgia Medicaid Management Information System (MMIS). The PDPM calculation in the shadow rates should be used to assist providers in determining how the transition to PDPM will impact their reimbursement rates.
+PDPM
+Shadow Rates Listing
+(PDF, 53.87 KB)
+- Posted 04/19/24
+Shadow
+Rates
+(PDF, 7.73 MB)
+- April 1, 2024 (Comparison Purposes Only) - Posted 04/19/24
+PDPM
+Shadow Rates Listing
+(PDF, 53.78 KB)
+- Posted 01/16/24
+Shadow
+Rates
+(PDF, 7.76 MB)
+- January 1, 2024 (Comparison Purposes Only) - Posted 01/16/24
+PDPM
+Shadow Rates Listing
+(PDF, 54 KB)
+- Posted 11/02/23
+Shadow
+Rates
+(PDF, 7.75 MB)
+- October 1, 2023 (Comparison Purposes Only) - Posted 11/02/23
+PDPM
+Shadow Rate Listing
+(PDF, 54.54 KB)
+- Posted 08/23/23
+Shadow
+Rates
+(PDF, 7.78 MB)
+- July 1, 2023 (Comparison Purposes Only) – Posted 08/22/23
+Comparison of Resource Utilization Group (RUG) – III 34 Group Resident Classification System To PDPM
+PDPM-RUG-CMI
+Comparison-2022 Indices
+(PDF, 121.45 KB)
+- Posted 05/16/24

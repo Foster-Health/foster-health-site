@@ -1,0 +1,1269 @@
+{
+ "https://health.alaska.gov/media/rtxc3fw2/msp-section-419-attachment-d.pdf": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "2188d6ab961118e838d29514b3f7a9cf16b97dd05883fc827198539be215e6b9",
+  "size": 656645,
+  "checked": "2026-12-15"
+ },
+ "https://www.law.cornell.edu/regulations/alaska/7-AAC-145.640": {
+  "status": "ok",
+  "kind": "html",
+  "hash": "2471eb276e17413d3b4b5c6f874ff12e5ec69521e5332dce70cd2ead24692c4f",
+  "size": 29698,
+  "checked": "2026-12-15"
+ },
+ "https://health.alaska.gov/Commissioner/Documents/RateReview/SNF/SNF-Case-Mix-Reimbursement-Methodology-20201022.pdf": {
+  "status": "broken",
+  "detail": "HTTP 404",
+  "checked": "2026-12-15"
+ },
+ "https://health.alaska.gov/media/ri3bdzew/20260721-orr-medicaid-rate-memo.pdf": {
+  "status": "broken",
+  "detail": "HTTP 404",
+  "checked": "2026-12-15"
+ },
+ "https://admincode.alaleg.gov/api/chapter/560-X-22": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "9472347f2fd2fdb63d5bf0c9200f5baef562782f46f160eb73c65ca54570cfd9",
+  "size": 159284,
+  "checked": "2026-12-15"
+ },
+ "https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeeting+Attachments%2F040%2F25023%2FD.5.a+DHS+DMS+Skilled+Nursing+Facility+Payment+Methodology.pdf": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "d5d148535d270496be4c73a62fbb1ba43f19ef4dc8e65ae9de8eaaadef98f301",
+  "size": 6091082,
+  "checked": "2026-12-15"
+ },
+ "https://azahcccs.gov/Resources/Downloads/StatePlans/Section4/SP_4.19-D.pdf": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "4ca6e219ac59ff66da851e0cde57d26f773ae6a1f1926148a7637c31be4d6237",
+  "size": 1685368,
+  "checked": "2026-12-15"
+ },
+ "https://azahcccs.gov/PlansProviders/Downloads/FFSProviderManual/FFS_Chap22NursingFacility.pdf": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "c2b9add9c982b6e7aff1e7dc5e49378c2989d8b3eabdbc8746f9bc39b2618dd9",
+  "size": 221740,
+  "checked": "2026-12-15"
+ },
+ "https://www.medicaid.gov/medicaid/spa/downloads/CA-23-0006.pdf": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "3302822a602e6a188b618aa30ccf9eb9d0d64701ad8337bcf1929573449164e0",
+  "size": 487375,
+  "checked": "2026-12-15"
+ },
+ "https://www.leginfo.ca.gov/pub/03-04/bill/asm/ab_1601-1650/ab_1629_bill_20040929_chaptered.html": {
+  "status": "ok",
+  "kind": "html",
+  "hash": "86fd35a0b6215575c8d2073a44afefcd39e02b5e4498a0800ad6227a48c2d61a",
+  "size": 51888,
+  "checked": "2026-12-15"
+ },
+ "https://www.dhcs.ca.gov/services/medi-cal/Documents/AB1629/AB1629_WebUpdates/LTC-Rates-PL-26-001-SNF-CY2026.pdf": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "a4d7d89f90557504ad4bcbae4d52972274501796b6b556bf085d420090c932ee",
+  "size": 151757,
+  "checked": "2026-12-15"
+ },
+ "https://www.dhcs.ca.gov/tl/file/spa-26-0010-pending_0b67ef_5a2906-pdf/": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "2aa76cd995464034fb3519440ad7f2c3a847054294146ad2dd40581daa24c2cf",
+  "size": 605461,
+  "checked": "2026-12-15"
+ },
+ "https://www.dhcs.ca.gov/ja/services/skilled-nursing-facility-workforce-and-quality-incentive-program/": {
+  "status": "ok",
+  "kind": "html",
+  "hash": "6425bab19eccc3feef6fbfee3e2f6f682d48c50e7ee3ab8f23816e2dcd14bc2b",
+  "size": 113806,
+  "checked": "2026-12-15"
+ },
+ "https://www.medicaid.gov/medicaid/spa/downloads/CO-23-0015.pdf": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "5f33ad02fe61b4791e579c247ea46c662383a8276fcfaa2056a00bdf03223a65",
+  "size": 513618,
+  "checked": "2026-12-15"
+ },
+ "https://law.justia.com/codes/colorado/2020/title-25-5/article-6/section-25-5-6-202/": {
+  "status": "blocked",
+  "detail": "HTTP 403",
+  "checked": "2026-12-15"
+ },
+ "https://hcpf.colorado.gov/sites/hcpf/files/Doc%2003%20MSB%2025-08-27-A%20Final%20-%20Jun%202026.pdf": {
+  "status": "blocked",
+  "detail": "HTTP 403",
+  "checked": "2026-12-15"
+ },
+ "https://hcpf.colorado.gov/sites/hcpf/files/Health%20First%20Colorado%20Provider%20Bulletin%20B2500530.pdf": {
+  "status": "blocked",
+  "detail": "HTTP 403",
+  "checked": "2026-12-15"
+ },
+ "https://portal.ct.gov/dss/health-and-home-care/medicaid-nursing-home-reimbursement/nursing-home-reimbursement-acuity-based-methodology": {
+  "status": "ok",
+  "kind": "html",
+  "hash": "a97fab5f3e076acfdaba6c3ddc2937d96c96e05456263404c91bc9ea18fe3855",
+  "size": 83423,
+  "checked": "2026-12-15"
+ },
+ "https://portal.ct.gov/dss/-/media/departments-and-agencies/dss/medicaid-nursing-home-reimbursement/ct-nf-pdpm-transition_04072026-final.pdf": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "33992f3b1d3c198551111160ed2400e222bc0255ab0d306404838ba92606dbe1",
+  "size": 823499,
+  "checked": "2026-12-15"
+ },
+ "https://portal.ct.gov/dss/health-and-home-care/medicaid-state-plan-amendments": {
+  "status": "ok",
+  "kind": "html",
+  "hash": "8c0b08f3fe85391f61faa0a2e551d3418e9b8bbc0bd301c18a297369238576a9",
+  "size": 74614,
+  "checked": "2026-12-15"
+ },
+ "https://portal.ct.gov/-/media/Departments-and-Agencies/DSS/Medicaid-Nursing-Home-Reimbursement/April-2023---SDRs-and-Updated-Review-Process-Webinar.pdf": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "3a2456fe5eb1c77effac24a75de1953bff4e87eca1d3331dc1019be6f1250170",
+  "size": 167939,
+  "checked": "2026-12-15"
+ },
+ "https://dhcf.dc.gov/sites/default/files/dc/sites/dhcf/publication/attachments/Transmittal%2023-40%20-%20Implementation%20of%20the%20Optional%20State%20Assessment.pdf": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "e4054cdb5cf841a38677a4db589783ee7a502ef804b99353dfa8f3a15334aadb",
+  "size": 225572,
+  "checked": "2026-12-15"
+ },
+ "https://dhcf.dc.gov/sites/default/files/dc/sites/dhcf/publication/attachments/LTCA_23_02.27.2026.pdf": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "6e7195c7a2bd9c341e90338e0732d256a738a75542a54dc8221274cdae034efc",
+  "size": 257000,
+  "checked": "2026-12-15"
+ },
+ "https://dhcf.dc.gov/page/medicaid-reimbursement-nursing-facilities-participating-district-columbia-medicaid-program": {
+  "status": "ok",
+  "kind": "html",
+  "hash": "e9de5054c476f1bf0a888e96315da2335432902232492ca79ce944cfcf86cbc1",
+  "size": 71283,
+  "checked": "2026-12-15"
+ },
+ "https://bara-analytics.com/tools/medicaid-rates/district-of-columbia/": {
+  "status": "ok",
+  "kind": "html",
+  "hash": "252f3a43091236d08b3f74035cccb5fa17be67c84f8c3470b7750547f22b00f6",
+  "size": 73388,
+  "checked": "2026-12-15"
+ },
+ "https://regulations.delaware.gov/register/april2001/proposed/4%20DE%20Reg%201634a%2004-01-01.htm": {
+  "status": "ok",
+  "kind": "html",
+  "hash": "ad9b65cde2b32a07838dd698afbf4d80de4546572dd1c845ece059ceb2f458bd",
+  "size": 2709,
+  "checked": "2026-12-15"
+ },
+ "https://regulations.delaware.gov/api/register/december2024/70e9d05a-6589-4c32-8db5-e7c199dba9b0": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "8a029b29f3ef4459e01d0590e3be89899b1554a7356b5644e04ef9576af9d836",
+  "size": 230435,
+  "checked": "2026-12-15"
+ },
+ "https://www.medicaid.gov/medicaid/managed-care/downloads/DE_Fee_NF2_Renewal_20260101-20261231.pdf": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "2717eff4981e66f5448449245166493c6af02a31d04a9e9669ed3f8e4041613c",
+  "size": 843951,
+  "checked": "2026-12-15"
+ },
+ "https://ahca.myflorida.com/file/medicaid/Attachment4-19-D-Part-I-eff11.2026.pdf": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "5baaad1d7c2677dda002091902fdd747b6ae6583c209fbbff18707e5826c9196",
+  "size": 820793,
+  "checked": "2026-12-15"
+ },
+ "https://ahca.myflorida.com/medicaid/medicaid-finance-and-analytics/medicaid-program-finance/nursing-home-and-audit-services/nursing-home-prospective-payment-system.html": {
+  "status": "ok",
+  "kind": "html",
+  "hash": "9986b56f9f1ed7ae6a840ab2e259adf46df9dc5c7b9be7d95cef764e6bddb90c",
+  "size": 31893,
+  "checked": "2026-12-15"
+ },
+ "https://dch.georgia.gov/providers/provider-types/nursing-home-providers/pdpm": {
+  "status": "ok",
+  "kind": "html",
+  "hash": "d7fcb478345768285184d4a653cdb5da0b01779cad07eb74d3f408d22387cc55",
+  "size": 241893,
+  "checked": "2026-12-15"
+ },
+ "https://dch.georgia.gov/document/document/pdpmfaqsnov6presentation/download": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "df928fb819b03b527c5fada181462c845a9d6c2e3ed7ef543a8d18a9fae31a10",
+  "size": 177938,
+  "checked": "2026-12-15"
+ },
+ "https://dch.georgia.gov/media/75541/download": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "e364085f3ef9ddb015f80087137fd21bfd0fbdd203925cbafe40325f78e46540",
+  "size": 527066,
+  "checked": "2026-12-15"
+ },
+ "https://dch.georgia.gov/node/497": {
+  "status": "ok",
+  "kind": "html",
+  "hash": "00a958a61767161a14723a443171a07e0641ba4fcbfd4873b53b379c0b0cdacb",
+  "size": 233961,
+  "checked": "2026-12-15"
+ },
+ "https://dch.georgia.gov/providers/provider-types/nursing-home-providers/reimbursement-rates": {
+  "status": "ok",
+  "kind": "html",
+  "hash": "c2325a63d26c61c6ea0cba95809f67aa4d22e48b77c055418a47ebda1483bc6f",
+  "size": 232553,
+  "checked": "2026-12-15"
+ },
+ "https://www.medicaid.gov/medicaid/spa/downloads/HI-23-0014.pdf": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "32ad691514d5f61503452cdc8b866e394d2b36aeb800cb057a209c3f176f46ed",
+  "size": 515935,
+  "checked": "2026-12-15"
+ },
+ "https://medquest.hawaii.gov/content/dam/formsanddocuments/med-quest/hawaii-state-plan/State_Plan_Amendment_23-0014_Nursing_Facility_Payment_Methodology_Change_Public_Notice_and_Attachments.pdf": {
+  "status": "blocked",
+  "detail": "HTTP 403",
+  "checked": "2026-12-15"
+ },
+ "https://www.medicaid.gov/medicaid/spa/downloads/IA-24-0004.pdf": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "7f826183ac038790da72cd667bc0233779a57761e33afbe42e78a16e352e742b",
+  "size": 453243,
+  "checked": "2026-12-15"
+ },
+ "https://hhs.iowa.gov/media/19476/download": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "01be76eedf0b08fbadbee1dda73d2d99016aaa008fd650ec0cda109b38e54f00",
+  "size": 1754018,
+  "checked": "2026-12-15"
+ },
+ "https://hhs.iowa.gov/medicaid/plans-programs/iowa-health-link/nursing-facility-rates": {
+  "status": "ok",
+  "kind": "html",
+  "hash": "5e95d06dbb458582e369fc633ca6ced599316263a4a5262a65941d3e7b18f1f6",
+  "size": 329350,
+  "checked": "2026-12-15"
+ },
+ "https://www.legis.iowa.gov/docs/iac/chapter/12-09-2026.441.81.pdf": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "f8e8fd3c7e8a7a4a953a0929d599093bffa036c33fd90baa5a435ef4c0942ef5",
+  "size": 552978,
+  "checked": "2026-12-15"
+ },
+ "https://www.medicaid.gov/medicaid/spa/downloads/ID-21-0012.pdf": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "17bb098e11bbe8eb699e46018a3dd150e1beaea6cb5828312cb22f41548d5e71",
+  "size": 585939,
+  "checked": "2026-12-15"
+ },
+ "https://files.dfm.idaho.gov/dfm-admin-website/bulletin/2025/06.pdf": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "b02c578e50da291ad0a8de19251a3c9a5937c8fa4158658a1add28ed82ec3dc0",
+  "size": 4736326,
+  "checked": "2026-12-15"
+ },
+ "https://files.dfm.idaho.gov/dfm-admin-website/bulletin/2025/11.pdf": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "94c2e3e6b5d47057488e56621aaae5317539080dd6b97dfb86608f47957be369",
+  "size": 3389544,
+  "checked": "2026-12-15"
+ },
+ "https://www.medicaid.gov/medicaid/spa/downloads/ID-23-0020.pdf": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "9894527d37de301a9dd8bc006ccfa30d3a6978359b26091af02a1ef66f1744fd",
+  "size": 399804,
+  "checked": "2026-12-15"
+ },
+ "https://healthandwelfare.idaho.gov/providers/idaho-medicaid-providers/medicaid-nursing-facilities": {
+  "status": "ok",
+  "kind": "html",
+  "hash": "0a7bbfbbcffe16eed74dddb794a75040e9381f88a9093766919155736200f7d1",
+  "size": 183546,
+  "checked": "2026-12-15"
+ },
+ "https://gravityconsulting.com/wp-content/uploads/2025/07/PDPM-Medicaid-State-by-State-Transititions-Guide.pdf": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "e7a539695190b9d8433720a0d2aad84fa9867e72d8e09d4d66c9aa40914d4c78",
+  "size": 691681,
+  "checked": "2026-12-15"
+ },
+ "https://medicaid.gov/medicaid/spa/downloads/IL-22-0009.pdf": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "a234847a61ee62192b0b2ad56fe5c463fe2691cb2ee1c477a7886ce2e7f14204",
+  "size": 524764,
+  "checked": "2026-12-15"
+ },
+ "https://hfs.illinois.gov/medicalproviders/medicaidreimbursement/ltc.html": {
+  "status": "ok",
+  "kind": "html",
+  "hash": "21e577d68c9a8b61cc107f7062d8e5a745c658cd0d4f82dc1c04fd0b5a86c85b",
+  "size": 86602,
+  "checked": "2026-12-15"
+ },
+ "https://hfs.illinois.gov/content/dam/soi/en/web/hfs/sitecollectiondocuments/pdpmweightsforrates20220701.pdf": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "282c4eb8284b7b54e6bb2923165157e88b521f886c9451bf9201c31ffcba2097",
+  "size": 41390,
+  "checked": "2026-12-15"
+ },
+ "https://www.ilga.gov/ftp/JCAR/AdminCode/089/089001470003100R.html": {
+  "status": "blocked",
+  "detail": "fetch failed",
+  "checked": "2026-12-15"
+ },
+ "https://www.medicaid.gov/medicaid/spa/downloads/IL-26-0005.pdf": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "912d21ee8a4b8548c10b9c371db4fd690a083a31db41c30d5cef89fede086288",
+  "size": 1182001,
+  "checked": "2026-12-15"
+ },
+ "https://www.in.gov/medicaid/providers/files/bulletins/BT2025115.pdf": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "f791b1d23d2ed8459ce29d1ce48d77d17fc2dc19e6c09489323a1e935f9aaaaf",
+  "size": 313593,
+  "checked": "2026-12-15"
+ },
+ "https://www.in.gov/medicaid/providers/files/modules/long-term-care.pdf": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "05e293de5f946ff195debd7b147b65648f03332dde0704cf6e9e7eeb19d7fbd7",
+  "size": 1058708,
+  "checked": "2026-12-15"
+ },
+ "https://in.gov/fssa/ompp/files/IN-23-0011.pdf": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "dd8dcbe46d4230e9e288146ca2f0a6f4a3187cac60adad3451e326227f276b1c",
+  "size": 2583700,
+  "checked": "2026-12-15"
+ },
+ "https://myersandstauffer.com/provider-resources/indiana/indiana-long-term-care/": {
+  "status": "ok",
+  "kind": "html",
+  "hash": "b89db9f55ae01e051d323bad94bac11cef1117438e6ab423baa43c2637ac6def",
+  "size": 662112,
+  "checked": "2026-12-15"
+ },
+ "https://www.htstherapy.com/indiana-medicaid-rates-are-shifting-and-pdpm-is-just-around-the-corner/": {
+  "status": "ok",
+  "kind": "html",
+  "hash": "101dce03adfa0f6f3c7a5d7c9ec80db65f22de062cf771a1f91b33ab4e360c1c",
+  "size": 153897,
+  "checked": "2026-12-15"
+ },
+ "https://kssos.org/publications/register/Volume-43/Issues/Issue-23/06-06-24-52191.html": {
+  "status": "ok",
+  "kind": "html",
+  "hash": "c0a4bbbd677a083daffe7f197cca7ed02a56c41571d2192cc011257e17a00d6e",
+  "size": 159609,
+  "checked": "2026-12-15"
+ },
+ "https://sos.ks.gov/publications/Register/Volume-44/Issues/Issue-24/06-12-25-53235.html": {
+  "status": "ok",
+  "kind": "html",
+  "hash": "2046f1d6a9dd90fcd9cf77ec9b15ea289871f55ecf782bb21b3635a8adc7c202",
+  "size": 156308,
+  "checked": "2026-12-15"
+ },
+ "https://www.medicaid.gov/medicaid/spa/downloads/KS-25-0017.pdf": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "4fb68d9922ab5c95584766b3adcbfa671d345702f725c3668c39e1ac3d916570",
+  "size": 915978,
+  "checked": "2026-12-15"
+ },
+ "https://kdads.ks.gov/home/showpublisheddocument/1132/638519011050800000": {
+  "status": "blocked",
+  "detail": "HTTP 403",
+  "checked": "2026-12-15"
+ },
+ "https://apps.legislature.ky.gov/law/kar/titles/907/001/065/": {
+  "status": "ok",
+  "kind": "html",
+  "hash": "b0f3feebaf79fc0320938e39304235c98eca949168396c7db68f86e289b3e5c4",
+  "size": 213283,
+  "checked": "2026-12-15"
+ },
+ "https://chfs.ky.gov/agencies/dms/Documents/PublicNoticeLongTermCare.pdf": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "2c74ddedcc869da26a9ad89640e77196b3a0e37415e0261d28f958beb1f5512a",
+  "size": 91232,
+  "checked": "2026-12-15"
+ },
+ "https://myersandstauffer.com/documents/LA/NF/CaseMix/Cost%20Report%20and%20Rate%20Setting%20Resources/PDPM%20Transition%20Memo%20Jan%202025%20final.pdf": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "4749efe683283ab030332e4658cf1607e0eefdf53049d85fb09d8a455eea345c",
+  "size": 253194,
+  "checked": "2026-12-15"
+ },
+ "https://myersandstauffer.com/documents/LA/NF/CaseMix/Cost%20Report%20and%20Rate%20Setting%20Resources/FAQ%20LA%20PDPM%20Transition%20V1.1.pdf": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "7f8132bc7fc1d007ce1cde2895d90e6eb1215ba0dfdf0049c5af1f996a4e856c",
+  "size": 415858,
+  "checked": "2026-12-15"
+ },
+ "https://myersandstauffer.com/provider-resources/louisiana/louisiana-nursing-facility-case-mix-and-related-services/": {
+  "status": "ok",
+  "kind": "html",
+  "hash": "701ec68aa916532b78291337dd8c82b238732a0ddf8789612ae95ff71a73df41",
+  "size": 392806,
+  "checked": "2026-12-15"
+ },
+ "https://myersandstauffer.com/documents/LA/NF/CaseMix/MDS%20and%20Documentation%20Review%20Resources/Supportive%20Documentation%20Requirements/SDR%20PDPM%20User%20Guide%20Final%20%E2%80%93%20Effective%2010-1-2026%20-%20Clean%20Copy.pdf": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "be1f444f24c9818d09abf1205ba56be87acd6b49024dda5dfda71c5cf637c4a1",
+  "size": 833739,
+  "checked": "2026-12-15"
+ },
+ "https://www.sec.state.ma.us/reg_pub/pdf/100/101206.pdf": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "13063ac39849497d0cfa56f5c566a225cd531653fc9ee8b4b8a1b1d67bb8b159",
+  "size": 226939,
+  "checked": "2026-12-15"
+ },
+ "https://www.mass.gov/doc/nursing-facility-bulletin-205-updates-to-instructions-for-nursing-facility-fee-for-service-payments-minimum-data-set-mds-30-assessments/download": {
+  "status": "blocked",
+  "detail": "HTTP 403",
+  "checked": "2026-12-15"
+ },
+ "https://www.mass.gov/doc/nursing-facility-bulletin-197-updates-to-transition-to-cms-obra-mds-30-assessments-for-nursing-facility-fee-for-service-payments-0/download": {
+  "status": "blocked",
+  "detail": "HTTP 403",
+  "checked": "2026-12-15"
+ },
+ "https://www.mass.gov/doc/emergency-adoption-date-filed-september-25-2026-12/download": {
+  "status": "blocked",
+  "detail": "HTTP 403",
+  "checked": "2026-12-15"
+ },
+ "https://health.maryland.gov/regs/SiteAssets/Lists/Accordion/NewForm/10.09.10%20Maryland%20Register.pdf": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "5e37fb708f1771c0135114b4b1368396b495e1076b3be2b1bcd02c0a1a11ece8",
+  "size": 335815,
+  "checked": "2026-12-15"
+ },
+ "https://health.maryland.gov/mmcp/provider/Documents/transmittals/PT02-26Minimum_Data_Set_Validation_7.1.25.pdf": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "ad871ca2d96d8a09d00604abaac1b967a7a4a21f3e15aadfd9d1806a65659c08",
+  "size": 618130,
+  "checked": "2026-12-15"
+ },
+ "https://regulations.justia.com/states/maryland/title-10/part-2/subtitle-09/chapter-10-09-10/section-10-09-10-12": {
+  "status": "blocked",
+  "detail": "HTTP 403",
+  "checked": "2026-12-15"
+ },
+ "https://dhmh.maryland.gov/mmcp/Documents/MD%20-%20Time-Weighted%20CMI%20Resident%20Roster%20User%20Guide%20-%20March%202020.pdf": {
+  "status": "broken",
+  "detail": "HTTP 404",
+  "checked": "2026-12-15"
+ },
+ "https://www1.maine.gov/dhhs/oms/providers/mainecare-rate-system-reform": {
+  "status": "ok",
+  "kind": "html",
+  "hash": "07e6d0a83699c52b4284a6d6ad9c89e71f36cce47c4f7a2b285e8ef900768e4e",
+  "size": 270349,
+  "checked": "2026-12-15"
+ },
+ "https://www1.maine.gov/dhhs/about/rulemaking/notice-mainecare-reimbursement-methodology-change-mainecare-benefits-manual-chapter-iii-section-67-2024-12": {
+  "status": "ok",
+  "kind": "html",
+  "hash": "1e276a39337ede1d869db9c727437e41ca51efd005e8e58ce5ff76c2af59a02a",
+  "size": 45978,
+  "checked": "2026-12-15"
+ },
+ "https://www.maine.gov/dhhs/about/rulemaking/mainecare-benefits-manual-chapter-iii-section-67-principles-reimbursement-nursing-facilities-2025-04-15": {
+  "status": "blocked",
+  "detail": "HTTP 403",
+  "checked": "2026-12-15"
+ },
+ "https://www.mehca.org/Files/QualityRegs/Moe/MDS/Maine_Doc_Guidelines_10.01.25_final.pdf": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "a62c3af1656639d71fb8c89b724fdf70d8a3605122a3250390e1d2022712695e",
+  "size": 493279,
+  "checked": "2026-12-15"
+ },
+ "https://audgen.michigan.gov/wp-content/uploads/2026/07/r391057018F-32865.pdf": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "ddddf2105c8a3196c6608c275e0242a4165f8c1e4df78100cd2daba35fad28d5",
+  "size": 1025875,
+  "checked": "2026-12-15"
+ },
+ "https://www.michigan.gov/mdhhs/doing-business/providers/providers/billingreimbursement/nursing-facilities": {
+  "status": "blocked",
+  "detail": "HTTP 403",
+  "checked": "2026-12-15"
+ },
+ "https://www.revisor.mn.gov/statutes/2025/cite/256R.531": {
+  "status": "ok",
+  "kind": "html",
+  "hash": "7928b834d5bdbcdc616d41ce708a1488a7c1e5c6acccfa337e7d5b58a80e684a",
+  "size": 68186,
+  "checked": "2026-12-15"
+ },
+ "https://www.revisor.mn.gov/statutes/?id=144.0724": {
+  "status": "ok",
+  "kind": "html",
+  "hash": "c60cf5377975652b735062666bd22a35dae068fefc96b9acaf0584c9ef3670e7",
+  "size": 111544,
+  "checked": "2026-12-15"
+ },
+ "https://www.medicaid.gov/medicaid/spa/downloads/MN-26-0005.pdf": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "3a60d2947b25b5c694c822c899eecc8c52985a002682b4851fdc90507be9b09e",
+  "size": 980140,
+  "checked": "2026-12-15"
+ },
+ "https://www.health.state.mn.us/facilities/regulation/casemix/docs/pdpmtransition.pdf": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "413e4c0b9181005e6bc9f33752ef40118c456bbceee15cdb07abcc0fb89b6ef1",
+  "size": 145862,
+  "checked": "2026-12-15"
+ },
+ "https://www.sos.mo.gov/cmsimages/adrules/csr/current/13csr/13c70-10.pdf": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "858f973d66cf4967447a78a3e920cfbcc659679a9032a14a6d0d24b9aa5a1e15",
+  "size": 3427566,
+  "checked": "2026-12-15"
+ },
+ "https://ltc.health.mo.gov/wp-content/uploads/sites/18/2024/06/3.-Missouri-Medicaid-Case-Mix.pdf": {
+  "status": "ok",
+  "kind": "html",
+  "hash": "eee454dda32c516657bd3a2eef6d732730c9821147966cbbd2ac54fd00386134",
+  "size": 105776,
+  "checked": "2026-12-15"
+ },
+ "https://medicaid.ms.gov/wp-content/uploads/2025/10/PDPM-Transition-Memo.pdf": {
+  "status": "blocked",
+  "detail": "timed out",
+  "checked": "2026-12-15"
+ },
+ "https://medicaid.ms.gov/wp-content/uploads/2025/12/MS-SPA-25-0015-NF-PDPM-and-PSNF-clean.strike.pdf": {
+  "status": "blocked",
+  "detail": "timed out",
+  "checked": "2026-12-15"
+ },
+ "https://medicaid.ms.gov/wp-content/uploads/2025/09/MS-SPA-25-0015-NF-PDPM-and-PSNF-Public-Notice-combined.pdf": {
+  "status": "blocked",
+  "detail": "timed out",
+  "checked": "2026-12-15"
+ },
+ "https://www.law.cornell.edu/regulations/mississippi/23-Miss-Code-R-SS-207-2-10": {
+  "status": "ok",
+  "kind": "html",
+  "hash": "6b7e6284112add51d11d0f5e94d7e956b2ff62f632e24b5341567f73b2e852fd",
+  "size": 29605,
+  "checked": "2026-12-15"
+ },
+ "https://medicaid.ms.gov/wp-content/uploads/2019/05/Case-Mix-Sanction-Policy-for-Inaccurate-Assessments.pdf": {
+  "status": "blocked",
+  "detail": "timed out",
+  "checked": "2026-12-15"
+ },
+ "https://dphhs.mt.gov/assets/rules/2026-113-Pro-Arm.pdf": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "e1cc89070782ffe2b6d21c5248b1d9a38229f6813fdafeaccf68e262965256f4",
+  "size": 187508,
+  "checked": "2026-12-15"
+ },
+ "https://dphhs.mt.gov/assets/rules/2025-93-adp-arm.pdf": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "e38bb61cfa62541e9b9952a51237e34e8f598949b355afaa3b2399bbc76f6f01",
+  "size": 169738,
+  "checked": "2026-12-15"
+ },
+ "https://www.law.cornell.edu/regulations/montana/Mont-Admin-r-37.40.307": {
+  "status": "ok",
+  "kind": "html",
+  "hash": "88d3f69e91a8ff47c15f229ebe6339599631ee729dbccf02f8d3b46d0b69276c",
+  "size": 38785,
+  "checked": "2026-12-15"
+ },
+ "https://medicaid.ncdhhs.gov/spa-25-0026-10-day-pn/open": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "e49284586f53039165e055d32a08be048d4efef45d299bfc87d62686ae1416ce",
+  "size": 1882748,
+  "checked": "2026-12-15"
+ },
+ "https://medicaid.ncdhhs.gov/spa-25-0026-1-day-revised-public-notice-2-skilled-nursing-facility-rate-methodology/download": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "c7fc5015667f17b065ddab1eae8281ec3fedf5e011155980780620937bf71506",
+  "size": 129126,
+  "checked": "2026-12-15"
+ },
+ "https://medicaid.ncdhhs.gov/blog/2023/05/02/patient-driven-payment-model-and-implementation-optional-state-assessment": {
+  "status": "ok",
+  "kind": "html",
+  "hash": "984524f652fdeb9de1a3d906ee5b4fb2d22040a87d823d86cb659987c2ee5d99",
+  "size": 61164,
+  "checked": "2026-12-15"
+ },
+ "https://www.medicaid.gov/medicaid/spa/downloads/NC-21-0024.pdf": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "9dab94de60c8202ac2fa3d53a71f150f15bd9cadffc0e8b56f27e511ebf52bb7",
+  "size": 373646,
+  "checked": "2026-12-15"
+ },
+ "https://medicaid.ncdhhs.gov/blog/2022/06/29/special-bulletin-covid-19-253-nursing-facility-program-updates": {
+  "status": "ok",
+  "kind": "html",
+  "hash": "da63454e96dfd553fb88f1f2ae3a200a41daf0dd76147973d4676b04961b3ef0",
+  "size": 61503,
+  "checked": "2026-12-15"
+ },
+ "https://myersandstauffer.com/provider-resources/north-carolina/": {
+  "status": "ok",
+  "kind": "html",
+  "hash": "71411aea8ad9515ba85ecc025433595d6ded60d0dafe9b53dd706424d09dfb46",
+  "size": 503820,
+  "checked": "2026-12-15"
+ },
+ "https://www.hhs.nd.gov/sites/default/files/documents/rate-nd-pdpm-classification-manual-exclusion.pdf": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "63027a60c2eb6089fa79caad3b3c242644d7597ea353315bf8955efb68638093",
+  "size": 729777,
+  "checked": "2026-12-15"
+ },
+ "https://www.hhs.nd.gov/sites/www/files/documents/nd-pdpm-resident-faq.pdf": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "7433a0b6ae86d351f923357fa4fefb011fef769a0d0dcc05c8b2dc3309eff912",
+  "size": 152995,
+  "checked": "2026-12-15"
+ },
+ "https://www.hhs.nd.gov/healthcare/medicaid/provider/long-term-care": {
+  "status": "ok",
+  "kind": "html",
+  "hash": "ed8eefdfa15fa87dd5731cf9715b525cdb2d3b13ce0d9b8934fd8cedff21aa87",
+  "size": 496502,
+  "checked": "2026-12-15"
+ },
+ "https://dhhs.ne.gov:443/Medicaid%20Provider%20Bulletins/Provider%20Bulletin%2023-17.pdf": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "031f57fde27a63fe0d447b4a1ae91f8a80aaa636fffa6e5c0ef409d67d822c5a",
+  "size": 328126,
+  "checked": "2026-12-15"
+ },
+ "https://dhhs.ne.gov/Pages/Medicaid-Provider-Nursing-Facility-Casemix.aspx": {
+  "status": "ok",
+  "kind": "html",
+  "hash": "c4f976a13e51ca44a43f9cb5fd7a671c9a6ecd64efca4457c7dcb08d9afe094b",
+  "size": 190146,
+  "checked": "2026-12-15"
+ },
+ "https://www.medicaid.gov/medicaid/spa/downloads/NH-24-0024.pdf": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "5e55511741215fa7ddf54f7b42c68eae48274b7dd99967eaf78bbe5678253c2d",
+  "size": 514146,
+  "checked": "2026-12-15"
+ },
+ "https://skillednursingnews.com/2026/04/state-bill-targets-9-11-cut-to-nursing-home-medicaid-payments-linked-to-outdated-methodology/": {
+  "status": "ok",
+  "kind": "html",
+  "hash": "5b88974d49108c42b7f1efaf3e1a38083e65319893450eabb45b7414c4d2e2cd",
+  "size": 214794,
+  "checked": "2026-12-15"
+ },
+ "https://gc.nh.gov/rules/state_agencies/he-e800.html": {
+  "status": "ok",
+  "kind": "html",
+  "hash": "fe77a214b175ecd00e16e79d02a48ed297fa1a1970e679ec817aee6f537a91e1",
+  "size": 1804100,
+  "checked": "2026-12-15"
+ },
+ "https://www.nj.gov/humanservices/notices/documents/public-notices/PUBLICNOTICE%20-%20SFY27NFReimbursement.pdf": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "0e66ae376c6127526954595ef88f699ab50050afb36d3821cf288e349a65ce2f",
+  "size": 122894,
+  "checked": "2026-12-15"
+ },
+ "https://www.medicaid.gov/medicaid/spa/downloads/NJ-23-0020.pdf": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "6bb700c5ed4f5d7a9aaf3d2486a752a94c9c5b7498d972defb312434a414ef98",
+  "size": 502339,
+  "checked": "2026-12-15"
+ },
+ "https://www.nj.gov/humanservices/doas/documents/NJ%20NF%20Rates%20Town%20Hall%20Presentation_Final.pdf": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "c6a09df229c916b1d5f4b27401bf48e5660653e71d0dc95d67f80b2db24de105",
+  "size": 873778,
+  "checked": "2026-12-15"
+ },
+ "https://bara-analytics.com/tools/medicaid-rates/new-jersey/": {
+  "status": "ok",
+  "kind": "html",
+  "hash": "f858a2171e1c8b7348babb2c977ac22724801057b1b3b14875b769a17a8907eb",
+  "size": 71780,
+  "checked": "2026-12-15"
+ },
+ "https://www.medicaid.gov/medicaid/spa/downloads/NM-24-0007.pdf": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "00cf66d822a506dde4ff214ff79ac824498d4278688db5a64cc6f7181e2e9c5c",
+  "size": 428211,
+  "checked": "2026-12-15"
+ },
+ "https://www.hsd.state.nm.us/wp-content/uploads/Provider-Rate-Benchmarking-Study-P2-8.5.22.pdf": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "3ccc282419214e6e590a58bfad2aac7b32b17924e5d4b9b6b5a2f90342b9eee3",
+  "size": 2661679,
+  "checked": "2026-12-15"
+ },
+ "https://srca.nm.gov/parts/title08/08.312.0003.html": {
+  "status": "blocked",
+  "detail": "HTTP 403",
+  "checked": "2026-12-15"
+ },
+ "https://medicaid.nv.gov/Downloads/provider/web_announcement_3620_20250428.pdf": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "4f647346fd02d5dc4c28721c475f1469ef2b993eb5f347487209bf7591c15ad6",
+  "size": 163255,
+  "checked": "2026-12-15"
+ },
+ "https://mds.nv.gov/uploadedFiles/mdsnvgov/content/Home/features/NV%20MDS%20Documentation%20Guidelines%20-%20Final.pdf": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "f375c435f025c56bf58bcb70d956457821bf8318c6231acd4391020f63fa0ab5",
+  "size": 2031616,
+  "checked": "2026-12-15"
+ },
+ "https://www.mds.nv.gov/": {
+  "status": "ok",
+  "kind": "html",
+  "hash": "1177adb2a0d88d1e2947083d80a57cf3e310f3f3ff9ff5fcd649546386428f15",
+  "size": 39245,
+  "checked": "2026-12-15"
+ },
+ "https://dhcfp.nv.gov/uploadedFiles/dhcfpnvgov/content/Resources/Rates/NF%20SFY%202025%20Q4%20Website%20Update.pdf": {
+  "status": "blocked",
+  "detail": "fetch failed",
+  "checked": "2026-12-15"
+ },
+ "https://dhcfp.nv.gov/uploadedFiles/dhcfpnvgov/content/Resources/Rates/SFY%2026%20Q1%20Nursing%20Facility%20Rates%20Website%20Posting.pdf": {
+  "status": "blocked",
+  "detail": "fetch failed",
+  "checked": "2026-12-15"
+ },
+ "https://dhcfp.nv.gov/uploadedFiles/dhcfpnvgov/content/Resources/Rates/SFY%2026%20Q2%20Nursing%20Facility%20Rates%2010012025.pdf": {
+  "status": "blocked",
+  "detail": "fetch failed",
+  "checked": "2026-12-15"
+ },
+ "https://dhcfp.nv.gov/uploadedFiles/dhcfpnvgov/content/Resources/Rates/SFY%2026%20Q3%20Nursing%20Facility%20Rates%2001012026.pdf": {
+  "status": "blocked",
+  "detail": "fetch failed",
+  "checked": "2026-12-15"
+ },
+ "https://healthweb-back.health.ny.gov/regulations/state_plans/status/ltcare/approved/docs/app_2024-09-05_spa_24-43.pdf": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "e9b4189177ee28e7862304efdccac640b3d9a069693d36acfa1fd3ee7f3c727f",
+  "size": 567938,
+  "checked": "2026-12-15"
+ },
+ "https://healthweb-back.health.ny.gov/facilities/long_term_care/reimbursement/nhr/2025/2025-05-13_pdpm_slides.htm": {
+  "status": "ok",
+  "kind": "html",
+  "hash": "e89ff7ddb60c0c37437b31f2aa5047fc59e466e698dd85b8344454946b0f5db9",
+  "size": 33631,
+  "checked": "2026-12-15"
+ },
+ "https://leadingageny.org/providers/nursing-homes/pdpm/": {
+  "status": "ok",
+  "kind": "html",
+  "hash": "3d419deff506c726f15d415e824698e514461bdbe5a75d1df67bb5767f5b6940",
+  "size": 21810,
+  "checked": "2026-12-15"
+ },
+ "https://www.medicaid.gov/medicaid/spa/downloads/OH-25-0017.pdf": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "f825a75a07535a8e5ba74e2e86dd76ab76b1592c49ea30551799caa6b453a666",
+  "size": 1093054,
+  "checked": "2026-12-15"
+ },
+ "https://codes.ohio.gov/ohio-administrative-code/rule-5160-3-43.1": {
+  "status": "ok",
+  "kind": "html",
+  "hash": "ef1a09f580742782bff01b948ea8773875f829fbc494fd05292b62296f6f511d",
+  "size": 37660,
+  "checked": "2026-12-15"
+ },
+ "https://codes.ohio.gov/assets/laws/revised-code/authenticated/51/5165/5165.192/9-30-2025/5165.192-9-30-2025.pdf": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "99a9a16d09c9baf3223d5964c2435fcd085ef5f73a0a9865df547a4f673298e2",
+  "size": 207273,
+  "checked": "2026-12-15"
+ },
+ "https://oklahoma.gov/content/dam/ok/en/okhca/documents/a0400/23663.pdf": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "f2b1b60a9648f5aedafff68115748831601ffd3f0391f4e3c7d2cb6ee1a2a203",
+  "size": 839071,
+  "checked": "2026-12-15"
+ },
+ "https://www.law.cornell.edu/regulations/oklahoma/OAC-317-30-5-131": {
+  "status": "ok",
+  "kind": "html",
+  "hash": "0c30b745eecb9911eb078b977e192aa313a506d2383d46f9a70431d5aedc3bf1",
+  "size": 28764,
+  "checked": "2026-12-15"
+ },
+ "https://www.law.cornell.edu/regulations/oklahoma/OAC-317-30-5-131.2": {
+  "status": "ok",
+  "kind": "html",
+  "hash": "fb03b65ee700193d8917ab7d270aa92ad69e5dc7c0e3f3a3796de54880f52a0f",
+  "size": 46896,
+  "checked": "2026-12-15"
+ },
+ "https://www.oklegislature.gov/cf_pdf/2025-26%20COMMITTEE%20SUBS/SCS/SB904%20CS.PDF": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "f15828465968d051ba1f1097852f2f9bc844590302f8ed0d494e0c8521d22192",
+  "size": 105118,
+  "checked": "2026-12-15"
+ },
+ "http://www.oklegislature.gov/BillInfo.aspx?Bill=SB904&Session=2600": {
+  "status": "ok",
+  "kind": "html",
+  "hash": "80e339a739696642decf51f888cdd5f5320f47e2ac3416f54205321d5e78b865",
+  "size": 61728,
+  "checked": "2026-12-15"
+ },
+ "https://www.oregon.gov/odhs/licensing/apd/provideralerts/odhs-26-028-003-nf-medicaid-reimbursement-rates.pdf": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "5656b67b9cbbb315fe6caf440fdd42e9149bcca502700c382bbd062cf1d0b4d9",
+  "size": 185714,
+  "checked": "2026-12-15"
+ },
+ "https://www.law.cornell.edu/regulations/oregon/Or-Admin-Code-SS-411-070-0027": {
+  "status": "ok",
+  "kind": "html",
+  "hash": "9c51c1e60f03d8213246b9a5b20b0e9d55401870fcab3079c0169f921c744526",
+  "size": 29580,
+  "checked": "2026-12-15"
+ },
+ "https://www.law.cornell.edu/regulations/oregon/Or-Admin-Code-SS-411-070-0091": {
+  "status": "ok",
+  "kind": "html",
+  "hash": "7f215aa9e46e3332e5e8fc9ca7dc918d2763148479857c8e5f3eeed73fcfd90d",
+  "size": 41327,
+  "checked": "2026-12-15"
+ },
+ "https://www.law.cornell.edu/regulations/oregon/Or-Admin-Code-SS-411-070-0442": {
+  "status": "ok",
+  "kind": "html",
+  "hash": "353bb4201f1aeb917e37e321dbd385f2d00fe7d46b2b5728097973935605c545",
+  "size": 38388,
+  "checked": "2026-12-15"
+ },
+ "https://www.medicaid.gov/medicaid/spa/downloads/PA-25-0020.pdf": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "e2de193b6d5ceb9741fc76275adf829c20320883c9f1ed0501c62fe6881d048f",
+  "size": 646006,
+  "checked": "2026-12-15"
+ },
+ "https://pacodeandbulletin.gov/secure/pabulletin/data/vol54/54-41/54_41_prm.pdf": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "388265348f7628a8eca3e33152d5af8a50bdb06d69b27bd998764c3a8f795230",
+  "size": 141049,
+  "checked": "2026-12-15"
+ },
+ "https://prddhs.pwpca.pa.gov/providers/Documents/Long_Term_Nursing_Facilities/Resident%20Data%20Reporting%20Manual_10.01.2023.pdf": {
+  "status": "blocked",
+  "detail": "fetch failed",
+  "checked": "2026-12-15"
+ },
+ "https://eohhs.ri.gov/sites/g/files/xkgbur226/files/2026-05/Updated%20Patient%20Driven%20Payment%20Model%20-%205.19.26.pdf": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "b3a87a70217f8a62559c240884b8fbdd5d77f308a7a05e7f6dcae55ce300523e",
+  "size": 1643030,
+  "checked": "2026-12-15"
+ },
+ "https://eohhs.ri.gov/sites/g/files/xkgbur226/files/2025-08/PDPM%20Information%20Guide%20%20v1.0_0.pdf": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "9007073c492fb573023c05ac0b19104a603ec4dd13f02f12a41db77bc6e300ad",
+  "size": 461710,
+  "checked": "2026-12-15"
+ },
+ "https://www.medicaid.gov/medicaid/spa/downloads/RI-25-0014.pdf": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "e4058f5b629c825721c58061c392326f133d35ed82bf6744936ad5f3090104a9",
+  "size": 770801,
+  "checked": "2026-12-15"
+ },
+ "https://www.scdhhs.gov/sites/dhhs/files/2026%20Final%20NH%20Public%20Notice.pdf": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "61f0aeeb784decf992e2c1dd49189dc10ee462058774a23271ae8591550ccbb4",
+  "size": 230596,
+  "checked": "2026-12-15"
+ },
+ "https://scdhhs.gov/sites/dhhs/files/documents/Public%20Notice-FINAL%20NH%2010-1-23%20(v7)%20w%20RMK%20signature.pdf": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "4b28d4fce832df396175682df98a9bcff7bdca74d926e9b1b17c1663f89eeb23",
+  "size": 229352,
+  "checked": "2026-12-15"
+ },
+ "https://scdhhs.gov/communications/final-action-essential-public-safety-net-nursing-facility-payment-program": {
+  "status": "ok",
+  "kind": "html",
+  "hash": "376ad0e5e8c39513405e8fa6422ec752777639323d086d2a8bdd48235c209dc0",
+  "size": 146958,
+  "checked": "2026-12-15"
+ },
+ "https://dss.sd.gov/docs/medicaid/medicaidstateplan/4_GeneralProgramAdministration/4.19/Attachment_4.19_D_Payment_Methodologies_for_NFs_and_ICFs.pdf": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "53978090469a694a6893cfeee0e2287c3e0a528c3f47353932249d0f91daa3c1",
+  "size": 829376,
+  "checked": "2026-12-15"
+ },
+ "https://sdaho.org/wp-content/uploads/2024/08/NF-Rate-Methodology-2024-Update.pdf": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "340e6ea63d928a02bdc8d300882778f9d9136a1b391842bab8b3c2c653a5ed09",
+  "size": 825583,
+  "checked": "2026-12-15"
+ },
+ "https://rules.sd.gov/Uploads/764_AdoptedRules.pdf": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "12c902f0efe5e7ae96eab0057987422149771f3bf64fba96d52a6e21efa2266e",
+  "size": 198084,
+  "checked": "2026-12-15"
+ },
+ "https://publications.tnsosfiles.com/rules/1200/1200-13/1200-13-02.20260629.pdf": {
+  "status": "blocked",
+  "detail": "HTTP 403",
+  "checked": "2026-12-15"
+ },
+ "https://publications.tnsosfiles.com/rules_filings/01-18-26.pdf": {
+  "status": "blocked",
+  "detail": "HTTP 403",
+  "checked": "2026-12-15"
+ },
+ "https://www.law.cornell.edu/regulations/tennessee/Tenn-Comp-R-Regs-1200-13-02-.07": {
+  "status": "ok",
+  "kind": "html",
+  "hash": "6bb20d6937eeb7e9bb094504193670344c54ef651dced01d3db9465f8a59eb82",
+  "size": 30132,
+  "checked": "2026-12-15"
+ },
+ "https://www.law.cornell.edu/regulations/tennessee/Tenn-Comp-R-Regs-1200-13-02-.08": {
+  "status": "ok",
+  "kind": "html",
+  "hash": "dfc0c5ba106285c61d3bceb2badac340497ae541df42dd9acaad747e7d9aa24d",
+  "size": 30805,
+  "checked": "2026-12-15"
+ },
+ "https://www.tn.gov/content/dam/tn/tenncare/documents/TennCareMDSPDPMMemo.pdf": {
+  "status": "blocked",
+  "detail": "HTTP 403",
+  "checked": "2026-12-15"
+ },
+ "https://pfd.hhs.texas.gov/long-term-services-supports/nursing-facility/patient-driven-payment-model-long-term-care-rate-setting-methodology-nursing-facilities": {
+  "status": "ok",
+  "kind": "html",
+  "hash": "73b2091c8d591fd20df6c9decdf87eec1f09caf1b16a500f50235e26c972667b",
+  "size": 35842,
+  "checked": "2026-12-15"
+ },
+ "https://pfd.hhs.texas.gov/sites/default/files/documents/long-term-svcs/pdpm-ltc-webinar-presen-6-3-25.pdf": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "a511053e7ce81c8918d7664ba932867385994b3a1ac8e8e96a32d511b3791441",
+  "size": 1744731,
+  "checked": "2026-12-15"
+ },
+ "https://pfd.hhs.texas.gov/sites/default/files/documents/long-term-svcs/pdpm-ltc-overview-6-3-25-webinar-faqs.pdf": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "5c4005976ffd807ea001864acd60db995b228ab7a563ba5b9a29153be67bde16",
+  "size": 314833,
+  "checked": "2026-12-15"
+ },
+ "https://pfd.hhs.texas.gov/sites/default/files/documents/il2026-03.pdf": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "4f8b330c4217911c444a9b6578b27e84184fc296d54335ae3b9ac895f20bfeaf",
+  "size": 421610,
+  "checked": "2026-12-15"
+ },
+ "https://adminrules.utah.gov/Rule/1002": {
+  "status": "ok",
+  "kind": "html",
+  "hash": "0f507a27fdd5637eea7b4756b9a66aa4b42e2ccd068319f48edb156b92cb01f5",
+  "size": 350777,
+  "checked": "2026-12-15"
+ },
+ "https://medicaid-documents.dhhs.utah.gov/stateplan/spa/4.19-D.pdf": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "ae9a1c25b4a04ac6ea664df0c2a5b1ca808b23a1d34c6e5b080c20ca0fa38146",
+  "size": 368566,
+  "checked": "2026-12-15"
+ },
+ "https://medicaid.utah.gov/stplan/longtermcarenfcmr": {
+  "status": "ok",
+  "kind": "html",
+  "hash": "39f0c8379194748784e304fc7d893d1f066622161823c1b73b01806a05f6efa6",
+  "size": 184883,
+  "checked": "2026-12-15"
+ },
+ "https://medicaid.utah.gov/stplan/longtermcarenfra/": {
+  "status": "ok",
+  "kind": "html",
+  "hash": "a7c7c92ffba245f768a4b31831f15805e43b70c9e6891a7429909a9406243c41",
+  "size": 156592,
+  "checked": "2026-12-15"
+ },
+ "https://medicaid-documents.dhhs.utah.gov/stateplan/NursingHomes/Rates/NF/2026%20Q3%20NF%20Final%20Rates-Industry.pdf": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "8ae6306e31a8273768422915114aa5e055ac79ad582a557c768db2b67fa6a407",
+  "size": 522895,
+  "checked": "2026-12-15"
+ },
+ "https://medicaid-documents.dhhs.utah.gov/stateplan/UHCA%20Presentation%202024.pdf": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "ac46c7c32b67cab46fbb91ae6c5cadcd75fb46571bd2b62dc6f1a883a7f1af41",
+  "size": 962863,
+  "checked": "2026-12-15"
+ },
+ "https://vamedicaid.dmas.virginia.gov/vamed/download-pdf-bulletin/22102": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "65e28146267c372f58258dd27f41daf361c9319d19b76cf1833ecb418667ccee",
+  "size": 138572,
+  "checked": "2026-12-15"
+ },
+ "https://www.dmas.virginia.gov/media/l2tfu202/nursing-facility-faq-for-pdpm-final_5-19-2026.pdf": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "b10ef195d501ad2038de3b1d7b47ae7ee74ec8b31e1b23c50616252051c22822",
+  "size": 258321,
+  "checked": "2026-12-15"
+ },
+ "https://dmas.virginia.gov/media/x2bbekn3/spa-25-019_nursing-facility-reimbursement-methodology.pdf": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "3af360cafb44bcbd57e0cf9f57c71dfc025d985196cb346130a9215ea2c8a1b9",
+  "size": 2176782,
+  "checked": "2026-12-15"
+ },
+ "https://www.medicaid.gov/medicaid/spa/downloads/VA-26-0027.pdf": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "52cb003bc54dd0872447c7ad920088c9aaf4557a5fad2e84a3676c923ddc939f",
+  "size": 498255,
+  "checked": "2026-12-15"
+ },
+ "https://vtmedicaid.com/assets/manuals/NursingFacilityProviderManual.pdf": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "acf92e94654e2434bc3db85759dc8c94cb94a9eeeb3aa1a920ab346cc25eb4b5",
+  "size": 514214,
+  "checked": "2026-12-15"
+ },
+ "https://legislature.vermont.gov/assets/Legislative-Reports/DVHA-Legislative-Report-EFR-FINAL.pdf": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "665d49e8ed0f1b735450f399d9dcd4f9346b9ba620d2bb3c23af8900e358c5da",
+  "size": 484262,
+  "checked": "2026-12-15"
+ },
+ "https://www.dshs.wa.gov/sites/default/files/ALTSA/rcs/documents/nh/024-037.pdf": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "22f7c7adcc206b436bdadcc0bb9252062457e56cdece66d8e18ba57aee8c3561",
+  "size": 240873,
+  "checked": "2026-12-15"
+ },
+ "https://www.dshs.wa.gov/sites/default/files/ALTSA/msd/documents/Dear%20Admin%20Rates%20Letter%207-25%20FINAL.pdf": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "6eb55e1bb1573a3da7f2302cfd044ed50bb7d171cdc566ce3759c87b3a714779",
+  "size": 205986,
+  "checked": "2026-12-15"
+ },
+ "https://app.leg.wa.gov/RCW/default.aspx?cite=74.46.501": {
+  "status": "ok",
+  "kind": "html",
+  "hash": "0ced218734b1dad5676691fa576da283b5c4528c03e7b4f7e2c0197dcc7ebdc8",
+  "size": 116606,
+  "checked": "2026-12-15"
+ },
+ "https://app.leg.wa.gov/WAC/default.aspx?cite=388-96-738": {
+  "status": "ok",
+  "kind": "html",
+  "hash": "a75975f78470321b60e16d7282e7ed775f313f0085d0763dcebf95a1cdb842de",
+  "size": 109069,
+  "checked": "2026-12-15"
+ },
+ "https://lawfilesext.leg.wa.gov/law/wsr/2024/14/24-14-072.htm": {
+  "status": "ok",
+  "kind": "html",
+  "hash": "94fc58ae0ecbe9ad61416dd689801a146b8d6475a6ee163abc1437ae9c4917d2",
+  "size": 3356,
+  "checked": "2026-12-15"
+ },
+ "https://app.leg.wa.gov/WAC/default.aspx?cite=388-96-905": {
+  "status": "ok",
+  "kind": "html",
+  "hash": "271f90a2899a59fc4bb5111e31a038b1c2c515df6699ca292cdfecdd4832398d",
+  "size": 114146,
+  "checked": "2026-12-15"
+ },
+ "https://www.dhs.wisconsin.gov/nh-rates/pdpm-billing-guidance.pdf": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "b541b21451401d0901976981fb1abf8103ffdc09a25f21b12b57da08d1a75a63",
+  "size": 169381,
+  "checked": "2026-12-15"
+ },
+ "https://www.medicaid.gov/medicaid/spa/downloads/WI-21-0016.pdf": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "92e5e0eef971435a06f452278fa8eadb874c12ad5a6c7f91e8423b8845a4a802",
+  "size": 815305,
+  "checked": "2026-12-15"
+ },
+ "https://www.dhs.wisconsin.gov/nh-rates/rate-setting.htm": {
+  "status": "ok",
+  "kind": "html",
+  "hash": "9aadbd53ac7655ddf56f2ea4097659acfac5ded14c5b63e6e4d20b54fffafb00",
+  "size": 163051,
+  "checked": "2026-12-15"
+ },
+ "https://www.dhs.wisconsin.gov/nh-rates/nursing-payment-meeting-08282026.pdf": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "9c2ba69f104062d42b69d62674855a4b7c3c1c841890a3b77fe375af0c1d0a38",
+  "size": 448904,
+  "checked": "2026-12-15"
+ },
+ "https://www.medicaid.gov/medicaid/spa/downloads/WV-24-0004.pdf": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "a9b202759d0b907f6f229b5126a487aad2449fa026d3c4d14122e3e3af4a46b5",
+  "size": 817283,
+  "checked": "2026-12-15"
+ },
+ "https://www.medicaid.gov/medicaid/spa/downloads/WV-26-0003.pdf": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "416a6990d0a8505de946b8caf9e2e6cdd554700141453e434b599ca0c881d857",
+  "size": 896583,
+  "checked": "2026-12-15"
+ },
+ "https://bms.wv.gov/media/25531/download?inline": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "6ab616e31e735d5674c9ec5a183dd35c1c6f9e8d7536b292e3b2c4f6767a1521",
+  "size": 219324,
+  "checked": "2026-12-15"
+ },
+ "https://bms.wv.gov/media/25541/download?inline": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "fa0a1c79121046e82d618bb78a401db3209a0131f3284409ca230c27dfe97696",
+  "size": 79281,
+  "checked": "2026-12-15"
+ },
+ "https://bms.wv.gov/media/25551/download?inline": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "b47f2eb6d8dd6fe1ed2d0ca87f431c6ef7472ba46c8f0f4b59f6890d8d033d40",
+  "size": 398379,
+  "checked": "2026-12-15"
+ },
+ "https://bms.wv.gov/node/18371": {
+  "status": "ok",
+  "kind": "html",
+  "hash": "94afd9e2bfb11e0cd6affa59e6bfa4a51afd95a7cc55a93ac1818d11f4bb850d",
+  "size": 44888,
+  "checked": "2026-12-15"
+ },
+ "https://www.medicaid.gov/medicaid/spa/downloads/WY-25-0007.pdf": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "4520f110a2bff9adec499be2afdbae4f05554c182b4e5c8b27e75a13310f17c0",
+  "size": 4651881,
+  "checked": "2026-12-15"
+ },
+ "https://health.wyo.gov/wp-content/uploads/2026/04/NH-rates-04.01.2026.pdf": {
+  "status": "ok",
+  "kind": "pdf",
+  "hash": "c2a31a79a82a66cc33ae9b4e06d612046d4fe51d4b983f032d7554d036c91194",
+  "size": 53556,
+  "checked": "2026-12-15"
+ }
+}

@@ -1,0 +1,1528 @@
+Issue 23 - 06-06-2024 | Kansas Department for Aging and Disability Services & Kansas Department of Health and Environment - Division of Health Care Finance | Notice of Final Nursing Facility Medicaid Rates for State Fiscal Year 2025 - 52191
+An official State of Kansas government website. Here's how you know.
+The .gov means it's official.
+A .gov website belongs to an official government organization in the United States.
+The site is secure.
+The https:// or lock icon ensures you're safely connected to the website and any information you provide is encrypted.
+Kansas Register
+Volume 43 - Issue 23 - June 6, 2024
+State of Kansas
+Department for Aging and Disability Services
+Department of Health and Environment
+Division of Health Care Finance
+Notice of Final Nursing Facility Medicaid Rates for State Fiscal Year 2025;
+Methodology for Calculating Rates, and Rate Justifications;
+Response to Written Comments;
+Notice of Intent to Amend the Medicaid State Plan
+Under the Medicaid program, 42 U.S.C. 1396 et seq., the State of Kansas pays nursing facilities, nursing facilities for mental health, and hospital long-term care units (hereafter collectively referred to as nursing facilities) a daily rate for care provided to residents who are eligible for Medicaid benefits. The Secretary of Aging and Disability Services administers the nursing facility program, which includes hospital long-term care units, and the nursing facility for mental health program. The Secretary acts on behalf of the Kansas Department of Health and Environment Division of Health Care Finance (DHCF), the single state Medicaid agency.
+As required by 42 U.S.C. 1396a(a)(13), as amended by Section 4711 of the Balanced Budget Act of 1997, P.L. No. 105-33, 101 Stat. 251, 507-08 (August 5, 1997), the Secretary of the Kansas Department for Aging and Disability Services (KDADS) is publishing the final Medicaid per diem rates for Medicaid-certified nursing facilities for State Fiscal Year 2025, the methodology underlying the establishment of the nursing facility rates, and the justifications for those rates. KDADS and DHCF are also providing notice of the state’s intent to submit amendments to the Medicaid State Plan to the U. S. Department of Health and Human Services’ Centers for Medicare and Medicaid Services (CMS) on or before September 30, 2024.
+I. Methodology Used to Calculate Medicaid Per Diem Rates for Nursing Facilities
+In general, the state uses a prospective, cost-based, facility-specific rate-setting methodology to calculate nursing facility Medicaid per diem rates, including the rates listed in this notice. The state’s rate-setting methodology is contained primarily in the following described documents and authorities and in the exhibits, attachments, regulations, or other authorities referenced in them:
+The following portions of the Kansas Medicaid State Plan maintained by DHCF are being revised:
+Attachment 4.19D, Part I, Subpart C, Exhibit C-1, inclusive
+Medicaid Add-On
+Rapid Response Staffing Grant Adjustment
+The text of the portions of the Medicaid State Plan identified above in section IA.1, but not the documents, authorities and the materials incorporated therein by reference, is reprinted in this notice. The Medicaid State Plan provisions set out in this notice appears in the version which the state currently intends to submit to CMS on or before September 30, 2024. The Medicaid State Plan amendment that the state ultimately submits to CMS may differ from the version contained in this notice.
+Copies of the documents and authorities containing the state’s rate-setting methodology are available upon written request. A request for copies will be treated as a request for public records under the Kansas Open Records Act, K.S.A. 45-215 et seq. The state may charge a fee for copies, in accordance with Executive Order 18-05. Written requests for copies should be sent to:
+Secretary of Aging and Disability Services
+New England Building, Second Floor
+503 S. Kansas Ave.
+Topeka, KS 66603-3404
+Fax: 785-296-0767
+A.1 Attachment 4.19D, Part I, Subpart C, Exhibit C-1: Methods and Standards for Establishing Payment Rates for Nursing Facilities
+Under the Medicaid program, the State of Kansas pays nursing facilities (NF), nursing facilities for mental health (NFMH), and hospital long-term care units (hereafter collectively referred to as nursing facilities) a daily rate for care provided to residents who are eligible for Medicaid benefits. The narrative explanation of the nursing facility reimbursement formula is divided into 11 sections. The sections are: Cost Reports, Rate Determination, Quarterly Case Mix Index Calculation, Resident Days, Inflation Factors, Upper Payment Limits, Quarterly Case Mix Rate Adjustment, Real and Personal Property Fee, Incentive Factors, Rate Effective Date, and Retroactive Rate Adjustments.
+1. Cost Reports
+The Nursing Facility Financial and Statistical Report (MS2004) is the uniform cost report. It is included in Kansas Administrative Regulation (K.A.R.) 129-10-17. It organizes the commonly incurred business expenses of providers into three reimbursable cost centers (operating, indirect health care, and direct health care). Ownership costs (i.e., mortgage interest, depreciation, lease, and amortization of leasehold improvements) are reported but reimbursed through the real and personal property fee. There is a non-reimbursable/non-resident related cost center so that total operating expenses can be reconciled to the providers’ accounting records.
+All cost reports are desk reviewed by agency auditors. Adjustments are made, when necessary, to the reported costs in arriving at the allowable historic costs for the rate computations.
+Calendar Year End Cost Reports
+All providers that have operated a facility for 12 or more months on December 31 shall file a calendar year cost report. The requirements for filing the calendar year cost report are found in K.A.R. 129-10-17.
+When a non-arms length or related party change of provider takes place or an owner of the real estate assumes the operations from a lessee, the facility will be treated as an ongoing operation. In this situation, the related provider or owner shall be required to file the calendar year end cost report. The new operator or owner is responsible for obtaining the cost report information from the prior operator for the months during the calendar year in which the new operator was not involved in running the facility. The cost report information from the old and new operators shall be combined to prepare a 12-month calendar year end cost report.
+Projected Cost Reports
+The filing of projected cost reports are limited to: 1) newly constructed facilities; 2) existing facilities new to the Medicaid program; or 3) a provider re-entering the Medicaid program that has not actively participated or billed services for 24 months or more. The requirements are found in K.A.R. 129-10-17.
+2. Rate Determination
+Rates for Existing Nursing Facilities
+Medicaid rates for Kansas NFs are determined using a prospective, facility-specific rate-setting system. The rate is determined from the base cost data submitted by the provider. The current base cost data is the combined calendar year cost data from each available report submitted by the current provider during 2021, 2022, and 2023.
+If the current provider has not submitted a calendar year report during the base cost data period, the cost data submitted by the previous provider for that same period will be used as the base cost data. Once the provider completes their first 24 months in the program, their first calendar year cost report will become the provider’s base cost data.
+The allowable expenses are divided into three cost centers. The cost centers are Operating, Indirect Health Care and Direct Health Care. They are defined in K.A.R. 129-10-18.
+The allowable historic per diem cost is determined by dividing the allowable resident related expenses in each cost center by resident days. Before determining the per diem cost, each year’s cost data is adjusted from the midpoint of that year to December 31, 2024. The resident days and inflation factors used in the rate determination will be explained in greater detail in the following sections.
+The inflated allowable historic per diem cost for each cost center is then compared to the cost center upper payment limit. The allowable per diem rate is the lesser of the inflated allowable historic per diem cost in each cost center or the cost center upper payment limit. Each cost center has a separate upper payment limit. If each cost center upper payment limit is exceeded, the allowable per diem rate is the sum of the three cost center upper payment limits. There is also a separate upper payment limit for owner, related party, administrator, and co-administrator compensation. The upper payment limits will be explained in more detail in a separate section.
+The case mix of the residents adjusts the Direct Health Care cost center. The reasoning behind a case mix payment system is that the characteristics of the residents in a facility should be considered in determining the payment rate. The idea is that certain resident characteristics can be used to predict future costs to care for residents with those same characteristics. For these reasons, it is desirable to use the case mix classification for each facility in adjusting provider rates.
+There are add-ons to the allowable per diem rate. The add-ons consist of the incentive factor, the real and personal property fee, and per diems to cover costs not included in the cost report data. The incentive factor and real and personal property fee are explained in separate sections of this exhibit. The rate components are explained in separate subparts of Attachment 4.19D of the State Plan. The add-ons plus the allowable per diem rate equal the total per diem rate.
+Rates for New Construction and New Facilities (New Enrollment Status)
+The per diem rate for newly constructed nursing facilities, or new facilities to the Kansas Medical Assistance program shall be based on a projected cost report submitted in accordance with K.A.R. 129-10-17.
+The cost information from the projected cost report and the first historic cost report covering the projected cost report period shall be adjusted to December 31, 2024. This adjustment will be based on the S&P Global Insight, National Skilled Nursing Facility Market Basket Without Capital Index (S&P Index). The S&P indices listed in the latest available quarterly publication will be used to adjust the reported cost data from the midpoint of the cost report period to December 31, 2024. The provider shall remain in new enrollment status until the base data period is reestablished. During this time, the adjusted cost data shall be used to determine all rates for the provider. Any additional factor for inflation that is applied to cost data for established providers shall be applied to the adjusted cost data for each provider in new enrollment status.
+Rates for Facilities Recognized as a Change of Provider (Change of Provider Status)
+The payment rate for the first 24 months of operation shall be based on the base cost data of the previous owner or provider. This base cost data shall include data from each calendar year cost report that was filed by the previous provider from 2021-2023. If base cost data is not available, the most recent calendar year data for the previous provider shall be used. Beginning with the first day of the 25th month of operation the payment rate shall be based on the historical cost data for the first calendar year submitted by the new provider.
+All data used to set rates for facilities recognized as a change-of-provider shall be adjusted to December 31, 2024. This adjustment will be based on the S&P Index. The S&P indices listed in the latest available quarterly publication will be used to adjust the reported cost data from the midpoint of the cost report period to December 31, 2024. The provider shall remain in change-of-provider status until the base data period is reestablished. During this time, the adjusted cost data shall be used to determine all rates for the provider. Any additional factor for inflation that is applied to cost data for established providers shall be applied to the adjusted cost data for each provider in change of provider status.
+Rates for Facilities Re-entering the Program (Reenrollment Status)
+The per diem rate for each provider reentering the Medicaid program shall be determined from a projected cost report if the provider has not actively participated in the program by the submission of any current resident service billings to the program for 24 months or more. The per diem rate for all other providers reentering the program shall be determined from the base cost data filed with the agency or the most recent cost report filed preceding the base cost data period.
+All cost data used to set rates for facilities reentering the program shall be adjusted to December 31, 2024. This adjustment will be based on the S&P Global Index. The S&P Global indices listed in the latest available quarterly publication will be used to adjust the reported cost data from the midpoint of the cost report period to December 31, 2024. The provider shall remain in reenrollment status until the base data period is reestablished. During this time, the adjusted cost data shall be used to determine all rates for the provider. Any additional factor for inflation that is applied to cost data for established providers shall be applied to the adjusted cost data for each provider in reenrollment status.
+3. Quarterly Case Mix Index Calculation
+Providers are required to submit to the agency the uniform assessment instrument, which is the Minimum Data Set (MDS), for each resident in the facility. The MDS assessments are maintained in a computer database.
+Effective July 1, 2024 the Patient Driven Payment Model (PDPM) Nursing component classification is used as the resident classification system to determine all case- mix indices, using data from the MDS submitted by each facility. The 25 PDPM case mix groups (CMG) and corresponding case mix indices (CMI) (developed by the Centers for Medicare and Medicaid Services (CMS) and implemented as of October 1, 2019) are used to determine facility average CMIs and to adjust the Direct Health Care costs in the determination of upper payment limits and rate calculation. Resident assessments that cannot be classified will be assigned the lowest CMI for the state.
+Each resident in the facility on the first day of each calendar quarter with a completed and submitted assessment shall be assigned a PDPM nursing CMG calculated on the resident’s most current assessment available on the first day of each calendar quarter. This PDPM nursing CMG shall be translated to the corresponding CMI based on the PDPM weights effective October 1, 2019. From the individual resident case mix indices, average case mix indices for all residents and for each payment source type (Medicaid, Medicare and Other) are calculated for each Medicaid nursing facility four times per year based on the assessment information available on the first day of each calendar quarter.
+The facility-wide average CMI is the simple average, carried to four decimal places, of all resident case mix indices. The Medicaid-average CMI is the simple average, carried to four decimal places, of all indices for residents, including those receiving hospice services, where Medicaid is known to be a per diem payer source on the first day of the calendar quarter or at any time during the preceding quarter. The private-pay/other average CMI is the simple average, carried to four decimal places, of all indices for residents where neither Medicaid nor Medicare were known to be the payer source on the first day of the calendar quarter or at any time during the preceding quarter. Case mix indices for ventilator-dependent residents for whom additional reimbursement has been determined shall be excluded from the average CMI calculations.
+Rates will be adjusted for case mix twice annually using case mix data from the two quarters preceding the rate effective date. The case mix averages used for the rate adjustments will be the simple average of the case mix averages for each quarter. The resident listing cut-off for calculating the average CMIs for each quarter will be the first day of the quarter. The following are the dates for the resident listings and the rate periods in which the average Medicaid CMIs will be used in the semi-annual rate-setting process.
+Rate Effective Date
+Cut-Off Dates for Quarterly CMI
+July 1
+January 1 and April 1
+January 1
+July 1 and October 1
+The resident listings will be distributed to providers prior to the dates the semi-annual case mix adjusted rates are determined. This will allow the providers time to review the resident listings and make corrections before they are notified of new rates. The cut off schedule may need to be modified in the event accurate resident listings and Medicaid CMI scores cannot be obtained from the MDS database.
+4. Resident Days
+Facilities with 60 beds or less
+For facilities with 60 beds or less, the allowable historic per diem costs for all cost centers are determined by dividing the allowable resident related expenses by the actual resident days during the cost report period(s) used to establish the base cost data.
+Facilities with more than 60 beds
+For facilities with more than 60 beds, the allowable historic per diem costs for the Direct Health Care cost center and for food and utilities in the Indirect Health Care cost center are determined by dividing the allowable resident related expenses by the actual resident days during the cost report period(s) used to establish the base cost data. The allowable historic per diem cost for the Operating and Indirect Health Care Cost Centers less food and utilities is subject to an 85% minimum occupancy rule. For these providers, the greater of the actual resident days for the cost report period(s) used to establish the base cost data or the 85% minimum occupancy based on the number of licensed bed days during the cost report period(s) used to establish the base cost data is used as the total resident days in the rate calculation for the Operating cost center and the Indirect Health Care cost center less food and utilities. All licensed beds are required to be certified to participate in the Medicaid program.
+There are two exceptions to the 85% minimum occupancy rule for facilities with more than 60 beds. The first is that it does not apply to a provider who is allowed to file a projected cost report for an interim rate. Both the rates determined from the projected cost report and the historic cost report covering the projected cost report period are based on the actual resident days for the period.
+The second exception is for the first cost report filed by a new provider who assumes the rate of the previous provider. If the 85% minimum occupancy rule was applied to the previous provider’s rate, it is also applied when the rate is assigned to the new provider. However, when the new provider files a historic cost report for any part of the first 12 months of operation, the rate determined from the cost report will be based on actual days and not be subject to the 85% minimum occupancy rule for the months in the first year of operation. The 85% minimum occupancy rule is then reapplied to the rate when the new provider reports resident days and costs for the 13th month of operation and after.
+5. Inflation Factors
+Inflation will be applied to the allowable reported costs from the calendar year cost report(s) used to determine the base cost data from the midpoint of each cost report period to December 31, 2024. The inflation will be based on the S&P Global, CMS Nursing Home without Capital Market Basket index.
+The S&P Global, CMS Nursing Home without Capital Market Basket Indices listed in the latest available quarterly publication will be used to determine the inflation tables for the payment schedules processed during the payment rate period. This may require the use of forecasted factors in the inflation table. The inflation tables will not be revised until the next payment rate period.
+The inflation factor will not be applied to the following costs:
+Owner/Related Party Compensation
+Interest Expense
+Real and Personal Property Taxes
+6. Upper Payment Limits
+There are three types of upper payment limits that will be described. One is the owner/related party/administrator/co-administrator limit. The second is the real and personal property fee limit. The last type of limit is an upper payment limit for each cost center. The upper payment limits are in effect during the payment rate period unless otherwise specified by a State Plan amendment.
+Owner/Related Party/Administrator/Co-Administrator Limits
+Since salaries and other compensation of owners are not subject to the usual market constraints, specific limits are placed on the amounts reported. First, amounts paid to non-working owners and directors are not an allowable cost. Second, owners and related parties who perform resident related services are limited to a salary chart based on the Kansas Civil Service classifications and wages for comparable positions. Owners and related parties who provide resident related services on less than a full-time basis have their compensation limited by the percent of their total work time to a standard work week. A standard work week is defined as 40 hours. The owners and related parties must be professionally qualified to perform services which require licensure or certification.
+The compensation paid to owners and related parties shall be allocated to the appropriate cost center for the type of service performed. Each cost center has an expense line for owner/related party compensation. There is also a cost report schedule titled, “Statement of Owners and Related Parties.” This schedule requires information concerning the percent of ownership (if over five percent), the time spent in the function, the compensation, and a description of the work performed for each owner and/or related party. Any salaries reported in excess of the Kansas Civil Service based salary chart are transferred to the Operating cost center where the excess is subject to the Owner/Related Party/Administrator/Co-Administrator per diem compensation limit.
+Schedule C is an array of non-owner administrator and co-administrator salaries. The schedule includes the calendar year 2023 historic cost reports in the database from all active nursing facility providers. The salary information in the array is not adjusted for inflation. The per diem data is calculated using an 85% minimum occupancy level for those providers in operation for more than 12 months with more than 60 beds. Schedule C for the owner/related party/administrator/co-administrator per diem compensation limit is the first schedule run during the rate setting.
+Schedule C is used to set the per diem limitation for all non-owner administrator and co-administrator salaries and owner/related party compensation in excess of the civil service based salary limitation schedule. The per diem limit for a 50-bed or larger home is set at the 90th percentile on all salaries reported for non-owner administrators and co-administrators. A limitation table is then established for facilities with less than 50 beds. This table begins with a reasonable salary per diem for an administrator of a 15-bed or less facility. The per diem limit for a 15-bed or less facility is inflated based on the State of Kansas annual cost of living allowance for classified employees for the rate period. A linear relationship is then established between the compensation of the administrator of the 15-bed facility and the compensation of the administrator of a 50-bed facility. The linear relationship determines the per diem limit for the facilities between 15 and 50 beds.
+The per diem limits apply to the non-owner administrators and co-administrators and the compensation paid to owners and related parties who perform an administrative function or consultant type of service. The per diem limit also applies to the salaries in excess of the civil service-based salary chart in other cost centers that are transferred to the operating cost center.
+Real and Personal Property Fee Limit
+The property component of the reimbursement methodology consists of the real and personal property fee that is explained in more detail in a later section. The upper payment limit is 105% of the median determined from a total resident day-weighted array of the property fees in effect April 1, 2024.
+Cost Center Upper Payment Limits
+Schedule B is an array of all per diem costs for each of the three cost centers-Operating, Indirect Health Care, and Direct Health Care. The schedule includes a per diem determined from the base cost data from all active nursing facility providers. Projected cost reports are excluded when calculating the limit.
+The per diem expenses for the Operating cost center and the Indirect Health Care cost center less food and utilities are subject to the 85% minimum occupancy for facilities over 60 beds. All previous desk review and field audit adjustments are considered in the per diem expense calculations. The costs are adjusted by the owner/related party/administrator/co-administrator limit.
+Prior to the Schedule B arrays, the cost data on certain expense lines is adjusted from the midpoint of the cost report period to December 31, 2024. This will bring the costs reported by the providers to a common point in time for comparisons. The inflation will be based on the S&P Global, CMS Nursing Home Without Capital Market Basket Index.
+Certain costs are exempt from the inflation application when setting the upper payment limits. They include owner/related party compensation, interest expense, and real and personal property taxes.
+Schedule B is the median compilations. These compilations are needed for setting the upper payment limit for each cost center. The median for each cost center is weighted based on total resident days. The upper payment limits will be set using the following:
+Operating
+110% of the median
+Indirect Health Care
+115% of the median
+Direct Health Care
+130% of the median
+Direct Health Care Cost Center Limit
+The Kansas reimbursement methodology has a component for a case mix payment adjustment. The Direct Health Care cost center rate component and upper payment limit are adjusted by the facility average CMI.
+For the purpose of setting the upper payment limit in the Direct Health Care cost center, the facility cost report period CMI and the statewide average CMI will be calculated. The facility cost report period CMI is the resident day-weighted average of the quarterly facility-wide average case mix indices, carried to four decimal places. The quarters used in this average will be the quarters that most closely coincide with the financial and statistical reporting period. For example, a 01/01/20XX-12/31/20XX financial and statistical reporting period would use the facility-wide average case mix indices for quarters beginning 04/01/XX, 07/01/XX, 10/01/XX and 01/01/XY. The statewide average CMI is the resident day-weighted average, carried to four decimal places of the facility cost report period case mix indices for all Medicaid facilities.
+The statewide average CMI and facility cost report period CMI are used to set the upper payment limit for the Direct Health Care cost center. The limit is based on all facilities with a historic cost report in the database. There are three steps in establishing the base upper payment limit.
+The first step is to normalize each facility’s inflated Direct Health Care costs to the statewide average CMI. This is done by dividing the statewide average CMI for the cost report year by the facility’s cost report period CMI, then multiplying this answer by the facility’s inflated costs. This step is repeated for each cost report year for which data is included in the base cost data.
+The second step is to determine per diem costs and array them to determine the median. The per diem cost is determined by dividing the total of each provider’s inflated case mix adjusted base direct health care costs by the total days provided during the base cost data period. The median is located using a day-weighted methodology. That is, the median cost is the per diem cost for the facility in the array at which point the cumulative total of all resident days first equals or exceeds half the number of the total resident days for all providers. The facility with the median resident day in the array sets the median inflated direct health care cost. For example, if there are eight million resident days, the facility in the array with the 4 millionth day would set the median.
+The final step in calculating the base Direct Health Care upper payment limit is to apply the percentage factor to the median cost. For example, if the median cost is $150 and the upper payment limit is based on 130% of the median, then the upper payment limit for the statewide average CMI would be $195 ( D =130% x $150).
+7. Quarterly Case Mix Rate Adjustment
+The allowance for the Direct Health Care cost component will be based on the average Medicaid CMI in the facility. The first step in calculating the allowance is to determine the Allowable Direct Health Care Per Diem Cost. This is the lesser of the facility’s per diem cost from the base cost data period or the Direct Health Care upper payment limit. Because the direct health care costs were previously adjusted for the statewide average CMI, the Allowable Direct Health Care Per Diem Cost corresponds to the statewide average CMI.
+The next step is to determine the Medicaid acuity adjusted allowable Direct Health Care cost. The facility’s Medicaid CMI is determined by averaging the facility average Medicaid CMI from the two quarters preceding the rate effective date. The facility’s Medicaid CMI is then divided by the statewide average CMI for the cost data period. Finally, this result, is then multiplied by the Allowable Direct Health Care per diem cost. The result is referred to as the Medicaid Acuity Adjustment.
+The Medicaid Acuity Adjustment is calculated semi-annually to account for changes in the Medicaid CMI. To illustrate this calculation, take the following situation: The facility’s direct health care per diem cost is $120.00, the Direct Health Care per diem limit is $195.00, and these are both tied to a statewide average CMI of 1.000, and the facility’s current Medicaid CMI is 0.9000. Since the per diem costs are less than the limit the Allowable Direct Heath Care Cost is $120.00, and this is matched with the statewide average CMI of 1.0000. To calculate the Medicaid Acuity Adjustment, first divide the Medicaid CMI by the statewide average CMI, then multiply the result by the Allowable Direct Health Care Cost. In this case that would result in $108.00 (0.9000/1.0000 x $120.00). Because the facility’s current Medicaid CMI is less than the statewide average CMI the Medicaid Acuity Adjustment moves the direct health care per diem down proportionally. In contrast, if the Medicaid CMI for the next semi-annual adjustment rose to 1.1000, the Medicaid Acuity Adjustment would be $132.00 (1.1000/1.0000 x $120.00). Again the Medicaid Acuity Adjustment changes the Allowable Direct Health Care Per Diem Cost to match the current Medicaid CMI.
+8. Real and Personal Property Fee
+The property component of the reimbursement methodology consists of the real and personal property fee (property fee). The property fee is paid in lieu of an allowable cost of mortgage interest, depreciation, lease expense and/or amortization of leasehold improvements. The fee is facility specific and does not change as a result of a change of ownership, change in lease, or with re-enrollment in the Medicaid program. The original property fee was comprised of two components, a property allowance and a property value factor. The differentiation of the fee into these components was eliminated effective July 1, 2002. At that time each facility’s fee was re-established based on the sum of the property allowance and value factor. The providers receive the lower of the inflated property fee or the upper payment limit.
+For providers re-enrolling in the Kansas Medical Assistance program or providers enrolling for the first time but operating in a facility that was previously enrolled in the program, the property fee shall be the sum of the last effective property allowance and the last effective value factor for that facility. The property fee will be inflated to 12/31/08 and then compared to the upper payment limit. The property fee will be the lower of the facility-specific inflated property fee or the upper payment limit.
+Providers entering the Kansas Medical Assistance program for the first time, who are operating in a building for which a fee has not previously been established, shall have a property fee calculated from the ownership costs reported on the cost report. This fee shall include appropriate components for rent or lease expense, interest expense on real estate mortgage, amortization of leasehold improvements, and depreciation on buildings and equipment. The process for calculating the property fee for providers entering the Kansas Medical Assistance program for the first time is explained in greater detail in K.A.R. 129-10-25.
+There is a provision for changing the property fee. This is for a rebasing when capital expenditure thresholds are met ($25,000 for homes under 51 beds and $50,000 for homes over 50 beds). The original property fee remains constant but the additional factor for the rebasing is added. The property fee rebasing is explained in greater detail in K.A.R. 129-10-25. The rebased property fee is subject to the upper payment limit.
+9. Incentive Factors
+An incentive factor will be awarded to both NF and NF-MH providers that meet certain outcome measures criteria. The criteria for NF and NF-MH providers will be determined separately based on arrays of outcome measures for each provider group.
+Nursing Facility Quality and Efficiency Incentive Factor
+The Nursing Facility Incentive Factor is a per diem amount determined by four per diem add-ons providers can earn for various outcomes measures. Providers that maintain a case mix adjusted staffing ratio at or above the 75th percentile will earn a $3.00 per diem add-on. Providers that fall below the 75th percentile staffing ratio but improve their staffing ratio by 10% or more will earn a $0.50 per diem add-on. Providers that achieve a staff retention rate at or above the 75th percentile will earn a $2.50 per diem add-on as long as contracted labor costs do not exceed 10% of the provider’s total direct health care labor costs. Providers that have a staff retention rate lower than the 75th percentile but that increase their staff retention rate by 10% or more will receive a per diem add-on of $0.50 as long as contracted labor costs do not exceed 10% of the provider’s total direct health care labor costs. Providers that have a Medicaid occupancy percentage of 65% or more will receive a $0.75 per diem add-on. Finally, providers that maintain quality measures at or above the 75th percentile will earn a $1.25 per diem add-on. The total of all the per diem add-ons a provider qualifies for will be their incentive factor.
+The table below summarizes the incentive factor outcomes and per diem add-ons:
+Incentive Outcome
+Incentive
+Add-ons
+CMI adjusted staffing ratio &ge; 75th percentile (5.36), or
+$3.00
+CMI adjusted staffing < 75th percentile but improved &ge; 10%
+$0.50
+Staff retention rate &ge; 75th percentile, 71%
+Contracted labor < 10% of total direct health care labor costs or
+$2.50
+Staff retention rate < 75th percentile but increased &ge; 10%
+Contracted labor < 10% of total direct health care labor costs
+$0.50
+Medicaid occupancy &ge; 65%
+$0.75
+Quality Measures &ge; 75th percentile (580)
+$1.25
+Total Incentive Add-on Available
+$7.50
+The Culture Change/Person-Centered Care Incentive Program
+The Culture Change/Person-Centered Care Incentive Program (PEAK 2.0) includes nine different incentive levels to recognize homes that are either pursuing culture change, have made major achievements in the pursuit of culture change, have met minimum competencies in person-centered care, have sustained person-centered care, or are mentoring others in person-centered care.
+Each incentive level has a specific pay-for-performance incentive per diem attached to it that homes can earn by meeting defined outcomes. The first six levels (Level 0 – Level 5) are intended to encourage quality improvement for homes that have not yet met the minimum competency requirements for a person-centered care home.
+Level 6 recognizes those homes that have attained a minimum level of core competency in person-centered care. Level 7 and Level 8 are reserved for those homes that have demonstrated sustained person-centered care for multiple years and have gone on to mentor other homes in their pursuit of person-centered care. The table below provides a brief overview of each of the levels.
+Level & Per Diem Incentive
+Summary of Required Nursing Home Action
+Incentive Duration
+Level 0:
+The Foundation
+$0.50 Per Medicaid Resident Per Day (PMRPD)
+Home completes a self-evaluation tool according to the enrollment instructions. Home participates in all required activities noted in the Foundation timeline and Workbook. Homes that do not complete the requirements at this level must sit out for the remainder of the program year. At successful completion of the Foundation level, homes move to Level 1.
+Available beginning July 1 of the enrollment year. Incentive granted for one full fiscal year, provided the home participates in program activities. Homes’ incentive may be dropped mid-year for non-participation. Receipt of incentive also based on survey eligibility.
+Level 1:
+0-2 Cores
+$0.75 PMRPD
+Home completes a self- evaluation tool (annually). Home submits an action plan addressing at least 2 of the total 12 PEAK cores. A home can turn in additional action plans mid-year at their discretion. Homes are eligible for level 1 incentive by passing the Foundation level and/or sustaining practices in 1-2 cores. Level 1 homes undergo an in-person or Zoom evaluation with the PEAK team. 20-25 homes are selected for a random site visit. Homes must participate in the random site visit, if selected, to continue incentive payment. Action planned cores are evaluated within the same fiscal year. Previously passed cores will be re-evaluated every 2 years for sustainability. Level is adjusted based on the evaluation results and KDADS’ guidance.
+Available beginning July 1 of the enrollment year. Incentive granted for one full fiscal year. Receipt of incentive also based on survey eligibility.
+Level 2:
+3-4 Cores
+$1.00 PMRPD
+Home completes a self- evaluation tool (annually). Home submits an action plan addressing at least 2 of the total 12 PEAK cores. A home can turn in additional action plans mid-year at their discretion. Homes are eligible for level 2 incentive by passing and/or sustaining 3-4 cores. Level 2 homes undergo an in-person or Zoom evaluation with the PEAK team. 20-25 homes are selected for a random site visit. Homes must participate in the random site visit, if selected, to continue incentive payment. Action planned cores are evaluated within the same fiscal year. Previously passed cores will be re-evaluated every 2 years for sustainability. Level is adjusted based on the evaluation results and KDADS’ guidance.
+Available beginning July 1 of the enrollment year. Incentive granted for one full fiscal year. Receipt of incentive also based on survey eligibility.
+Level 3:
+5-6 Cores
+$1.25 PMRPD
+Home completes a self- evaluation tool (annually). Home submits an action plan addressing at least 2 of the total 12 PEAK cores. A home can turn in additional action plans mid-year at their discretion. Homes are eligible for level 3 incentive by passing and/or sustaining 5-6 cores. Level 3 homes undergo an in-person or Zoom evaluation with the PEAK team. 20-25 homes are selected for a random site visit. Homes must participate in the random site visit, if selected, to continue incentive payment. Action planned cores are evaluated within the same fiscal year. Previously passed cores will be re-evaluated every 2 years for sustainability. Level is adjusted based on the evaluation results and KDADS’ guidance.
+Available beginning July 1 of the enrollment year. Incentive granted for one full fiscal year. Receipt of incentive also based on survey eligibility.
+Level 4:
+7-8 Cores
+$1.50 PMRPD
+Home completes a self- evaluation tool (annually). Home submits an action plan addressing at least 2 of the total 12 PEAK cores. A home can turn in additional action plans mid-year at their discretion. Homes are eligible for level 4 incentive by passing and/or sustaining 7-8 cores. Level 4 homes undergo an in-person or Zoom evaluation with the PEAK team. 20-25 homes are selected for a random site visit. Homes must participate in the random site visit, if selected, to continue incentive payment. Action planned cores are evaluated within the same fiscal year. Previously passed cores will be re-evaluated every 2 years for sustainability. Level is adjusted based on the evaluation results and KDADS’ guidance.
+Available beginning July 1 of the enrollment year. Incentive granted for one full fiscal year. Receipt of incentive also based on survey eligibility.
+Level 5:
+9-11 Cores
+$1.75 PMRPD
+Home completes a self- evaluation tool (annually). Home submits an action plan addressing at least 2 of the total 12 PEAK cores. A home can turn in additional action plans mid-year at their discretion. Homes are eligible for level 5 incentive by passing and/or sustaining 9-11 cores. Level 5 homes undergo an in-person or Zoom evaluation with the PEAK team. 20-25 homes are selected for a random site visit. Homes must participate in the random site visit, if selected, to continue incentive payment. Action planned cores are evaluated within the same fiscal year. Previously passed cores will be re-evaluated every 2 years for sustainability. Level is adjusted based on the evaluation results and KDADS’ guidance.
+Available beginning July 1 of the enrollment year. Incentive granted for one full fiscal year. Receipt of incentive also based on survey eligibility.
+Level 6:
+12 Cores Person-Centered Care Home
+$2.00 PMRPD
+Home completes a self- evaluation tool (annually). Homes are eligible for level 6 by demonstrating minimum competency as a person-centered care home (passes all 12 core areas or 90% of the PEAK practices). The home does this by passing a full on-site visit to evaluate all 12 PEAK core areas. KDADS and KSU will facilitate a full on-site visit to evaluate PEAK practices. KDADS will make final determination of movement to level 6.
+Available beginning July 1 following confirmed minimum competency of person-centered practice. Incentive is granted for one full fiscal year. Receipt of incentive also based on survey eligibility.
+Level 7:
+12 Cores Sustained Person-Centered Care Home
+$2.50 PMRPD
+Home completes a self- evaluation tool (annually). Homes are eligible for level 7 by demonstrating minimum competency as a person-centered care home (passes all 12 core areas or 90% of the PEAK practices) two consecutive years. The home does this by passing a full on-site visit to evaluate all 12 PEAK core areas. KDADS and KSU will facilitate a full on-site visit to evaluate PEAK practices. KDADS will make final determination of movement to level 7.
+Available beginning July 1 following confirmation of the upkeep of minimum person-centered care competencies in all 12 PEAK cores for the second consecutive year. Incentive is granted for two fiscal years. Renewable biannually. Receipt of incentive also based on survey eligibility.
+Level 8:
+12 Cores Mentor Home
+$3.00 PMRPD
+Home completes a self- evaluation tool (annually). Homes are eligible for level 8 by demonstrating minimum competency as a person-centered care home (passes all 12 core areas or 90% of the PEAK practices) two consecutive years and meeting the minimum mentoring activities, as directed in the mentoring log. The home does this by passing a full on-site visit to evaluate all 12 PEAK core areas. KDADS and KSU will facilitate a full on-site visit to evaluate PEAK practices bi-annually and turning in a mentor log. KDADS will make final determination of movement to level 8.
+Available beginning July 1 following confirmation of mentor home standards (upkeep of minimum person-centered care competencies in all 12 PEAK cores and mentoring points). Incentive is granted for two fiscal years. Renewable bi-annually. Receipt of incentive also based on survey eligibility.
+Nursing Facility for Mental Health Quality and Efficiency Incentive Factor
+The Quality and Efficiency Incentive plan for Nursing Facilities for Mental Health (NFMH) will be established separately from nursing facilities. Nursing Facilities for Mental Health serve people who often do not need the NF level of care on a long-term basis. There is a desire to provide incentive for NFMHs to work cooperatively and in coordination with Community Mental Health Centers to facilitate the return of persons to the community.
+The Quality and Efficiency Incentive Factor is a per diem add-on ranging from zero to seven dollars and fifty cents. It is designed to encourage quality care, efficiency and cooperation with discharge planning. The incentive factor is determined by five outcome measures: case-mix adjusted nurse staffing ratio; operating expense; staff turnover rate; staff retention rate; and occupancy rate. Each provider is awarded points based on their outcomes measures and the total points for each provider determine the per diem incentive factor included in the provider’s rate calculation.
+Providers may earn up to two incentive points for their case mix adjusted nurse staffing ratio. They will receive two points if their case-mix adjusted staffing ratio equals or exceeds 3.41, which is 120% of the statewide NFMH median of 2.84. They will receive one point if the ratio is less than 120% of the NFMH median but greater than or equal to 3.12, which is 110% of the statewide NFMH median. Providers with staffing ratios below 110% of the NFMH median will receive no points for this incentive measure.
+NFMH providers may earn one point for low occupancy outcomes measures. If they have total occupancy less than 90% they will earn a point.
+NFMH providers may earn one point for low operating expense outcomes measures. The provider will earn one point if the per diem operating expenses are below $35.73, or 90% of the statewide median of $39.70.
+NFMH providers may earn up to two points for the turnover rate outcomes measure. Providers with direct health care staff turnover equal to or below 63%, the 75th percentile statewide, will earn two points as long as contracted labor costs do not exceed 10% of the provider’s total direct health care labor costs. Providers with direct health care staff turnover greater than 63% but equal to or below 68%, the 50th percentile statewide, will earn one point as long as contracted labor costs do not exceed 10% of the provider’s total direct health care labor costs.
+Finally, NFMH providers may earn up to two points for the retention rate outcomes measure. Providers with staff retention rates at or above 59%, the 75th percentile statewide will earn two points. Providers with staff retention rates below 59% but at or above 45%, the 50th percentile statewide, will earn one point.
+The table below summarizes the incentive factor outcomes and points:
+Quality/Efficiency Outcome
+Incentive
+Points
+CMI adjusted staffing ratio &ge; 120% (3.41) of NF-MH median (2.84), or
+2, or
+CMI adjusted staffing ratio between 110% (3.12) and 120%
+Total occupancy &le; 90%
+Operating expenses < $35.73, 90% of NF-MH median, $39.70
+Staff turnover rate &le; 75th percentile, 63%
+2, or
+Staff turnover rate &le; 50th percentile, 68%
+Contracted labor < 10% of total direct health care labor costs
+Staff retention &ge; 75th percentile, 59%
+2, or
+Staff retention &ge; 50th percentile, 45%
+Total Incentive Points Available
+Schedule E is an array containing the incentive points awarded to each NFMH provider for each quality and efficiency incentive outcome. The total of these points will be used to determine each provider’s incentive factor based on the following table.
+Total Incentive Points
+Incentive Factor Per Diem
+Tier 1: 6-8 points
+$7.50
+Tier 2: 5 points
+$5.00
+Tier 3: 4 points
+$2.50
+Tier 4: 0-3 points
+$0.00
+The survey and certification performance of each NF and NFMH provider will be reviewed quarterly to determine each provider’s eligibility for incentive factor payments. In order to qualify for an incentive, factor a home must not have received any health care survey deficiency of scope and severity level “H” or higher during the survey review period. Homes that receive “G” level deficiencies, but no “H” level or higher deficiencies, and that correct the “G” level deficiencies within 30 days of the survey, will be eligible to receive 50% of the calculated incentive factor. Homes that receive no deficiencies higher than scope and severity level “F” will be eligible to receive 100% of the calculated incentive factor. The survey and certification review period will be the 12-month period ending one quarter prior to the incentive eligibility review date. The following table lists the incentive eligibility review dates and corresponding review period end dates.
+Incentive Eligibility Effective Date
+Review Period End Date
+July 1
+March 31st
+October 1
+June 30th
+January 1
+September 30th
+April 1
+December 31st
+10. Rate Effective Date
+Rate effective dates are determined in accordance with K.A.R. 129-10-19. The rate may be revised for an add-on reimbursement factor (i.e., rebased property fee), desk review adjustment or field audit adjustment.
+11. Retroactive Rate Adjustments
+Retroactive adjustments, as in a retrospective system, are made for the following three conditions:
+A retroactive rate adjustment and direct cash settlement is made if the agency determines that the base year cost report data used to determine the prospective payment rate was in error. The prospective payment rate period is adjusted for the corrections.
+If a projected cost report is approved to determine an interim rate, a settlement is also made after a historic cost report is filed for the same period.
+All settlements are subject to upper payment limits. A provider is considered to be in projection status if they are operating on a projected rate and they are subject to the retroactive rate adjustment.
+A.2 Medicaid Add-On
+To compensate and incentivize providers with high Medicaid participation a per diem add-on has been determined and will be paid to each Medicaid provider in SFY25. The per diem will be added to the nursing facility Medicaid per diem rate.
+1. Qualifying Providers
+All providers currently enrolled in the Medicaid program will be eligible for the add-on.
+2. Medicaid Add-On Calculation
+Funds allocated for the add-on were divided by Medicaid bed days reported in CY23 nursing facility cost reports which resulted in a flat rate of $15.18 per Medicaid resident day. Each facility’s Medicaid rate will be determined by adding $15.18 to the facility’s base SFY25 per diem rate.
+A.3 Rapid Response Staffing Grant Adjustment
+The Kansas Department of Health and Environment began partnering with KFMC Health Improvement Partners (KFMC) in 2022 to assist long-term care facilities impacted by COVID-19 with emergency temporary staffing services through the Rapid Response Staffing Support Center Grant program. This program provides qualifying nursing facilities with short-term (up to two weeks) emergency staffing services. The costs of the emergency staffing services provided to each facility are covered entirely by the program with no expenditures from the facility. Therefore this additional staffing and the costs related to it are not reflected in the Medicaid cost reports. To account for grant program expenditures made on behalf of each Medicaid nursing facility, a Rapid Response Staffing Grant Adjustment will be added to each participating facility’s total reported Direct Health Care Costs for each applicable year in the base cost data period. The Rapid Response Staffing Grant Adjustment will reflect the amount of grant funds expended in a given cost report year to provide emergency staffing services to the facility. This amount will be combined with the total reported costs and cost report adjustments to determine the total adjusted costs for Direct Health Care for each cost report year included in the base data period. The grant expenditures will be subject to inflation and case mix adjustments applied to the Direct Health Care costs for each year. The grant expenditures will then flow through the rate calculation as part of the Direct Health Care costs subject to the cost center limitation and Medicaid acuity adjustment to determine the Direct Health Care per diem rate component.
+1. Qualifying Providers
+All providers identified by KFMC as receiving emergency temporary staffing services through the Rapid Response Staffing Support Center Grant program.
+2. Rapid Response Staffing Grant Adjustment
+The annual grant expenditure amount made on behalf of each facility will be added to the Direct Health Care costs prior to adjusting for inflation and case mix.
+II. Medicaid Per Diem Rates for Kansas Nursing Facilities
+A. Cost Center Limitations
+The state establishes the following cost center limitations which are used in setting rates effective July 1, 2024.
+Cost Center
+Limit Formula
+Per Day Limit
+Operating
+110% of the Median Cost
+$57.16
+Indirect Health Care
+115% of the Median Cost
+$70.24
+Direct Health Care
+130% of the Median Cost
+$192.96
+Real and Personal Property Fee
+105% of the Median Fee
+$10.51
+These amounts were determined according to the “Reimbursement Limitations” section. The Direct Healthcare Limit is calculated based on a CMI of 1.2906, which is the statewide average for the three-year base cost data period.
+B. Case Mix Index
+These final rates are based upon each nursing facility’s Medicaid CMI calculated as the average of the quarterly Medicaid CMI averages with a cutoff dates of January 1, 2024 and April 1, 2024. The CMI calculations use PDPM Nursing component CMI values implemented by CMS effective October 1, 2019. In Section II.C below, each nursing facility’s Medicaid average CMI is listed beside its per diem rate.
+C. Rates
+The following list includes the calculated Medicaid rate for each nursing facility provider currently enrolled in the Medicaid program and the Medicaid case mix index used to determine each rate.
+Facility Name
+City
+Daily Rate
+Medicaid CMI
+Village Manor
+Abilene
+318.39
+1.1238
+Life Care Center of Andover
+Andover
+229.92
+1.3580
+Anthony Community Care Center
+Anthony
+265.57
+1.1777
+Medicalodges Health Care Ctr Arkansas
+Arkansas City
+268.20
+1.3784
+Arkansas City Presbyterian Manor
+Arkansas City
+287.54
+1.1335
+Arma Operator, LLC
+Arma
+286.80
+1.8128
+Medicalodges Atchison
+Atchison
+275.49
+1.1907
+Atchison Senior Village Rehab & NC
+Atchison
+328.60
+1.2952
+Dooley Center
+Atchison
+296.74
+0.8717
+Attica Long Term Care
+Attica
+325.43
+1.1114
+Good Samaritan Society-Atwood
+Atwood
+319.64
+1.2450
+Lake Point Nursing Center
+Augusta
+268.87
+1.3662
+Baldwin Healthcare & Rehab Center
+Baldwin City
+299.41
+1.6197
+Quaker Hill Manor
+Baxter Springs
+263.62
+1.2224
+Catholic Care Center Inc.
+Bel Aire
+350.57
+1.4011
+Belleville Healthcare and Rehab Ctr
+Belleville
+292.18
+1.4128
+Mitchell County Hospital LTCU
+Beloit
+332.75
+1.1664
+Hilltop Lodge Health and Rehab
+Beloit
+276.53
+1.3130
+Advena Living of Bonner Springs
+Bonner Springs
+283.19
+1.3064
+Hill Top House
+Bucklin
+336.87
+1.4225
+Buhler Sunshine Home, Inc.
+Buhler
+302.57
+1.1342
+Life Care Center of Burlington
+Burlington
+322.19
+1.5155
+Eastridge Nursing Home
+Centralia
+398.63
+1.6000
+Heritage Health Care Center
+Chanute
+232.68
+1.3224
+Diversicare of Chanute
+Chanute
+256.87
+1.2549
+Chapman Valley Manor
+Chapman
+290.89
+1.3087
+Cheney Golden Age Home Inc.
+Cheney
+287.36
+1.2081
+Advena Living of Cherryvale
+Cherryvale
+241.96
+1.2843
+The Shepherd’s Center
+Cimarron
+292.79
+1.1658
+Advena Living of Clay Center
+Clay Center
+275.68
+1.3608
+Clay Center Presbyterian Manor
+Clay Center
+315.62
+1.1429
+Advena Living of Clearwater
+Clearwater
+277.36
+1.2818
+Park Villa Nursing Home
+Clyde
+274.15
+1.2075
+Medicalodges Coffeyville on Midland
+Coffeyville
+304.20
+1.3065
+Medicalodges Iola
+Coffeyville
+292.58
+1.1001
+Colby Operator, LLC
+Colby
+355.18
+1.6544
+Prairie Senior Living Complex
+Colby
+359.94
+1.4606
+Pioneer Lodge
+Coldwater
+300.00
+1.3010
+Medicalodges Columbus
+Columbus
+316.06
+1.3701
+Sunset Home, Inc.
+Concordia
+287.47
+1.4298
+Spring View Manor Healthcare & Rehab
+Conway Springs
+298.10
+1.5249
+Chase County Care and Rehab
+Cottonwood Falls
+405.13
+1.7693
+Diversicare of Council Grove
+Council Grove
+241.10
+1.1863
+Hilltop Manor Nursing Center
+Cunningham
+247.50
+1.2953
+Westview of Derby Rehab & Health
+Derby
+229.03
+1.2301
+Derby Health and Rehabilitation
+Derby
+346.31
+1.4384
+Hillside Village
+DeSoto
+283.26
+1.4779
+Trinity Manor
+Dodge City
+272.00
+1.1713
+Sunporch of Dodge City
+Dodge City
+296.10
+1.1027
+Manor of the Plains
+Dodge City
+374.58
+1.4577
+Downs Care and Rehab
+Downs
+323.25
+1.6099
+Anew Healthcare Easton
+Easton
+274.66
+1.4108
+Parkway Care and Rehab
+Edwardsville
+259.16
+1.4384
+Kaw River Care and Rehab
+Edwardsville
+309.49
+1.4532
+Edwardsville Care and Rehab
+Edwardsville
+202.73
+1.0361
+Lakepoint Nursing Center-El Dorado
+El Dorado
+260.73
+1.1750
+El Dorado Care and Rehab
+El Dorado
+352.01
+1.7344
+Good Samaritan Society-Ellis
+Ellis
+274.24
+1.2415
+Good Sam Society-Ellsworth Village
+Ellsworth
+319.74
+1.3468
+Emporia Presbyterian Manor
+Emporia
+285.95
+1.0524
+Holiday Resort
+Emporia
+298.50
+1.3946
+Flint Hills Care and Rehab Center
+Emporia
+238.55
+1.1892
+Enterprise Estates Nursing Center, I
+Enterprise
+263.11
+1.3178
+Eskridge Care and Rehab
+Eskridge
+238.54
+1.1165
+Medicalodges Eudora
+Eudora
+297.48
+1.3568
+Eureka Nursing Center
+Eureka
+255.73
+1.4102
+Kansas Soldiers’ Home
+Fort Dodge
+334.20
+1.2616
+Medicalodges Fort Scott
+Fort Scott
+245.14
+1.2338
+Fowler Residential Care
+Fowler
+324.92
+1.1291
+Frankfort Community Care Home, Inc.
+Frankfort
+296.89
+1.0422
+Medicalodges Frontenac
+Frontenac
+261.39
+1.4011
+Galena Nursing Home
+Galena
+243.74
+1.1743
+Garden Valley Retirement Village
+Garden City
+227.08
+1.2926
+Recover Care Meadowbrook Rehab,LLC
+Gardner
+363.54
+1.3985
+Anderson County Hospital
+Garnett
+352.38
+1.3140
+Parkview Heights Nursing and Rehab
+Garnett
+369.80
+1.5497
+The Nicol Home, Inc.
+Glasco
+303.23
+1.6545
+Medicalodges Goddard
+Goddard
+295.69
+1.4689
+Bethesda Home
+Goessel
+319.12
+1.1336
+Topside Manor, Inc
+Goodland
+287.38
+1.1061
+Medicalodges Great Bend
+Great Bend
+351.23
+1.4539
+Azria Health Great Bend
+Great Bend
+276.90
+1.5555
+Haviland Operator, LLC
+Haviland
+193.53
+0.9650
+Good Samaritan Society-Hays
+Hays
+268.14
+1.2008
+Ascension Living Via Christi Village
+Hays
+331.94
+1.2140
+Diversicare of Haysville
+Haysville
+233.73
+1.5030
+Legacy at Herington
+Herington
+295.55
+1.2607
+Schowalter Villa
+Hesston
+340.44
+1.1570
+Anew Healthcare and Rehab Hiawatha
+Hiawatha
+245.62
+1.2242
+Dawson Place, Inc.
+Hill City
+263.59
+1.2433
+Salem Home
+Hillsboro
+285.84
+1.2906
+Parkside Homes, Inc.
+Hillsboro
+306.34
+1.1680
+Medicalodges Jackson County
+Holton
+295.86
+1.2189
+Sheridan County Hospital
+Hoxie
+322.98
+1.1455
+Pioneer Manor
+Hugoton
+329.25
+1.1230
+Diversicare of Hutchinson
+Hutchinson
+279.02
+1.1138
+Good Sam Society-Hutchinson Village
+Hutchinson
+288.48
+1.1256
+Hutchinson Operator, LLC
+Hutchinson
+302.73
+1.5302
+Wesley Towers
+Hutchinson
+294.77
+1.1962
+Medicalodges Independence
+Independence
+247.91
+1.2573
+Montgomery Place Nursing Center,LLC
+Independence
+253.21
+1.3143
+Pleasant View Home
+Inman
+330.43
+1.2475
+Stanton County Hospital- LTCU
+Johnson
+328.79
+1.1789
+Valley View Senior Life
+Junction City
+277.33
+1.2697
+Medicalodges Post Acute Care Center
+Kansas City
+273.47
+1.0783
+Riverbend Post Acute Rehabilitation
+Kansas City
+302.53
+1.5309
+Lifecare Center of Kansas City
+Kansas City
+261.85
+1.0384
+Providence Place LTCU
+Kansas City
+372.34
+1.5529
+Ignite Med Resort Rainbow Blvd, LLC
+Kansas City
+327.08
+1.6158
+The Healthcare Resort of Kansas City
+Kansas City
+365.88
+1.4643
+The Wheatlands
+Kingman
+241.27
+1.1378
+Medicalodges Kinsley
+Kinsley
+362.01
+1.7261
+Kiowa District Manor
+Kiowa
+324.38
+1.1796
+Locust Grove Village
+Lacrosse
+268.44
+1.0969
+High Plains Retirement Village
+Lakin
+347.03
+1.3573
+Lansing Care and Rehab
+Lansing
+315.74
+1.4345
+Diversicare of Larned
+Larned
+223.31
+1.1079
+Lawrence Presbyterian Manor
+Lawrence
+358.63
+1.3380
+Medicalodges Leavenworth
+Leavenworth
+309.15
+1.3611
+The Healthcare Resort of Leawood
+Leawood
+390.31
+1.7495
+Delmar Gardens of Lenexa
+Lenexa
+246.22
+1.2662
+Lakeview Village
+Lenexa
+331.37
+1.1813
+Westchester Village of Lenexa
+Lenexa
+331.74
+1.1700
+Leonardville Nursing Home
+Leonardville
+303.93
+1.1785
+Wichita County Health Center
+Leoti
+251.45
+0.6600
+Good Samaritan Society-Liberal
+Liberal
+325.06
+1.5402
+Wheatridge Park Care Center
+Liberal
+285.05
+1.3519
+Lincoln Park Manor, Inc.
+Lincoln
+281.91
+1.2338
+Bethany Home Association
+Lindsborg
+334.05
+1.1740
+Linn Community Nursing Home
+Linn
+269.32
+1.3906
+Sandstone Heights Nursing Home
+Little River
+331.56
+1.2615
+Logan Manor Community Health Service
+Logan
+283.82
+1.2715
+Louisburg Healthcare and Rehab Center
+Louisburg
+292.91
+1.4131
+Meadowlark Hills Retirement Community
+Manhattan
+320.79
+1.1802
+Ascension Living Via Christi Village
+Manhattan
+296.49
+1.1829
+St. Luke Living Center
+Marion
+291.61
+1.1945
+Riverview Estates, Inc.
+Marquette
+298.15
+1.1984
+Cambridge Place
+Marysville
+268.84
+1.2993
+McPherson Operator, LLC
+McPherson
+362.62
+2.0018
+The Cedars, Inc.
+McPherson
+331.98
+1.2572
+Meade District Hospital, LTCU
+Meade
+320.02
+1.0786
+Merriam Gardens Healthcare & Rehab
+Merriam
+275.24
+1.4027
+Minneapolis Healthcare and Rehab
+Minneapolis
+267.17
+1.3265
+Minneola District Hospital-LTCU
+Minneola
+323.14
+1.1485
+Bethel Home, Inc.
+Montezuma
+307.26
+1.1863
+Moran Manor
+Moran
+241.64
+1.1645
+Pine Village
+Moundridge
+287.77
+1.1731
+Moundridge Manor, Inc.
+Moundridge
+301.00
+1.1154
+Villa Maria, Inc.
+Mulvane
+294.04
+1.2457
+Neodesha Care and Rehab
+Neodesha
+296.95
+1.5858
+Ness County Hospital Dist.#2
+Ness City
+316.05
+1.0432
+Paramount Community Living and Rehab
+Newton
+325.70
+1.4369
+Kansas Christian Home
+Newton
+294.82
+1.2543
+Newton Presbyterian Manor
+Newton
+327.49
+1.1556
+Bethel Care Center
+North Newton
+335.72
+1.2180
+Andbe Home, Inc.
+Norton
+238.05
+1.0639
+Anew Healthcare
+Nortonville
+242.38
+1.2081
+Logan County Senior Living
+Oakley
+334.22
+1.2309
+Good Samaritan Society-Decatur Co.
+Oberlin
+303.08
+1.0759
+Villa St. Francis Catholic Care Ctr.
+Olathe
+355.92
+1.5406
+Azria Health at Olathe
+Olathe
+289.77
+1.3174
+Good Samaritan Society-Olathe
+Olathe
+352.84
+1.4241
+Evergreen Community of Johnson County
+Olathe
+350.63
+1.2972
+Aberdeen Village, Inc.
+Olathe
+358.58
+1.3297
+Nottingham Health & Rehab
+Olathe
+341.89
+1.2124
+The Healthcare Resort of Olathe
+Olathe
+350.08
+1.5841
+Onaga Operator, LLC
+Onaga
+313.63
+1.4635
+Osage Nursing & Rehab Center
+Osage City
+257.01
+1.2327
+Life Care Center of Osawatomie
+Osawatomie
+316.90
+1.3197
+Parkview Health and Rehab LLC
+Osborne
+266.00
+1.6969
+Heritage Gardens Health and Rehab
+Oskaloosa
+316.75
+1.3442
+Oswego Operator, LLC
+Oswego
+295.80
+1.7197
+Rock Creek of Ottawa
+Ottawa
+287.77
+1.4882
+Brookside Manor
+Overbrook
+248.90
+1.0975
+Brookdale Overland Park
+Overland Park
+360.50
+1.2824
+Garden Terrace at Overland Park
+Overland Park
+290.50
+1.1714
+KPC Promise Hospital of Overland Park
+Overland Park
+351.16
+2.3763
+Excel Healthcare and Rehab OP
+Overland Park
+302.28
+1.1984
+Villa Saint Joseph
+Overland Park
+333.73
+1.2553
+Delmar Gardens of Overland Park
+Overland Park
+307.43
+1.3413
+Prairie Ridge Health & Rehab LLC
+Overland Park
+308.11
+1.2956
+Village Shalom, Inc.
+Overland Park
+343.38
+1.2533
+Tallgrass Creek, Inc.
+Overland Park
+351.29
+1.3100
+Shawnee Post Acute Rehab Center
+Overland Park
+362.42
+1.6346
+Stratford Commons Rehab & HCC
+Overland Park
+394.39
+1.6848
+Colonial Village
+Overland Park
+361.14
+1.4534
+Anew Healthcare–Oxford
+Oxford
+269.81
+1.2634
+Medicalodges Paola
+Paola
+168.11
+0.9446
+North Point Skilled Nursing Center
+Paola
+241.36
+1.3594
+Elmhaven East
+Parsons
+247.37
+1.2675
+Parsons Presbyterian Manor
+Parsons
+317.63
+1.1488
+Good Samaritan Society-Parsons
+Parsons
+264.58
+1.0328
+Peabody Operator, LLC
+Peabody
+228.27
+1.2349
+Access Mental Health
+Peabody
+174.26
+0.9692
+Phillips County Retirement Center
+Phillipsburg
+265.26
+1.1827
+Medicalodges Pittsburg South
+Pittsburg
+314.83
+1.3566
+Pittsburg Care and Rehab
+Pittsburg
+236.41
+1.3266
+Ascension Living Via Christi Village
+Pittsburg
+302.64
+1.2831
+Rooks County Senior Services, Inc.
+Plainville
+316.56
+1.3226
+The Village at Mission
+Prairie Village
+393.46
+1.5707
+Grand Plains–Skilled Nursing
+Pratt
+286.16
+1.2997
+Pratt Operator, LLC
+Pratt
+275.86
+1.6385
+Prairie Sunset Manor
+Pretty Prairie
+303.44
+1.4943
+Protection Valley Manor
+Protection
+232.64
+0.9413
+Richmond Healthcare and Rehab Center
+Richmond
+294.01
+1.6622
+Advena Living at Fountainview
+Rose Hill
+237.38
+1.0816
+Rossville Healthcare and Rehab Center
+Rossville
+279.55
+1.3919
+Wheatland Nursing & Rehab Center
+Russell
+226.72
+1.1151
+Russell Regional Hospital
+Russell
+260.03
+0.6600
+Sabetha Nursing Center
+Sabetha
+258.06
+1.1998
+Apostolic Christian Home
+Sabetha
+298.01
+1.2801
+Smoky Hill Rehabilitation Center
+Salina
+241.18
+1.3639
+Kenwood View Health and Rehab Center
+Salina
+280.13
+1.5594
+Salina Windsor SNF OPCO, LLC
+Salina
+244.43
+1.1670
+Pinnacle Park Nursing and Rehabilitation
+Salina
+274.89
+1.3642
+Salina Presbyterian Manor
+Salina
+321.23
+1.2439
+Satanta Dist. Hosp. LTCU
+Satanta
+352.66
+1.3320
+Park Lane Nursing Home
+Scott City
+330.48
+1.3100
+Pleasant Valley Manor
+Sedan
+226.59
+1.2420
+Diversicare of Sedgwick
+Sedgwick
+305.03
+1.2911
+Crestview Nursing & Residential Living
+Seneca
+282.96
+1.5419
+Life Care Center of Seneca
+Seneca
+263.68
+1.4550
+Shawnee Gardens Healthcare and Rehab
+Shawnee
+292.61
+1.3712
+Sharon Lane Health and Rehabilitation
+Shawnee
+259.33
+1.2212
+Brookdale Rosehill
+Shawnee
+396.22
+1.5463
+Smith Center Operator, LLC
+Smith Center
+297.44
+1.9935
+Sunporch of Smith County
+Smith Center
+280.10
+1.0146
+Mennonite Friendship Manor, Inc.
+South Hutchinson
+349.06
+1.3639
+Southwinds at Spearville
+Spearville
+370.92
+1.5263
+Spring Hill Care and Rehab
+Spring Hill
+313.41
+1.6243
+Cheyenne County Village,Inc.
+St. Francis
+335.71
+1.3190
+Community Hospital of Onaga, LTCU
+St. Mary’s
+325.08
+1.0859
+Prairie Mission Retirement Village
+St. Paul
+251.60
+1.1310
+Leisure Homestead at Stafford
+Stafford
+267.58
+1.3299
+Sterling Village
+Sterling
+317.12
+1.1448
+Solomon Valley Manor
+Stockton
+262.26
+1.2297
+Tonganoxie Opco LLC
+Tonganoxie
+286.30
+1.2875
+Brewster Health Center
+Topeka
+335.21
+1.2515
+Topeka Presbyterian Manor Inc.
+Topeka
+346.64
+1.2682
+Legacy on 10th Ave.
+Topeka
+246.42
+1.1324
+Halstead Health and Rehab Center
+Topeka
+249.91
+1.2504
+McCrite Plaza Health Center
+Topeka
+332.80
+1.4825
+Rolling Hills Health Center
+Topeka
+250.69
+1.3194
+Excel Healthcare and Rehab Topeka
+Topeka
+278.16
+1.4514
+Stoneybrook Retirement Community
+Topeka
+267.21
+1.3421
+Valley Health Care Center
+Topeka
+208.39
+0.8648
+Tanglewood Nursing and Rehabilitation
+Topeka
+239.92
+1.2511
+Brighton Place West Health Center
+Topeka
+211.27
+1.2551
+Countryside Health Center
+Topeka
+133.26
+0.9068
+Providence OpCo LLC
+Topeka
+209.70
+1.0821
+Brighton Place North
+Topeka
+129.85
+1.0564
+The Gardens at Aldersgate
+Topeka
+342.07
+1.8910
+Recover-Care Plaza West Care Center
+Topeka
+266.21
+1.4793
+Holiday Resort of Salina
+Topeka
+263.41
+1.1715
+Lexington Park Nursing and Post Acute
+Topeka
+299.31
+1.3132
+Pioneer Ridge Retirement Community
+Topeka
+244.31
+1.2905
+Western Prairie Senior Living
+Topeka
+282.73
+1.3311
+Twin Oaks Health & Rehab
+Topeka
+288.06
+1.3145
+The Healthcare Resort of Topeka
+Topeka
+332.45
+1.8774
+Ranch House Senior Living
+Topeka
+256.83
+1.2436
+Greeley County Hospital, LTCU
+Tribune
+281.40
+1.2210
+Trego Co. Lemke Memorial LTCU
+Wakeeney
+328.77
+1.1705
+Wakefield Care and Rehab
+Wakefield
+316.47
+1.5840
+Good Samaritan Society-Valley Vista
+Wamego
+305.03
+1.3644
+Wathena Healthcare and Rehab Center
+Wathena
+324.25
+1.7408
+Botkin Care and Rehab
+Wellington
+257.62
+1.3505
+Sumner Operator, LLC
+Wellington
+280.51
+1.3447
+Wellsville Manor
+Wellsville
+285.60
+1.5691
+Westy Community Care Home
+Westmoreland
+261.51
+1.0639
+Wheat State Manor
+Whitewater
+303.95
+1.3482
+Medicalodges Wichita
+Wichita
+292.30
+1.1427
+Meridian Rehab and Health Care Center
+Wichita
+229.26
+1.2471
+Homestead Health Center, Inc.
+Wichita
+310.89
+1.2527
+Advena Living on Woodlawn
+Wichita
+250.86
+1.3256
+Wichita Presbyterian Manor
+Wichita
+332.19
+1.4050
+Sandpiper Healthcare and Rehab Center
+Wichita
+240.31
+1.4204
+Lakepoint Wichita LLC
+Wichita
+300.63
+1.3726
+Excel Healthcare and Rehab Wichita
+Wichita
+288.01
+1.3826
+Legacy at College Hill
+Wichita
+262.81
+1.3281
+Seville Operator, LLC
+Wichita
+354.12
+1.5749
+Lincoln Care and Rehab
+Wichita
+300.44
+1.3755
+The Health Care Center at Larksfield Pl
+Wichita
+329.39
+1.2382
+Life Care Center of Wichita
+Wichita
+293.06
+1.2257
+Family Health & Rehabilitation Center
+Wichita
+339.06
+1.3435
+Caritas Center
+Wichita
+313.02
+1.0530
+Regent Park Rehab and Healthcare
+Wichita
+320.11
+1.1809
+Avita Health & Rehab of Reeds Cove
+Wichita
+315.04
+1.3463
+Ascension Living Via Christi Village
+Wichita
+323.58
+1.3083
+Ascension Living Via Christi Village
+Wichita
+318.98
+1.2847
+Mount St Mary
+Wichita
+321.06
+1.1435
+Azria Health Wichita
+Wichita
+332.19
+1.3830
+Wilson Care and Rehab
+Wilson
+346.64
+1.7342
+F W Huston Medical Center
+Winchester
+197.21
+1.1015
+Winfield Senior Living Community
+Winfield
+278.26
+1.7233
+Cumbernauld Village, Inc.
+Winfield
+336.30
+1.4271
+Winfield Rest Haven II LLC
+Winfield
+320.43
+1.1681
+Kansas Veterans’ Home
+Winfield
+325.90
+1.2025
+Yates Operator, LLC
+Yates Center
+259.92
+1.3520
+III. Justifications for the Rates
+The final rates are calculated according to the rate-setting methodology in the Kansas Medicaid State Plan and pending amendments thereto.
+The final rates are calculated according to a methodology which satisfies the requirements of K.S.A. 39-708c(x) and the DHCF regulations in K.A.R. Article 129-10 implementing that statute and applicable federal law.
+The State’s analyses project that the rates:
+Would result in payment, in the aggregate of 104.38% of the Medicaid day weighted average inflated allowable nursing facility costs statewide; and
+Would result in a maximum allowable rate of $330.87 (for a CMI of 1.2906); with the total average allowable cost being $282.01.
+Average Payment rate July 1, 2024 - $287.96
+Average payment rate July 1, 2023 - $276.36
+Amount of change - $11.60
+Percent of change - 4.20%
+Estimated annual aggregate expenditures in the Medicaid nursing facility services payment program will increase approximately $41.2 million.*
+The state estimates that the rates will continue to make quality care and services available under the Medicaid State Plan at least to the extent that care and services are available to the general population in the geographic area. The state’s analyses indicate:
+Service providers operating a total of 298 nursing facilities and hospital-based long-term care units (representing 96.75% of all the licensed nursing facilities and long-term care units in Kansas) participate in the Medicaid program;
+There is at least one Medicaid-certified nursing facility and/or nursing facility for mental health, or Medicaid-certified hospital-based long-term care unit in 96 of the 105 counties in Kansas;
+The statewide average occupancy rate for nursing facilities participating in Medicaid is 79.32%;
+The statewide average Medicaid occupancy rate for participating facilities is 60.27%; and
+The rates would cover 104.29%** of the estimated Medicaid direct health care costs incurred by participating nursing facilities statewide.
+Federal Medicaid regulations at 42 C.F.R. 447.272 impose an aggregate upper payment limit that states may pay for Medicaid nursing facility services. The state’s analysis indicates that the methodology will result in compliance with the federal regulation.
+*Includes Medicaid Add-On; see A.2.
+**I cludes Long Term Care Rapid Response Staffing Support Center grant.
+The Federal fiscal impact for Fee for Service is as follows:
+Fee-For-
+Service Only
+Estimated Federal
+Financial Participation
+FFY 2024 (July-Sept 2024
+$189,790
+FFY 2025 (Oct-June)
+$571,494
+IV. Response to Comments Received
+The state received formal comments from Kansas Health Care Association to its Proposed Nursing Facility rates published on April 11, 2024 in the Kansas Register. The comments were taken into consideration during the rate setting process. The review of this final notice of the proposed Nursing Facility rates ends on July 6, 2024.
+V. Notice of Intent to Amend the Medicaid State Plan
+The state intends to submit Medicaid State Plan amendments to CMS on or before September 30, 2024.
+*Includes Medicaid Add-On; see A.2.
+Laura Howard
+Secretary
+Department for Aging and Disability Services
+Christine Osterlund
+Medicaid Director
+Deputy Secretary for Agency Integration and Medicaid
+Division of Health Care Finance
+Department of Health and Environment
+Doc. No. 052191
