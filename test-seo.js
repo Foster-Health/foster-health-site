@@ -2,7 +2,7 @@ const assert = require("node:assert");
 const fs = require("node:fs");
 
 // Static pages must carry the tags that search engines and link previews read.
-const pages = ["index", "service", "copilot", "roi", "contact", "pdpm-rate-calculator"];
+const pages = ["index", "service", "copilot", "roi", "contact", "pdpm-rate-calculator", "states", "states/georgia"];
 for (const page of pages) {
   const html = fs.readFileSync(`${page}.html`, "utf8");
   for (const marker of [
@@ -13,6 +13,15 @@ for (const page of pages) {
   ]) {
     assert(html.includes(marker), `${page}.html is missing ${marker}`);
   }
+}
+
+// The states map links every state page, and the sitemap lists each one.
+const { STATE_SLUGS } = require("./lib/state-pages");
+assert.strictEqual(STATE_SLUGS.length, 51, "50 states and DC");
+const statesMap = fs.readFileSync("states.html", "utf8");
+for (const slug of STATE_SLUGS) {
+  assert(fs.existsSync(`states/${slug}.html`), `states/${slug}.html exists`);
+  assert(statesMap.includes(`href="/states/${slug}"`), `states.html links /states/${slug}`);
 }
 
 // The home page structured data must be valid JSON and must name the organization.

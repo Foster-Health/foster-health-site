@@ -1,0 +1,3933 @@
+[
+ {
+  "code": "AK",
+  "state": "Alaska",
+  "status": "no_case_mix",
+  "components": null,
+  "cmi_basis": null,
+  "assessments_counted": null,
+  "picture_dates": null,
+  "missing_assessment_rule": null,
+  "rate_update_frequency": "Annual facility-specific prospective rates (Office of Rate Review).",
+  "calculator": "Alaska Department of Health, Office of Rate Review.",
+  "key_dates": [
+   {
+    "date": "2019-07-01",
+    "event": "Latest posted Attachment 4.19-D long-term care pages (TN 19-005)"
+   },
+   {
+    "date": "2020-10-22",
+    "event": "Department presentation on evaluating a RUG-based case mix method (no adoption found)"
+   },
+   {
+    "date": "2026-07-21",
+    "event": "ORR memo lists 2026 facility per diem rates"
+   }
+  ],
+  "mds_audits": null,
+  "mds_nurse_points": [
+   "Alaska Medicaid pays a facility-specific, cost-based per diem; MDS coding does not change it."
+  ],
+  "sources": [
+   {
+    "title": "Alaska State Plan Attachment 4.19-D (long-term care)",
+    "url": "https://health.alaska.gov/media/rtxc3fw2/msp-section-419-attachment-d.pdf",
+    "doc_date": "latest TN 19-005, effective 2019-07-01"
+   },
+   {
+    "title": "7 AAC 145.640 Nursing facility payment rates (Cornell LII)",
+    "url": "https://www.law.cornell.edu/regulations/alaska/7-AAC-145.640",
+    "doc_date": null
+   },
+   {
+    "title": "SNF Case Mix Reimbursement Methodology presentation",
+    "url": "https://health.alaska.gov/Commissioner/Documents/RateReview/SNF/SNF-Case-Mix-Reimbursement-Methodology-20201022.pdf",
+    "doc_date": "2020-10-22"
+   },
+   {
+    "title": "ORR Medicaid rate memo (search excerpt)",
+    "url": "https://health.alaska.gov/media/ri3bdzew/20260721-orr-medicaid-rate-memo.pdf",
+    "doc_date": "2026-07-21"
+   }
+  ],
+  "checked_on": "2026-12-15",
+  "confidence": "medium",
+  "summary": "Alaska pays a facility-specific, cost-based Medicaid rate, with no MDS case mix.",
+  "snapshot_kind": "none",
+  "medicaid_capture": {
+   "dep": [
+    "No Medicaid change",
+    "Alaska Medicaid does not move with the MDS."
+   ],
+   "iv": [
+    "No Medicaid change",
+    "Alaska Medicaid does not move with the MDS."
+   ],
+   "rest": [
+    "No Medicaid change",
+    "Alaska Medicaid does not move with the MDS."
+   ]
+  }
+ },
+ {
+  "code": "AL",
+  "state": "Alabama",
+  "status": "no_case_mix",
+  "components": null,
+  "cmi_basis": "None. Cost-based per diem with ceilings by cost center (direct patient care ceiling = median + 10%).",
+  "assessments_counted": null,
+  "picture_dates": null,
+  "missing_assessment_rule": null,
+  "rate_update_frequency": "Annual from July–June cost reports; interim rate July 1 to December 31, then a weighted rate for the rest of the fiscal year.",
+  "calculator": "Alabama Medicaid Agency (Provider Audit).",
+  "key_dates": [
+   {
+    "date": "2026-04-13",
+    "event": "Chapter 560-X-22 amendments effective (includes therapy add-on subject to SPA approval)"
+   },
+   {
+    "date": "2028-01-01",
+    "event": "$2 aggregate therapy add-on limit starts to rise by the Medicaid inflation index"
+   }
+  ],
+  "mds_audits": null,
+  "mds_nurse_points": [
+   "MDS coding does not change the Alabama Medicaid per diem."
+  ],
+  "sources": [
+   {
+    "title": "Ala. Admin. Code ch. 560-X-22 (Nursing Facility Reimbursement), revised 4/13/26",
+    "url": "https://admincode.alaleg.gov/api/chapter/560-X-22",
+    "doc_date": "2026-04-13"
+   }
+  ],
+  "checked_on": "2026-12-15",
+  "confidence": "high",
+  "summary": "Alabama pays a cost-based Medicaid rate with ceilings, with no MDS case mix.",
+  "snapshot_kind": "none",
+  "medicaid_capture": {
+   "dep": [
+    "No Medicaid change",
+    "Alabama Medicaid does not move with the MDS."
+   ],
+   "iv": [
+    "No Medicaid change",
+    "Alabama Medicaid does not move with the MDS."
+   ],
+   "rest": [
+    "No Medicaid change",
+    "Alabama Medicaid does not move with the MDS."
+   ]
+  }
+ },
+ {
+  "code": "AR",
+  "state": "Arkansas",
+  "status": "no_case_mix",
+  "components": "No case mix. Cost-based, facility-specific per diem: direct care (actual allowable Medicaid cost, ceiling 105% of 90th percentile, rebased annually), indirect/administrative/operating class rate (110% of median), fair rental value property payment, quality assurance fee component.",
+  "cmi_basis": null,
+  "assessments_counted": null,
+  "picture_dates": null,
+  "missing_assessment_rule": null,
+  "rate_update_frequency": "Direct care rebased annually (July 1 - June 30); other components per manual.",
+  "calculator": "Arkansas Department of Human Services (Division of Medical Services, Office of Long Term Care)",
+  "key_dates": [
+   {
+    "date": "2004-01-01",
+    "event": "Non-state public NF UPL adjustment (the only MDS/RUG use in the manual) eliminated"
+   },
+   {
+    "date": "2022-08-01",
+    "event": "Last revision date of the cost reimbursement manual read"
+   }
+  ],
+  "mds_audits": "No Medicaid case-mix MDS audit program found (no case mix in rate).",
+  "mds_nurse_points": [
+   "Arkansas Medicaid NF rates come from cost reports, not MDS acuity, so MDS coding does not change the Medicaid rate.",
+   "MDS accuracy still matters for survey, Care Compare quality measures and Medicare PDPM."
+  ],
+  "sources": [
+   {
+    "title": "Arkansas DHS Manual of Cost Reimbursement Rules for Long Term Care Facilities (last revised 08/01/2022), Arkansas Legislative Council attachment",
+    "url": "https://www.arkleg.state.ar.us/Home/FTPDocument?path=%2FAssembly%2FMeeting+Attachments%2F040%2F25023%2FD.5.a+DHS+DMS+Skilled+Nursing+Facility+Payment+Methodology.pdf",
+    "doc_date": "2022-08-01"
+   }
+  ],
+  "checked_on": "2026-12-15",
+  "confidence": "medium",
+  "summary": "Arkansas pays a cost-based Medicaid rate for each facility, with no MDS case mix.",
+  "snapshot_kind": "none",
+  "medicaid_capture": {
+   "dep": [
+    "No Medicaid change",
+    "Arkansas Medicaid does not move with the MDS."
+   ],
+   "iv": [
+    "No Medicaid change",
+    "Arkansas Medicaid does not move with the MDS."
+   ],
+   "rest": [
+    "No Medicaid change",
+    "Arkansas Medicaid does not move with the MDS."
+   ]
+  }
+ },
+ {
+  "code": "AZ",
+  "state": "Arizona",
+  "status": "no_case_mix",
+  "components": "No MDS case mix. AHCCCS FFS prospective per diem by member level of care (Level I, II, III; revenue codes 0191-0193) and region (urban, rural, Flagstaff, Tucson); components are primary care, indirect care and capital. Ventilator, subacute and specialty care are negotiated. ALTCS managed care plans negotiate their own NF rates.",
+  "cmi_basis": null,
+  "assessments_counted": null,
+  "picture_dates": null,
+  "missing_assessment_rule": null,
+  "rate_update_frequency": "FFS rates updated by AHCCCS notice (most recent table effective 2026-01-01).",
+  "calculator": "AHCCCS",
+  "key_dates": [
+   {
+    "date": "2025-01-01",
+    "event": "FFS NF rate increase (minimum wage)"
+   },
+   {
+    "date": "2026-01-01",
+    "event": "FFS NF rates: urban Level I $212.27, Level II $232.06, Level III $275.26"
+   }
+  ],
+  "mds_audits": "No Medicaid case-mix MDS audit program found.",
+  "mds_nurse_points": [
+   "Arizona Medicaid rates follow the member's level of care (set through the PAS/ALTCS process and plan authorization) and region, not MDS scores.",
+   "MDS accuracy still matters for survey, quality measures (some AHCCCS differential adjusted payments use quality measures) and Medicare PDPM."
+  ],
+  "sources": [
+   {
+    "title": "AHCCCS State Plan Attachment 4.19-D (TN 25-0029)",
+    "url": "https://azahcccs.gov/Resources/Downloads/StatePlans/Section4/SP_4.19-D.pdf",
+    "doc_date": "2026-01-01"
+   },
+   {
+    "title": "AHCCCS FFS Provider Billing Manual Chapter 22 Nursing Facility Services",
+    "url": "https://azahcccs.gov/PlansProviders/Downloads/FFSProviderManual/FFS_Chap22NursingFacility.pdf",
+    "doc_date": "2026-05-04"
+   }
+  ],
+  "checked_on": "2026-12-15",
+  "confidence": "medium",
+  "summary": "Arizona pays Medicaid by level of care and region, with no MDS case mix.",
+  "snapshot_kind": "none",
+  "medicaid_capture": {
+   "dep": [
+    "No Medicaid change",
+    "Arizona Medicaid does not move with the MDS."
+   ],
+   "iv": [
+    "No Medicaid change",
+    "Arizona Medicaid does not move with the MDS."
+   ],
+   "rest": [
+    "No Medicaid change",
+    "Arizona Medicaid does not move with the MDS."
+   ]
+  }
+ },
+ {
+  "code": "CA",
+  "state": "California",
+  "status": "no_case_mix",
+  "components": null,
+  "cmi_basis": null,
+  "assessments_counted": null,
+  "picture_dates": null,
+  "missing_assessment_rule": null,
+  "rate_update_frequency": "Annual, calendar-year rate year (since January 1, 2021).",
+  "calculator": "California DHCS (facility-specific rates from cost reports, AB 1629 method).",
+  "key_dates": [
+   {
+    "date": "2023-01-01",
+    "event": "SPA 23-0006: CY2023 aggregate 5% labor and 2% non-labor increase (approved 2024-05-20)"
+   },
+   {
+    "date": "2025-12-31",
+    "event": "DHCS page says WQIP ends (search excerpt; not confirmed in an English primary document)"
+   },
+   {
+    "date": "2026-01-01",
+    "event": "CY2026 rates: enhanced per diem with workforce rate adjustment for Workforce Standards Program participants (search excerpt of PL 26-001)"
+   },
+   {
+    "date": "2027-01-01",
+    "event": "Proposed SPA 26-0010 would extend the FS/NF-B rate method and WSP through CY2027 (pending at last check)"
+   }
+  ],
+  "mds_audits": null,
+  "mds_nurse_points": [
+   "The Medi-Cal FS/NF-B per diem is facility-specific and cost-based; it has no MDS case-mix adjustment.",
+   "MDS accuracy still drives Medicare Part A PDPM payment and CMS quality measures."
+  ],
+  "sources": [
+   {
+    "title": "CMS approval CA-23-0006, Supplement 4 to Attachment 4.19-D (facility-specific FS/NF-B rates)",
+    "url": "https://www.medicaid.gov/medicaid/spa/downloads/CA-23-0006.pdf",
+    "doc_date": "2024-05-20"
+   },
+   {
+    "title": "AB 1629 (chaptered)",
+    "url": "https://www.leginfo.ca.gov/pub/03-04/bill/asm/ab_1601-1650/ab_1629_bill_20040929_chaptered.html",
+    "doc_date": "2004-09-29"
+   },
+   {
+    "title": "DHCS PL 26-001 SNF CY2026 rates (search excerpt only)",
+    "url": "https://www.dhcs.ca.gov/services/medi-cal/Documents/AB1629/AB1629_WebUpdates/LTC-Rates-PL-26-001-SNF-CY2026.pdf",
+    "doc_date": "2026"
+   },
+   {
+    "title": "DHCS SPA 26-0010 pending (search excerpt only)",
+    "url": "https://www.dhcs.ca.gov/tl/file/spa-26-0010-pending_0b67ef_5a2906-pdf/",
+    "doc_date": null
+   },
+   {
+    "title": "DHCS SNF WQIP page, translated version (search excerpt only)",
+    "url": "https://www.dhcs.ca.gov/ja/services/skilled-nursing-facility-workforce-and-quality-incentive-program/",
+    "doc_date": null
+   }
+  ],
+  "checked_on": "2026-12-15",
+  "confidence": "medium",
+  "summary": "California pays a facility-specific, cost-based Medi-Cal rate, with no MDS case mix.",
+  "snapshot_kind": "none",
+  "medicaid_capture": {
+   "dep": [
+    "No Medicaid change",
+    "California Medicaid does not move with the MDS."
+   ],
+   "iv": [
+    "No Medicaid change",
+    "California Medicaid does not move with the MDS."
+   ],
+   "rest": [
+    "No Medicaid change",
+    "California Medicaid does not move with the MDS."
+   ]
+  }
+ },
+ {
+  "code": "CO",
+  "state": "Colorado",
+  "status": "pdpm",
+  "components": "PDPM nursing component only, with weights published by CMS (table year not confirmed). Separate annual Cognitive Performance Scale supplemental payment from MDS CPS scores (4-6).",
+  "cmi_basis": "Facility average CMI for Medicaid residents, determined quarterly (statute), used to adjust the direct health care per diem; normalization ratio = statewide average CMI / facility cost-report-period CMI.",
+  "assessments_counted": null,
+  "picture_dates": "Quarterly; snapshot vs time-weighted method not confirmed.",
+  "missing_assessment_rule": null,
+  "rate_update_frequency": "Quarterly CMI; Class I per diem set each July 1 with acuity adjustments and an annual acuity-adjusted supplemental payment.",
+  "calculator": "Colorado Department of Health Care Policy and Financing (HCPF); contractor not confirmed",
+  "key_dates": [
+   {
+    "date": "2021",
+    "event": "Legislation lets HCPF set a PDPM transition timetable"
+   },
+   {
+    "date": "2023-07-01",
+    "event": "PDPM nursing component classification and CMI effective (SPA CO-23-0015, approved 2023-10-30)"
+   },
+   {
+    "date": "2023-07-01 to 2024-06-30",
+    "event": "SFY 2023-24 only: facilities harmed by the change may use RUG-III v5.20 34-group CMIs"
+   },
+   {
+    "date": "2025-10-01",
+    "event": "Hospital Back-up program moves from RUG to PDPM (provider bulletin, not opened)"
+   }
+  ],
+  "mds_audits": null,
+  "mds_nurse_points": [
+   "Only the PDPM nursing component affects Colorado Medicaid case mix; NTA, PT, OT and SLP coding do not change the Medicaid CMI.",
+   "The CMI is an average of Medicaid residents, calculated each quarter; review the quarterly CMI notice HCPF sends.",
+   "Cognitive Performance Scale scores of 4-6 on the MDS for Medicaid residents feed a separate annual supplemental payment."
+  ],
+  "sources": [
+   {
+    "title": "CMS SPA CO-23-0015 (approved 2023-10-30, effective 2023-07-01)",
+    "url": "https://www.medicaid.gov/medicaid/spa/downloads/CO-23-0015.pdf",
+    "doc_date": "2023-10-30"
+   },
+   {
+    "title": "C.R.S. 25.5-6-202 (2020 version, via Justia)",
+    "url": "https://law.justia.com/codes/colorado/2020/title-25-5/article-6/section-25-5-6-202/",
+    "doc_date": "2020"
+   },
+   {
+    "title": "HCPF rule MSB 25-08-27-A final (could not be opened, HTTP 403)",
+    "url": "https://hcpf.colorado.gov/sites/hcpf/files/Doc%2003%20MSB%2025-08-27-A%20Final%20-%20Jun%202026.pdf",
+    "doc_date": "2026-06"
+   },
+   {
+    "title": "Health First Colorado Provider Bulletin B2500530 (not opened)",
+    "url": "https://hcpf.colorado.gov/sites/hcpf/files/Health%20First%20Colorado%20Provider%20Bulletin%20B2500530.pdf",
+    "doc_date": "2025"
+   }
+  ],
+  "checked_on": "2026-12-15",
+  "confidence": "medium",
+  "summary": "Colorado uses the PDPM nursing component for its quarterly Medicaid case-mix index.",
+  "snapshot_kind": "unknown",
+  "medicaid_capture": {
+   "dep": [
+    "Counts",
+    "Depression moves the PDPM nursing group that Colorado Medicaid pays on."
+   ],
+   "rest": [
+    "Counts",
+    "Two or more restorative programs move the nursing group in reduced physical function."
+   ],
+   "iv": [
+    "No Medicaid change",
+    "Colorado Medicaid uses the nursing part of PDPM only."
+   ]
+  }
+ },
+ {
+  "code": "CT",
+  "state": "Connecticut",
+  "status": "pdpm",
+  "components": "PDPM nursing component only, using the October 2025 federal (CMS) PDPM nursing component weights. The same weights replace both RUG-IV 48-grouper CMIs (Medicaid CMI and all-payer normalizing CMI).",
+  "cmi_basis": "Facility-level. A quarterly Medicaid CMI adjusts the direct care component. A days-weighted total facility (all-payer) CMI over the cost report period (cost year 2024 rebase) normalizes direct care cost. A statewide case-mix neutrality factor applies when statewide Medicaid CMI growth exceeds the SFY limit (0.75% SFY2027, 1.50% SFY2028, 2.25% SFY2029). CT uses a time-weighted CMI resident roster.",
+  "assessments_counted": null,
+  "picture_dates": "Quarterly MDS periods with a one-quarter lag (for example, data through 9/30/2025 set the 1/1/2026 rate). Time-weighted roster; no single picture date confirmed for PDPM.",
+  "missing_assessment_rule": null,
+  "rate_update_frequency": "Quarterly Medicaid CMI updates. CMI frozen for the 4/1/2026 rate period during the switch.",
+  "calculator": "Myers and Stauffer LC (DSS contractor since Aug 28, 2018) calculates CMIs and posts reports on its secure MDS web portal; DSS sets rates.",
+  "key_dates": [
+   {
+    "date": "2020-10-01",
+    "event": "CT starts collecting added GG, I and J MDS items to capture PDPM codes on OBRA assessments."
+   },
+   {
+    "date": "2022-07-01",
+    "event": "Acuity (RUG-IV) based Medicaid rates take effect after a phase-in."
+   },
+   {
+    "date": "2023-05-01",
+    "event": "Supportive Documentation Requirements apply to MDS with ARD on/after this date."
+   },
+   {
+    "date": "2025-09-30",
+    "event": "Last OSA (RUG-IV) data collected."
+   },
+   {
+    "date": "2026-01-01",
+    "event": "Last rate set with RUG-IV MDS data."
+   },
+   {
+    "date": "2026-04-01",
+    "event": "CMI frozen; no rate sheets for 4/1-6/30/2026."
+   },
+   {
+    "date": "2026-06-16",
+    "event": "DSS posts SPA 26-0021 (PDPM transition and Medicaid Utilization Pool)."
+   },
+   {
+    "date": "2026-07-01",
+    "event": "PDPM nursing component used for Medicaid CMI; three-year phase-in starts (stop-gain $6.25, stop-loss $15.75 in SFY2027)."
+   },
+   {
+    "date": "2027-07-01",
+    "event": "SFY2028 corridor: stop-gain $10.00, stop-loss $23.00."
+   },
+   {
+    "date": "2028-07-01",
+    "event": "SFY2029: no corridor; $10M quality pool starts."
+   }
+  ],
+  "mds_audits": "Myers and Stauffer RN case-mix reviews against CT Supportive Documentation Requirements: at least annual per facility, more at state discretion; reviewer asks for documentation for items that would lower the CMI; process changed Mar 15, 2024. DSS says SDRs will be updated for PDPM. No financial penalty found in sources read.",
+  "mds_nurse_points": [
+   "Only the PDPM nursing component sets the CT Medicaid CMI. Therapy, SLP and NTA coding do not change the Medicaid rate.",
+   "Complete the PDPM items (for example I0020B and J2100) on every OBRA assessment so a nursing group can be calculated.",
+   "Keep documentation that meets the CT SDRs. The MSLC reviewer asks for proof of items that raise the CMI, and SDRs are being updated for PDPM."
+  ],
+  "sources": [
+   {
+    "title": "CT DSS Nursing Home Reimbursement Acuity Based Methodology page",
+    "url": "https://portal.ct.gov/dss/health-and-home-care/medicaid-nursing-home-reimbursement/nursing-home-reimbursement-acuity-based-methodology",
+    "doc_date": null
+   },
+   {
+    "title": "State of Connecticut Nursing Facility PDPM Transition and MDS Review Update (DSS/Myers and Stauffer deck)",
+    "url": "https://portal.ct.gov/dss/-/media/departments-and-agencies/dss/medicaid-nursing-home-reimbursement/ct-nf-pdpm-transition_04072026-final.pdf",
+    "doc_date": "2026-04-07"
+   },
+   {
+    "title": "CT DSS Medicaid State Plan Amendments page (SPA 26-0021 listing; search excerpt)",
+    "url": "https://portal.ct.gov/dss/health-and-home-care/medicaid-state-plan-amendments",
+    "doc_date": "2026-06-16"
+   },
+   {
+    "title": "April 2023 SDRs and Updated Review Process Webinar (search excerpt)",
+    "url": "https://portal.ct.gov/-/media/Departments-and-Agencies/DSS/Medicaid-Nursing-Home-Reimbursement/April-2023---SDRs-and-Updated-Review-Process-Webinar.pdf",
+    "doc_date": "2023-04-27"
+   }
+  ],
+  "checked_on": "2026-12-15",
+  "confidence": "medium",
+  "summary": "Connecticut moved its Medicaid case-mix index to the PDPM nursing component on July 1, 2026, with a phase-in through 2029.",
+  "snapshot_kind": "quarter_end",
+  "snapshot_md": [
+   "03-31",
+   "06-30",
+   "09-30",
+   "12-31"
+  ],
+  "snapshot_note": "Each quarter sets the rate one quarter later.",
+  "medicaid_capture": {
+   "dep": [
+    "Counts",
+    "Depression moves the PDPM nursing group that Connecticut Medicaid pays on."
+   ],
+   "rest": [
+    "Counts",
+    "Two or more restorative programs move the nursing group in reduced physical function."
+   ],
+   "iv": [
+    "No Medicaid change",
+    "Connecticut Medicaid uses the nursing part of PDPM only."
+   ]
+  },
+  "foster_medicaid_check": "Depression, restorative and function items on Medicaid MDS before each quarter closes"
+ },
+ {
+  "code": "DC",
+  "state": "District of Columbia",
+  "status": "other_case_mix",
+  "components": "RUG-IV (48-group, per secondary source) from the Optional State Assessment; no PDPM rule found.",
+  "cmi_basis": "Resident-specific patient-level per diem (2018 method; quarterly facility case-mix calculation removed).",
+  "assessments_counted": "OSA required with all OBRA assessments since October 1, 2023; OSA files go to DC Care Connect by SFTP and are matched to the Medicaid roster.",
+  "picture_dates": "None (resident-specific).",
+  "missing_assessment_rule": "If the OSA is delayed or not matched because Medicaid eligibility is pending, the facility can bill RUG-IV default code AAA00 or re-upload after eligibility to be paid at the resident's RUG score.",
+  "rate_update_frequency": null,
+  "calculator": "DHCF; DC Care Connect (FEI Systems help desk) matches OSAs to the roster.",
+  "key_dates": [
+   {
+    "date": "2018-02-01",
+    "event": "Patient-specific per diem methodology effective."
+   },
+   {
+    "date": "2023-08-31",
+    "event": "Transmittal 23-40: OSA required with all OBRA assessments."
+   },
+   {
+    "date": "2023-10-01",
+    "event": "OSA requirement effective."
+   },
+   {
+    "date": "2026-02-27",
+    "event": "DHCF bulletin: OSA submission and validation in DC Care Connect; AAA00 default option."
+   },
+   {
+    "date": "2026-03-01",
+    "event": "CRISP census reporting ends; monthly census to DHCF by the 5th business day."
+   }
+  ],
+  "mds_audits": null,
+  "mds_nurse_points": [
+   "Complete an OSA with every OBRA assessment; in DC the OSA still sets payment.",
+   "Check the SFTP clientNotFound folder; fix SSN, name or date-of-birth mismatches and resubmit.",
+   "Missing census or late assessments are treated as compliance failures."
+  ],
+  "sources": [
+   {
+    "title": "DHCF Transmittal 23-40: Implementation of the Optional State Assessment (search excerpt)",
+    "url": "https://dhcf.dc.gov/sites/default/files/dc/sites/dhcf/publication/attachments/Transmittal%2023-40%20-%20Implementation%20of%20the%20Optional%20State%20Assessment.pdf",
+    "doc_date": "2023-08-31"
+   },
+   {
+    "title": "DHCF LTCA Informational Bulletin: NF Census Submissions and OSA Validation",
+    "url": "https://dhcf.dc.gov/sites/default/files/dc/sites/dhcf/publication/attachments/LTCA_23_02.27.2026.pdf",
+    "doc_date": "2026-02-27"
+   },
+   {
+    "title": "DHCF Medicaid Reimbursement to Nursing Facilities page",
+    "url": "https://dhcf.dc.gov/page/medicaid-reimbursement-nursing-facilities-participating-district-columbia-medicaid-program",
+    "doc_date": null
+   },
+   {
+    "title": "Bara Analytics DC Medicaid nursing home payment page (secondary lead)",
+    "url": "https://bara-analytics.com/tools/medicaid-rates/district-of-columbia/",
+    "doc_date": "2026-10-11"
+   }
+  ],
+  "checked_on": "2026-12-15",
+  "confidence": "medium",
+  "summary": "DC still pays each Medicaid resident on RUG-IV, from an Optional State Assessment sent with every OBRA MDS.",
+  "snapshot_kind": "per_resident",
+  "medicaid_capture": {
+   "dep": [
+    "No Medicaid change",
+    "DC's nursing groups have no depression split."
+   ],
+   "rest": [
+    "No Medicaid change",
+    "DC's nursing groups have no restorative split."
+   ],
+   "iv": [
+    "No Medicaid change",
+    "DC Medicaid uses the nursing part of PDPM only."
+   ]
+  },
+  "foster_medicaid_check": "Depression, restorative and function items on every Medicaid MDS, since each one sets that resident's rate"
+ },
+ {
+  "code": "DE",
+  "state": "Delaware",
+  "status": null,
+  "components": null,
+  "cmi_basis": null,
+  "assessments_counted": null,
+  "picture_dates": null,
+  "missing_assessment_rule": null,
+  "rate_update_frequency": null,
+  "calculator": null,
+  "key_dates": [],
+  "mds_audits": null,
+  "mds_nurse_points": [],
+  "sources": [
+   {
+    "title": "Delaware Register, April 2001 proposed NF reimbursement rule (ADL-based patient classes; search excerpt)",
+    "url": "https://regulations.delaware.gov/register/april2001/proposed/4%20DE%20Reg%201634a%2004-01-01.htm",
+    "doc_date": "2001-04-01"
+   },
+   {
+    "title": "Delaware Register, December 2024 pediatric NF rates notice (search excerpt)",
+    "url": "https://regulations.delaware.gov/api/register/december2024/70e9d05a-6589-4c32-8db5-e7c199dba9b0",
+    "doc_date": "2024-12-01"
+   },
+   {
+    "title": "DE NF managed care directed payment, CY2026 (search excerpt)",
+    "url": "https://www.medicaid.gov/medicaid/managed-care/downloads/DE_Fee_NF2_Renewal_20260101-20261231.pdf",
+    "doc_date": "2026-01-01"
+   }
+  ],
+  "checked_on": "2026-12-15",
+  "confidence": "low",
+  "summary": "We could not confirm Delaware's current Medicaid case-mix method from the state's own documents.",
+  "snapshot_kind": "unknown"
+ },
+ {
+  "code": "FL",
+  "state": "Florida",
+  "status": "no_case_mix",
+  "components": null,
+  "cmi_basis": "None. Prospective payment system with operating, direct patient care, indirect patient care, FRV, add-ons and quality incentive; no acuity adjustment.",
+  "assessments_counted": null,
+  "picture_dates": null,
+  "missing_assessment_rule": null,
+  "rate_update_frequency": "Annual (October 1).",
+  "calculator": "AHCA Bureau of Medicaid Program Finance.",
+  "key_dates": [
+   {
+    "date": "2018-10-01",
+    "event": "Nursing home PPS starts"
+   },
+   {
+    "date": "2025-10-01",
+    "event": "Long-Term Care Reimbursement Plan Version LIII effective"
+   }
+  ],
+  "mds_audits": null,
+  "mds_nurse_points": [
+   "MDS coding does not change the Florida Medicaid per diem; MDS quality measures feed the quality incentive."
+  ],
+  "sources": [
+   {
+    "title": "Florida Title XIX Long-Term Care Reimbursement Plan Version LIII (Attachment 4.19-D Part I)",
+    "url": "https://ahca.myflorida.com/file/medicaid/Attachment4-19-D-Part-I-eff11.2026.pdf",
+    "doc_date": "2025-10-01"
+   },
+   {
+    "title": "AHCA Nursing Home Prospective Payment System page",
+    "url": "https://ahca.myflorida.com/medicaid/medicaid-finance-and-analytics/medicaid-program-finance/nursing-home-and-audit-services/nursing-home-prospective-payment-system.html",
+    "doc_date": null
+   }
+  ],
+  "checked_on": "2026-12-15",
+  "confidence": "high",
+  "summary": "Florida's Medicaid rate has no acuity adjustment, so it does not move with the MDS.",
+  "snapshot_kind": "none",
+  "medicaid_capture": {
+   "dep": [
+    "No Medicaid change",
+    "Florida Medicaid does not move with the MDS."
+   ],
+   "iv": [
+    "No Medicaid change",
+    "Florida Medicaid does not move with the MDS."
+   ],
+   "rest": [
+    "No Medicaid change",
+    "Florida Medicaid does not move with the MDS."
+   ]
+  }
+ },
+ {
+  "code": "GA",
+  "state": "Georgia",
+  "status": "pdpm",
+  "components": "PDPM nursing component only. Shadow rates used the '2022 indices' (presentation shows e.g. ES3 3.95, PA1 0.64); current index version not confirmed. Appendix D add-on for certain Medicaid-only residents continues.",
+  "cmi_basis": "Facility quarterly snapshot from resident listings; rate = nursing base rate x nursing PDPM factor. Residents with Medicaid payer source form the Medicaid group. Whether the rate uses a Medicaid-only or facility-wide average is not confirmed from primary text.",
+  "assessments_counted": "All MDS assessment types, including IPAs; most current non-discharge assessment with completion date (Z0500B) in the quarter; if the latest is a re-entry after discharge-return-anticipated, look back to the assessment before discharge. Uses CMS-recalculated PDPM value (third character).",
+  "picture_dates": "Calendar quarter ends (3/31, 6/30, 9/30, 12/31); data extracted after the last day of the month after quarter end; about one-quarter lag (quarter ending 3/31 used for rates of 7/1).",
+  "missing_assessment_rule": "Residents with no score get the lowest value, 'Y' (PA1).",
+  "rate_update_frequency": "Quarterly.",
+  "calculator": "Georgia DCH Office of Reimbursement with Myers and Stauffer (preliminary and final resident listings on the Myers and Stauffer portal). PDPM values come from CMS extract files.",
+  "key_dates": [
+   {
+    "date": "2023-07-01",
+    "event": "PDPM shadow rates start (demonstration only)"
+   },
+   {
+    "date": "2023-10-01",
+    "event": "RUG data no longer supported; GA did not adopt the OSA; CMI from quarter ending 9/30/2023 held"
+   },
+   {
+    "date": "2024-07-01",
+    "event": "PDPM nursing component used for rates (data from quarter ending 3/31/2024)"
+   },
+   {
+    "date": "2026-07-01",
+    "event": "SFY 2027 rates use 2024 cost reports"
+   }
+  ],
+  "mds_audits": null,
+  "mds_nurse_points": [
+   "Georgia picks the assessment by completion date (Z0500B), not ARD; late completion can move an assessment into the next quarter.",
+   "Only the nursing group counts; a resident with no valid PDPM score is set to the lowest group (PA1).",
+   "Check the preliminary resident listing on the Myers and Stauffer portal against your MDS software PDPM codes."
+  ],
+  "sources": [
+   {
+    "title": "DCH PDPM page",
+    "url": "https://dch.georgia.gov/providers/provider-types/nursing-home-providers/pdpm",
+    "doc_date": null
+   },
+   {
+    "title": "DCH PDPM FAQs",
+    "url": "https://dch.georgia.gov/document/document/pdpmfaqsnov6presentation/download",
+    "doc_date": "2023-11-06"
+   },
+   {
+    "title": "DCH PDPM Implementation and Calculation presentation",
+    "url": "https://dch.georgia.gov/media/75541/download",
+    "doc_date": "2023-12-04"
+   },
+   {
+    "title": "DCH Nursing Home Providers page",
+    "url": "https://dch.georgia.gov/node/497",
+    "doc_date": null
+   },
+   {
+    "title": "DCH Nursing Home Reimbursement Rates page",
+    "url": "https://dch.georgia.gov/providers/provider-types/nursing-home-providers/reimbursement-rates",
+    "doc_date": null
+   }
+  ],
+  "checked_on": "2026-12-15",
+  "confidence": "medium",
+  "summary": "Georgia pays the Medicaid nursing rate on the PDPM nursing component, from a quarterly snapshot, since July 1, 2024.",
+  "snapshot_kind": "picture",
+  "snapshot_md": [
+   "03-31",
+   "06-30",
+   "09-30",
+   "12-31"
+  ],
+  "snapshot_note": "The state picks each resident's MDS by completion date, and the quarter sets the rate about one quarter later.",
+  "medicaid_capture": {
+   "dep": [
+    "Counts",
+    "Depression moves the PDPM nursing group that Georgia Medicaid pays on."
+   ],
+   "rest": [
+    "Counts",
+    "Two or more restorative programs move the nursing group in reduced physical function."
+   ],
+   "iv": [
+    "No Medicaid change",
+    "Georgia Medicaid uses the nursing part of PDPM only."
+   ]
+  },
+  "foster_medicaid_check": "Depression, restorative and function items on Medicaid MDS before each Georgia picture date"
+ },
+ {
+  "code": "HI",
+  "state": "Hawaii",
+  "status": "pdpm",
+  "components": "PDPM case mix applies to the direct care component only; the SPA does not name the PDPM component(s) or CMI version.",
+  "cmi_basis": "Facility-wide weighted average case mix of all residents (not Medicaid-only).",
+  "assessments_counted": "All residents in the facility at each point-in-time date.",
+  "picture_dates": "January 1 rate uses May 1 and August 1; July 1 rate uses November 1 and February 1.",
+  "missing_assessment_rule": null,
+  "rate_update_frequency": "Semiannual (January 1 and July 1) for case mix; component prices inflated each rate period.",
+  "calculator": null,
+  "key_dates": [
+   {
+    "date": "2024-01-01",
+    "event": "PDPM replaces RUG-III for direct care case mix (SPA HI-23-0014, approved 2024-02-27)"
+   },
+   {
+    "date": "2025-10-01",
+    "event": "CMS ended OSA; Hawaii already on PDPM"
+   }
+  ],
+  "mds_audits": null,
+  "mds_nurse_points": [
+   "The CMI uses all residents, so Medicare and private-pay assessments also move the Medicaid rate.",
+   "Residents on May 1, August 1, November 1 and February 1 set the next semiannual rate; have current, accurate assessments for those dates."
+  ],
+  "sources": [
+   {
+    "title": "CMS approval HI-23-0014, Attachment 4.19-D",
+    "url": "https://www.medicaid.gov/medicaid/spa/downloads/HI-23-0014.pdf",
+    "doc_date": "2024-02-27"
+   },
+   {
+    "title": "Med-QUEST SPA 23-0014 public notice (search excerpt)",
+    "url": "https://medquest.hawaii.gov/content/dam/formsanddocuments/med-quest/hawaii-state-plan/State_Plan_Amendment_23-0014_Nursing_Facility_Payment_Methodology_Change_Public_Notice_and_Attachments.pdf",
+    "doc_date": "2023"
+   }
+  ],
+  "checked_on": "2026-12-15",
+  "confidence": "medium",
+  "summary": "Hawaii adjusts the Medicaid direct care rate by the PDPM case mix of all residents, twice a year.",
+  "snapshot_kind": "picture",
+  "snapshot_md": [
+   "02-01",
+   "05-01",
+   "08-01",
+   "11-01"
+  ],
+  "snapshot_note": "Two dates set each January 1 and July 1 rate."
+ },
+ {
+  "code": "IA",
+  "state": "Iowa",
+  "status": "pdpm",
+  "components": "PDPM nursing component only (25 groups). The SPA says the CMS-published PDPM nursing weights are used. Iowa's 2026 training lists A=4.06 ... Y=0.66 and default ZZ=0.66 (these match the original FY2020 CMS nursing CMIs, before the FY2023 parity recalibration).",
+  "cmi_basis": "Day-weighted CMI: each active assessment's CMI x days active in the quarter, divided by total days. Separate Medicaid, Medicare and Other day-weighted averages plus a facility-wide average. The Medicaid day-weighted CMI adjusts the direct care component; the facility-wide day-weighted CMI normalizes cost.",
+  "assessments_counted": "OBRA admission, quarterly, annual, significant change, significant corrections; PPS 5-day (A0310B=01, counted as Medicare payer); discharge assessments and entry/death tracking records stop or start day counts. IPA (A0310B=08) and PPS discharge (NPE) not used. Medicaid payer requires a non-PPS assessment with a valid Iowa Medicaid ID in A0700.",
+  "picture_dates": "No single picture date: days counted across each calendar quarter.",
+  "missing_assessment_rule": "Each assessment stays active up to 113 days from its ARD; after that, days count as delinquent ZZ (0.66) until the next ARD or quarter end. Admission ARD more than 14 days after entry: days before the ARD count as ZZ. New stay with only a discharge or death record: nursing group I (1.73) or P (1.34) by discharge status for up to 14 days. Assessments that cannot be classified due to errors are excluded.",
+  "rate_update_frequency": "Day-weighted CMIs computed quarterly. SPA IA-24-0004 says semiannual case-mix updates stop from 2024-07-01; the HHS rates page posts PDPM rate weights by rate period (July 1, 2025; January 1, 2026; January 1, 2027). Current cadence not fully confirmed.",
+  "calculator": "Iowa HHS, Division of Iowa Medicaid (QIO case mix unit); rosters through the IMPA portal.",
+  "key_dates": [
+   {
+    "date": "2023-07-01",
+    "event": "Day-weighted case-mix calculation (SPA IA-23-0013)"
+   },
+   {
+    "date": "2024-07-01",
+    "event": "SPA IA-24-0004 effective (approved 2024-09-18); no semiannual updates from this date"
+   },
+   {
+    "date": "2025-07-01",
+    "event": "PDPM nursing component classification and CMS weights used for resident CMI (SPA IA-24-0004)"
+   },
+   {
+    "date": "2026-09-17",
+    "event": "Iowa HHS CMI roster training (PDPM day-weighted methodology)"
+   }
+  ],
+  "mds_audits": "Not confirmed. Facilities review preliminary CMI rosters and correct MDS records in iQIES (modification, inactivation, transmission) before the quarterly cutoff; manual roster changes are not accepted. No primary source on Iowa MDS validation audits or penalties was found.",
+  "mds_nurse_points": [
+   "Check the preliminary day-weighted roster each quarter in IMPA; fix errors in iQIES before the cutoff date on the case mix calendar.",
+   "Enter a valid Iowa Medicaid ID (7 digits + letter) in A0700; an MCO policy number makes the days count as 'Other', not Medicaid.",
+   "An assessment more than 113 days old turns into delinquent ZZ days at the lowest CMI; a late admission ARD (over 14 days) also creates ZZ days."
+  ],
+  "sources": [
+   {
+    "title": "CMS SPA IA-24-0004 (Attachment 4.19-D)",
+    "url": "https://www.medicaid.gov/medicaid/spa/downloads/IA-24-0004.pdf",
+    "doc_date": "2024-09-18 (approval); effective 2024-07-01"
+   },
+   {
+    "title": "Iowa HHS - PDPM Day Weight Case Mix Methodology for Nursing Facility (CMI training slides)",
+    "url": "https://hhs.iowa.gov/media/19476/download",
+    "doc_date": "2026-09-17"
+   },
+   {
+    "title": "Iowa HHS - Nursing facility rates page",
+    "url": "https://hhs.iowa.gov/medicaid/plans-programs/iowa-health-link/nursing-facility-rates",
+    "doc_date": "accessed 2026-12-15"
+   },
+   {
+    "title": "Iowa Admin. Code 441-Chapter 81 (IAC 12/9/26) - still shows RUG-III 34-group text at 81.5(19)",
+    "url": "https://www.legis.iowa.gov/docs/iac/chapter/12-09-2026.441.81.pdf",
+    "doc_date": "2026-12-09"
+   }
+  ],
+  "checked_on": "2026-12-15",
+  "confidence": "medium",
+  "summary": "Iowa adjusts the Medicaid direct care rate by a day-weighted PDPM nursing case-mix index each quarter.",
+  "snapshot_kind": "quarter_end",
+  "snapshot_md": [
+   "03-31",
+   "06-30",
+   "09-30",
+   "12-31"
+  ],
+  "medicaid_capture": {
+   "dep": [
+    "Counts",
+    "Depression moves the PDPM nursing group that Iowa Medicaid pays on."
+   ],
+   "rest": [
+    "Counts",
+    "Two or more restorative programs move the nursing group in reduced physical function."
+   ],
+   "iv": [
+    "No Medicaid change",
+    "Iowa Medicaid uses the nursing part of PDPM only."
+   ]
+  },
+  "foster_medicaid_check": "Depression, restorative and function items on Medicaid MDS before each quarter closes"
+ },
+ {
+  "code": "ID",
+  "state": "Idaho",
+  "status": "pdpm",
+  "components": "Not confirmed in a primary source. Secondary source: PDPM nursing and NTA components only.",
+  "cmi_basis": "Medicaid CMI (average weight of Medicaid residents on the picture date) adjusts direct care; facility-wide CMI (all residents, four quarters of the cost report period) normalizes direct care cost.",
+  "assessments_counted": "Most recent assessment for each Medicaid resident in the facility on the picture date; Medicaid status from MDS data.",
+  "picture_dates": "First day of the first month of each quarter (Jan 1, Apr 1, Jul 1, Oct 1); that quarter's picture date sets the next quarter's rate (e.g., April 1 sets July 1).",
+  "missing_assessment_rule": "A default classification exists for incomplete or inconsistent MDS data (rule text); the default group is not specified in sources read.",
+  "rate_update_frequency": "Rebased annually July 1; Medicaid CMI adjustment quarterly.",
+  "calculator": "Idaho Department of Health and Welfare, Medicaid Reimbursement Team (contractor not confirmed).",
+  "key_dates": [
+   {
+    "date": "2021-07-01",
+    "event": "SPA 21-0012 effective (approved 2023-12-11): quarterly Medicaid CMI on first-of-quarter picture date"
+   },
+   {
+    "date": "2025-07-01",
+    "event": "Temporary rule IDAPA 16.03.26 effective, still citing RUG-III; secondary source says PDPM effective this date"
+   },
+   {
+    "date": "2025-11-05",
+    "event": "Pending rule 16.03.26 published with Medicaid CMI based on PDPM classification"
+   },
+   {
+    "date": "2025-10-01",
+    "event": "CMS ended OSA; Idaho handling not confirmed"
+   }
+  ],
+  "mds_audits": "Department may retroactively adjust a rate for incorrect information and calculate an overpayment (excluding default-classified residents). Review frequency and penalties not found.",
+  "mds_nurse_points": [
+   "Only Medicaid residents present on the first day of the quarter count, using their most recent assessment, so keep assessments current before each picture date.",
+   "Medicaid status comes from the MDS; wrong Medicaid identifiers lead the Department to adjust the CMI and reset the rate.",
+   "Respond in writing when the Department sends rate-setting data for review, or it may use other data."
+  ],
+  "sources": [
+   {
+    "title": "CMS approval ID-21-0012, Attachment 4.19-D",
+    "url": "https://www.medicaid.gov/medicaid/spa/downloads/ID-21-0012.pdf",
+    "doc_date": "2023-12-11"
+   },
+   {
+    "title": "Idaho Administrative Bulletin Vol. 25-6, docket 16-0326-2501 temporary/proposed rule",
+    "url": "https://files.dfm.idaho.gov/dfm-admin-website/bulletin/2025/06.pdf",
+    "doc_date": "2025-06-04"
+   },
+   {
+    "title": "Idaho Administrative Bulletin Vol. 25-11, docket 16-0326-2501 pending rule",
+    "url": "https://files.dfm.idaho.gov/dfm-admin-website/bulletin/2025/11.pdf",
+    "doc_date": "2025-11-05"
+   },
+   {
+    "title": "CMS approval ID-23-0020 (NF supplemental payments before PDPM UPL)",
+    "url": "https://www.medicaid.gov/medicaid/spa/downloads/ID-23-0020.pdf",
+    "doc_date": "2024-03-27"
+   },
+   {
+    "title": "Idaho DHW Medicaid Nursing Facilities page",
+    "url": "https://healthandwelfare.idaho.gov/providers/idaho-medicaid-providers/medicaid-nursing-facilities",
+    "doc_date": "2026-06-29 (page update)"
+   },
+   {
+    "title": "Gravity Consulting Medicaid PDPM transitions guide (secondary, lead only)",
+    "url": "https://gravityconsulting.com/wp-content/uploads/2025/07/PDPM-Medicaid-State-by-State-Transititions-Guide.pdf",
+    "doc_date": "2025-07"
+   }
+  ],
+  "checked_on": "2026-12-15",
+  "confidence": "low",
+  "summary": "Idaho sets a quarterly Medicaid case-mix index from residents on the first day of each quarter, moving from RUG-III to PDPM.",
+  "snapshot_kind": "picture",
+  "snapshot_md": [
+   "01-01",
+   "04-01",
+   "07-01",
+   "10-01"
+  ],
+  "snapshot_note": "It sets the next quarter's rate."
+ },
+ {
+  "code": "IL",
+  "state": "Illinois",
+  "status": "pdpm",
+  "components": "PDPM nursing component only. CMS PDPM nursing weights as of 2022-03-01 multiplied by 0.7858 (rounded to four decimals); an Illinois default group with the PA1 weight. A Medicaid Access Adjustment ($4/day, through 2027-12-31) and staffing add-ons are also acuity-adjusted.",
+  "cmi_basis": "Facility-specific nursing component = arithmetic mean of resident-specific nursing components of Medicaid-enrolled residents (MMIS record 30 days before the rate period) present on the last day of the second quarter before the rate period. Statewide nursing base per diem $92.25 (from 2022-07-01) x facility average PDPM CMI x regional wage adjustor (floor 1.06).",
+  "assessments_counted": "OBRA assessments only (the assessment used for rate calculation must be identified as OBRA on the MDS); the ARD decides which MDS applies.",
+  "picture_dates": "Last day of the second calendar quarter before the rate quarter.",
+  "missing_assessment_rule": "Default group AA1 (weight equal to PA1) for missing or inaccurate resident identification, no current MDS for the quarter, failed CMS edits, or untimely submission.",
+  "rate_update_frequency": "Quarterly nursing component; facilities are told their rate before each quarter.",
+  "calculator": "Illinois Department of Healthcare and Family Services (HFS).",
+  "key_dates": [
+   {
+    "date": "2014-01-01",
+    "event": "RUG-IV 48-group nursing component begins"
+   },
+   {
+    "date": "2022-07-01",
+    "event": "PDPM nursing component adopted (Public Act 102-1035; SPA IL 22-0009, approved 2022-07-07); July 2022 quarter paid at RUG-IV"
+   },
+   {
+    "date": "2022-10-01",
+    "event": "Blend 80% RUG-IV / 20% PDPM"
+   },
+   {
+    "date": "2023-01-01",
+    "event": "Blend 60/40"
+   },
+   {
+    "date": "2023-04-01",
+    "event": "Blend 40/60"
+   },
+   {
+    "date": "2023-07-01",
+    "event": "Blend 20/80"
+   },
+   {
+    "date": "2023-10-01",
+    "event": "100% PDPM nursing component"
+   }
+  ],
+  "mds_audits": "Not confirmed in this research. HFS gives each facility the group assigned to each resident. No primary source on current Illinois MDS validation reviews or penalties was found.",
+  "mds_nurse_points": [
+   "Only OBRA assessments count; a PPS-only 5-day does not set the Medicaid nursing rate.",
+   "A Medicaid resident with no current MDS, a failed edit or a late submission drops to AA1, the lowest weight.",
+   "Illinois weights are the CMS nursing weights x 0.7858, so state rate figures will not match Medicare CMI tables."
+  ],
+  "sources": [
+   {
+    "title": "CMS approval and SPA pages, IL 22-0009 (PDPM nursing component, phase-in, default AA1)",
+    "url": "https://medicaid.gov/medicaid/spa/downloads/IL-22-0009.pdf",
+    "doc_date": "2022-07-07 (approval); effective 2022-07-01"
+   },
+   {
+    "title": "HFS Long Term Care reimbursement page (PDPM weights file, quarterly rate lists, CNA memos)",
+    "url": "https://hfs.illinois.gov/medicalproviders/medicaidreimbursement/ltc.html",
+    "doc_date": "accessed 2026-12-15 (rate lists to 10/29/2026)"
+   },
+   {
+    "title": "HFS PDPM Weights for rates 2022-07-01",
+    "url": "https://hfs.illinois.gov/content/dam/soi/en/web/hfs/sitecollectiondocuments/pdpmweightsforrates20220701.pdf",
+    "doc_date": "2022-07-01"
+   },
+   {
+    "title": "89 Ill. Adm. Code 147.310 (not readable: certificate error)",
+    "url": "https://www.ilga.gov/ftp/JCAR/AdminCode/089/089001470003100R.html",
+    "doc_date": "not read"
+   },
+   {
+    "title": "CMS approval, IL 26-0005 (appeals and staffing add-on language; no change to PDPM weights seen)",
+    "url": "https://www.medicaid.gov/medicaid/spa/downloads/IL-26-0005.pdf",
+    "doc_date": "effective 2026-01-01"
+   }
+  ],
+  "checked_on": "2026-12-15",
+  "confidence": "high",
+  "summary": "Illinois pays Medicaid on the PDPM nursing component, from Medicaid residents on a quarterly picture date.",
+  "snapshot_kind": "picture",
+  "snapshot_md": [
+   "03-31",
+   "06-30",
+   "09-30",
+   "12-31"
+  ],
+  "snapshot_note": "It sets the rate two quarters later.",
+  "medicaid_capture": {
+   "dep": [
+    "Counts",
+    "Depression moves the PDPM nursing group that Illinois Medicaid pays on."
+   ],
+   "rest": [
+    "Counts",
+    "Two or more restorative programs move the nursing group in reduced physical function."
+   ],
+   "iv": [
+    "No Medicaid change",
+    "Illinois Medicaid uses the nursing part of PDPM only."
+   ]
+  },
+  "foster_medicaid_check": "Depression, restorative and function items on Medicaid MDS before each Illinois picture date"
+ },
+ {
+  "code": "IN",
+  "state": "Indiana",
+  "status": "transitioning",
+  "components": "Current rates: RUG-IV-based Medicaid CMI calculated from the Optional State Assessment (OSA). PDPM nursing component is the reported target design (Medicare nursing CMIs in effect 2023-10-01, no low-needs group, IPAs valid) - consultant report, not confirmed in a primary source.",
+  "cmi_basis": "Facility-average CMI for Medicaid residents (all-resident average if no Medicaid residents), from Time-Weighted CMI Resident Roster reports. The all-resident CMI normalizes direct care costs.",
+  "assessments_counted": "Through the roster period ending 2025-08-31: the OSA completed with the same ARD as each federally required MDS. Under the planned PDPM design, IPAs would be valid (consultant report).",
+  "picture_dates": "Time-weighted (days-based) rosters, not a single picture date. Since July 1, 2024 the direct care component is adjusted biannually. MDS review periods are March 1 - August 31 and September 1 - end of February.",
+  "missing_assessment_rule": "Delinquent MDS assessments receive the delinquent classification defined in the MDS and Case Mix Index Supportive Documentation Manual (Myers and Stauffer). The current value of that class was not confirmed.",
+  "rate_update_frequency": "Biannual case-mix adjustment since 2024-07-01 (quarterly before). Reported for SFY 2027: one Medicaid CMI from MDS data 2024-09-01 to 2025-08-31 applies to both the 2026-07-01 and 2027-01-01 rate periods.",
+  "calculator": "Myers and Stauffer (state contractor for FSSA/OMPP) processes MDS data, produces preliminary and final CMI reports, and runs MDS reviews.",
+  "key_dates": [
+   {
+    "date": "2023-07-01",
+    "event": "New NF reimbursement rule 405 IAC 1-14.7 (SPA IN 23-001, approved 2024-02-27)"
+   },
+   {
+    "date": "2023-10-01",
+    "event": "OSA required with every federally required MDS (IHCP BT202341)"
+   },
+   {
+    "date": "2024-07-01",
+    "event": "Case-mix adjustment changes from quarterly to biannual; MDS review results applied prospectively"
+   },
+   {
+    "date": "2025-08-05",
+    "event": "IHCP BT2025115: OSA requirement ends; roster period ending 2025-08-31 is the last RUG-based CMI period; OSA not required for ARD 2025-09-15 and later"
+   },
+   {
+    "date": "2025-12-10",
+    "event": "Reported: first preliminary PDPM Time-Weighted CMI rosters (Q4 2025) posted, not used for payment (consultant report)"
+   },
+   {
+    "date": "2026-01-26",
+    "event": "Myers and Stauffer announcement 'Regarding Changes to Medicaid Rates and PDPM' (title seen; text not read)"
+   },
+   {
+    "date": "2027-07-01",
+    "event": "Reported target for PDPM rate setting (SFY 2028); not confirmed in a primary source"
+   }
+  ],
+  "mds_audits": "Yes. Myers and Stauffer performs periodic MDS reviews for all residents of Medicaid-certified NFs regardless of payer. Unsupported items are revised to the highest supported functioning level and the Medicaid CMI is recalculated. For rates before 2024-06-30, more than 20% unsupported assessments triggered an administrative component cut of 15%/20%/30%/50% for the 1st/2nd/3rd/4th+ consecutive review. From 2024-07-01, the CMI change is applied prospectively (review period Mar-Aug -> July 1 rate; Sep-Feb -> January 1 rate). Facilities have 15 calendar days to respond after the summary letter; reconsideration under 405 IAC 1-14.7.",
+  "mds_nurse_points": [
+   "The OSA is gone (not required for ARDs from 2025-09-15). Keep completing I0020, J2100 and O0400D on every MDS, as the state bulletin requires.",
+   "Check the preliminary PDPM rosters on the Indiana MDS Web Portal now; they show how residents will classify before PDPM is used for payment.",
+   "MDS reviews cover all payers; documentation must support each coded item or the CMI is lowered."
+  ],
+  "sources": [
+   {
+    "title": "IHCP Bulletin BT2025115 - Optional State Assessment requirement to be discontinued Aug. 31, 2025",
+    "url": "https://www.in.gov/medicaid/providers/files/bulletins/BT2025115.pdf",
+    "doc_date": "2025-08-05"
+   },
+   {
+    "title": "IHCP Long-Term Care provider reference module v8.0 (policies as of Aug. 1, 2025)",
+    "url": "https://www.in.gov/medicaid/providers/files/modules/long-term-care.pdf",
+    "doc_date": "2026-05-12"
+   },
+   {
+    "title": "Indiana SPA TN 23-001 / 405 IAC 1-14.7 (Attachment 4.19-D)",
+    "url": "https://in.gov/fssa/ompp/files/IN-23-0011.pdf",
+    "doc_date": "2024-02-27 (approval); effective 2023-07-01"
+   },
+   {
+    "title": "Myers and Stauffer - Indiana Long-Term Care provider page (announcement list)",
+    "url": "https://myersandstauffer.com/provider-resources/indiana/indiana-long-term-care/",
+    "doc_date": "accessed 2026-12-15"
+   },
+   {
+    "title": "HTS Therapy - Indiana Medicaid rates are shifting, and PDPM is just around the corner (consultant lead only)",
+    "url": "https://www.htstherapy.com/indiana-medicaid-rates-are-shifting-and-pdpm-is-just-around-the-corner/",
+    "doc_date": "2026-02-24"
+   }
+  ],
+  "checked_on": "2026-12-15",
+  "confidence": "low",
+  "summary": "Indiana still pays on a RUG-IV score from the last OSA data. PDPM manuals took effect in 2026, and the first PDPM-paid rates are expected July 1, 2027.",
+  "snapshot_kind": "unknown"
+ },
+ {
+  "code": "KS",
+  "state": "Kansas",
+  "status": "pdpm",
+  "components": "PDPM nursing component only, 25 groups. CMI translation uses the CMS weights effective 2019-10-01 (the original PDPM nursing CMIs).",
+  "cmi_basis": "Facility average. Medicaid CMI = simple average for residents whose Medicaid per diem status is known on the first day of the quarter or at any point in the prior quarter (hospice included); ventilator residents with extra payment excluded. Facility-wide average also computed. Direct Health Care cost x (facility Medicaid CMI / statewide average CMI); statewide average 1.2921 for SFY 2026.",
+  "assessments_counted": "Most current completed and submitted assessment on the first day of each calendar quarter (assessment types not listed in the notice).",
+  "picture_dates": "First day of each calendar quarter (January 1, April 1, July 1, October 1).",
+  "missing_assessment_rule": "Assessments that cannot be classified get the lowest CMI in the state.",
+  "rate_update_frequency": "Semiannual: July 1 rates use the January 1 and April 1 cut-offs; January 1 rates use the July 1 and October 1 cut-offs.",
+  "calculator": "Kansas Department for Aging and Disability Services (KDADS) with KDHE Division of Health Care Finance.",
+  "key_dates": [
+   {
+    "date": "2023-10-01",
+    "event": "CMS removes Section G items; RUG classification no longer possible for later assessments (KDADS FAQ, via search)"
+   },
+   {
+    "date": "2024-01-01",
+    "event": "Rates use RUG-based CMI from the July 1 and October 1, 2023 snapshots (KDADS FAQ, via search)"
+   },
+   {
+    "date": "2024-07-01",
+    "event": "PDPM nursing component used for case mix with SFY 2025 rebase"
+   },
+   {
+    "date": "2025-07-01",
+    "event": "SFY 2026 rates (Kansas Register notice 2025-06-12; SPA KS 25-0017 approved 2025-12-01)"
+   }
+  ],
+  "mds_audits": "Not confirmed. KDADS sends resident listings before rates are final so providers can review and correct them. No primary source on Kansas MDS validation audits was found.",
+  "mds_nurse_points": [
+   "The assessment on file on the first day of each quarter sets the resident's CMI for that quarter's snapshot.",
+   "Check the resident listing before rates are finalized; payer status (Medicaid known at the snapshot or in the prior quarter) changes the Medicaid CMI.",
+   "Case-mix-adjusted nurse staffing also feeds the Kansas incentive factor."
+  ],
+  "sources": [
+   {
+    "title": "Kansas Register Vol. 43 No. 23 - Notice of Final NF Medicaid Rates SFY 2025; methodology",
+    "url": "https://kssos.org/publications/register/Volume-43/Issues/Issue-23/06-06-24-52191.html",
+    "doc_date": "2024-06-06"
+   },
+   {
+    "title": "Kansas Register Vol. 44 No. 24 - Notice of Final NF Medicaid Rates SFY 2026",
+    "url": "https://sos.ks.gov/publications/Register/Volume-44/Issues/Issue-24/06-12-25-53235.html",
+    "doc_date": "2025-06-12"
+   },
+   {
+    "title": "CMS approval and SPA pages, KS 25-0017 (SFY 2026 rates, case mix schedule)",
+    "url": "https://www.medicaid.gov/medicaid/spa/downloads/KS-25-0017.pdf",
+    "doc_date": "2025-12-01 (approval); effective 2025-07-01"
+   },
+   {
+    "title": "KDADS PDPM FAQ (403 to automated fetch; seen via search snippet)",
+    "url": "https://kdads.ks.gov/home/showpublisheddocument/1132/638519011050800000",
+    "doc_date": "not read"
+   }
+  ],
+  "checked_on": "2026-12-15",
+  "confidence": "high",
+  "summary": "Kansas adjusts Medicaid rates by the PDPM nursing case mix of Medicaid residents on the first day of each quarter.",
+  "snapshot_kind": "picture",
+  "snapshot_md": [
+   "01-01",
+   "04-01",
+   "07-01",
+   "10-01"
+  ],
+  "medicaid_capture": {
+   "dep": [
+    "Counts",
+    "Depression moves the PDPM nursing group that Kansas Medicaid pays on."
+   ],
+   "rest": [
+    "Counts",
+    "Two or more restorative programs move the nursing group in reduced physical function."
+   ],
+   "iv": [
+    "No Medicaid change",
+    "Kansas Medicaid uses the nursing part of PDPM only."
+   ]
+  },
+  "foster_medicaid_check": "Depression, restorative and function items on Medicaid MDS before each Kansas picture date"
+ },
+ {
+  "code": "KY",
+  "state": "Kentucky",
+  "status": "pdpm",
+  "components": "PDPM nursing component only. CMI version not stated in the regulation.",
+  "cmi_basis": "Medicaid MDS data, time-weighted average over each calendar quarter (days each MDS record is active), applied to the case-mix adjustable portion of the standard price.",
+  "assessments_counted": "MDS item sets transmitted to CMS, extracted on the last day of each calendar quarter; revisions accepted until the last day of the next quarter.",
+  "picture_dates": "None (time-weighted); extraction on the last day of each calendar quarter; new rate on the first day of the second quarter after extraction.",
+  "missing_assessment_rule": null,
+  "rate_update_frequency": "CMI quarterly; standard price inflated each July 1; rebased July 1, 2024 and at least every four years.",
+  "calculator": "Kentucky Department for Medicaid Services.",
+  "key_dates": [
+   {
+    "date": "2024-07-01",
+    "event": "PDPM phase-in: 25% PDPM / 75% RUG-III"
+   },
+   {
+    "date": "2024-10-01",
+    "event": "50% / 50%"
+   },
+   {
+    "date": "2025-01-01",
+    "event": "75% / 25%"
+   },
+   {
+    "date": "2025-04-01",
+    "event": "100% PDPM CMI"
+   },
+   {
+    "date": "2025-07-01",
+    "event": "CMI recalculated from MDS review findings starting with rates on this date"
+   },
+   {
+    "date": "2026-01-22",
+    "event": "Current 907 KAR 1:065 effective"
+   }
+  ],
+  "mds_audits": "Yes. Department review of a stratified random sample (greater of 30% of Medicaid residents or 15 assessments). Sanctions per patient day by accuracy: 65-79% $0.50; 40-64% $0.60; under 40% $0.70. CMI recalculated from findings (from 7/1/2025 rates). Suspected alteration referred to OIG. Reconsideration within 10 business days; only documentation given before the exit conference counts.",
+  "mds_nurse_points": [
+   "Only the PDPM nursing group drives Kentucky Medicaid case mix.",
+   "MDS corrections for a quarter must reach CMS by the last day of the following quarter.",
+   "An unsupported MDS can bring both a per-day sanction and a recalculated (lower) CMI."
+  ],
+  "sources": [
+   {
+    "title": "907 KAR 1:065 Payments for price-based nursing facility services (current)",
+    "url": "https://apps.legislature.ky.gov/law/kar/titles/907/001/065/",
+    "doc_date": "2026-01-22"
+   },
+   {
+    "title": "Kentucky DMS public notice: Long Term Care (RUG-III to PDPM)",
+    "url": "https://chfs.ky.gov/agencies/dms/Documents/PublicNoticeLongTermCare.pdf",
+    "doc_date": "2024-06-05"
+   }
+  ],
+  "checked_on": "2026-12-15",
+  "confidence": "high",
+  "summary": "Kentucky adjusts the Medicaid rate by a time-weighted PDPM nursing case mix each quarter, at 100% since April 1, 2025.",
+  "snapshot_kind": "quarter_end",
+  "snapshot_md": [
+   "03-31",
+   "06-30",
+   "09-30",
+   "12-31"
+  ],
+  "snapshot_note": "Each quarter sets the rate two quarters later.",
+  "medicaid_capture": {
+   "dep": [
+    "Counts",
+    "Depression moves the PDPM nursing group that Kentucky Medicaid pays on."
+   ],
+   "rest": [
+    "Counts",
+    "Two or more restorative programs move the nursing group in reduced physical function."
+   ],
+   "iv": [
+    "No Medicaid change",
+    "Kentucky Medicaid uses the nursing part of PDPM only."
+   ]
+  },
+  "foster_medicaid_check": "Depression, restorative and function items on Medicaid MDS before each quarter closes"
+ },
+ {
+  "code": "LA",
+  "state": "Louisiana",
+  "status": "pdpm",
+  "components": "All five PDPM components blended: Nursing 50%, PT 15%, OT 15%, NTA 12%, SLP 8%. CMI weights: CMS FY2025 SNF PPS final rule (CMS-1802-F) Table 5, effective 2024-10-01. Standard CMS PDPM grouping (full 25 nursing CMGs, no collapse).",
+  "cmi_basis": "Facility-wide (all payers), time-weighted (day-weighted) blended average CMI per calendar quarter; applied to the direct care and care related (DCCR) component. Sample report includes Medicaid, Medicare and other payer residents.",
+  "assessments_counted": "Completed, transmitted and accepted MDS records; PDPM items required on OBRA comprehensive (NC) and quarterly (NQ) since 2021-01-01. Sample report shows NC, NQ, ND (discharge) and NT (entry tracking) records. Use of PPS-only assessments not confirmed.",
+  "picture_dates": "Time-weighted over each calendar quarter (each assessment's CMI applies for its days). Two-quarter lag: Jan-Mar MDS sets July 1 rates; Apr-Jun sets Oct 1; Jul-Sep sets Jan 1; Oct-Dec sets Apr 1.",
+  "missing_assessment_rule": "Not confirmed. Report shows a BC1 row at the lowest CMI in each component, which suggests a default group for unclassifiable records.",
+  "rate_update_frequency": "Quarterly",
+  "calculator": "Myers and Stauffer LC for the Louisiana Department of Health (case-mix portal lacasemixreports.mslc.com)",
+  "key_dates": [
+   {
+    "date": "2021-01-01",
+    "event": "PDPM MDS items required on all OBRA NC and NQ assessments"
+   },
+   {
+    "date": "2023-10-01",
+    "event": "OSA required to keep RUG-III classification"
+   },
+   {
+    "date": "2025-01-13",
+    "event": "LDH memo announces PDPM for dates of service from 2025-07-01; shadow PDPM rates for Jan and Apr 2025 quarters"
+   },
+   {
+    "date": "2025-04-01",
+    "event": "OSA no longer required for target dates on or after this date"
+   },
+   {
+    "date": "2025-07-01",
+    "event": "PDPM case mix effective (based on Q1 2025 MDS); 18-month phase-in starts: DCCR change limited to +/- $5 per day vs RUG-III; DCCR floor 90% instead of 94%"
+   },
+   {
+    "date": "2026-09-01",
+    "event": "Documentation Improvement Plan (DIP) memo date"
+   },
+   {
+    "date": "2026-10-01",
+    "event": "Revised PDPM Supportive Documentation Requirements guide effective"
+   },
+   {
+    "date": "2026-12-31",
+    "event": "Scheduled end of the +/- $5 phase-in corridor"
+   }
+  ],
+  "mds_audits": "Yes. Myers and Stauffer case-mix documentation reviews (remote review process) check MDS records used for rate setting against state Supportive Documentation Requirements; MDS used for rates on or after 2025-07-01 are reviewed under PDPM SDR. A Documentation Improvement Plan (DIP) process was updated in 2026. Review frequency, error thresholds and penalties not confirmed.",
+  "mds_nurse_points": [
+   "All five PDPM components count in Louisiana, not just nursing: PT/OT (30% together), SLP (8%) and NTA (12%) coding all change the facility CMI.",
+   "The CMI is time-weighted across all residents and all payers, so every accepted assessment and its effective days matter; MDS from one quarter sets the rate two quarters later.",
+   "Every item that can affect the rate must be supported by the documentation listed in the Louisiana PDPM SDR guide (new version effective 2026-10-01); unsupported items can be changed in a case-mix review."
+  ],
+  "sources": [
+   {
+    "title": "LDH memo: PDPM transition (hosted by Myers and Stauffer)",
+    "url": "https://myersandstauffer.com/documents/LA/NF/CaseMix/Cost%20Report%20and%20Rate%20Setting%20Resources/PDPM%20Transition%20Memo%20Jan%202025%20final.pdf",
+    "doc_date": "2025-01-13"
+   },
+   {
+    "title": "Louisiana Nursing Facility PDPM Transition FAQ, Version 1.1",
+    "url": "https://myersandstauffer.com/documents/LA/NF/CaseMix/Cost%20Report%20and%20Rate%20Setting%20Resources/FAQ%20LA%20PDPM%20Transition%20V1.1.pdf",
+    "doc_date": "2025-05-13"
+   },
+   {
+    "title": "Myers and Stauffer: Louisiana Nursing Facility Case-Mix and Related Services",
+    "url": "https://myersandstauffer.com/provider-resources/louisiana/louisiana-nursing-facility-case-mix-and-related-services/",
+    "doc_date": "2026-10-21"
+   },
+   {
+    "title": "SDR PDPM User Guide Final, effective 10-1-2026 (listed, not read)",
+    "url": "https://myersandstauffer.com/documents/LA/NF/CaseMix/MDS%20and%20Documentation%20Review%20Resources/Supportive%20Documentation%20Requirements/SDR%20PDPM%20User%20Guide%20Final%20%E2%80%93%20Effective%2010-1-2026%20-%20Clean%20Copy.pdf",
+    "doc_date": "2026-10-01"
+   }
+  ],
+  "checked_on": "2026-12-15",
+  "confidence": "high",
+  "summary": "Louisiana sets Medicaid rates from all five PDPM components, averaged over each quarter, since July 1, 2025.",
+  "snapshot_kind": "quarter_end",
+  "snapshot_md": [
+   "03-31",
+   "06-30",
+   "09-30",
+   "12-31"
+  ],
+  "snapshot_note": "Each quarter sets the rate two quarters later.",
+  "medicaid_capture": {
+   "dep": [
+    "Counts",
+    "Depression moves the PDPM nursing group that Louisiana Medicaid pays on."
+   ],
+   "rest": [
+    "Counts",
+    "Two or more restorative programs move the nursing group in reduced physical function."
+   ],
+   "iv": [
+    "Counts",
+    "Louisiana Medicaid scores NTA points as well as nursing."
+   ]
+  },
+  "foster_medicaid_check": "Nursing and NTA items on Medicaid MDS before each quarter closes"
+ },
+ {
+  "code": "MA",
+  "state": "Massachusetts",
+  "status": "pdpm",
+  "components": "PDPM nursing component only. 25 PDPM nursing HIPPS groups (A=ES3 to Y=PA1) each with a fixed nursing standard payment; table lists PDPM nursing CMI '(2024)' values from ES3 3.84 to PA1 0.62.",
+  "cmi_basis": "Resident-specific. The daily nursing standard payment follows the member's PDPM nursing category; a flat operating standard payment ($127.26 from 10/1/2025) and other parts are added. Facility average PDPM nursing case mix (CY2024) is used only for the Nursing Standard Payment Adjustment for pediatric and High Medicaid (75%+) facilities.",
+  "assessments_counted": "OBRA MDS 3.0 assessments per MassHealth bulletins (admission, quarterly, annual, significant change per Bulletin 181 excerpt). Entry tracking (01) and death-in-facility (12) do not affect payment. MDS must carry MassHealth provider ID and member ID. Full timetable not verified.",
+  "picture_dates": "None; payment follows the member's current MDS category.",
+  "missing_assessment_rule": null,
+  "rate_update_frequency": "Payment table set by regulation each rate year (October 1); a member's category changes with each new assessment.",
+  "calculator": "EOHHS sets rates in 101 CMR 206.00; MassHealth assigns the member category from MDS and posts weekly MDS Submission Success and Error reports.",
+  "key_dates": [
+   {
+    "date": "2023-10-01",
+    "event": "MassHealth moves from MMQ to CMS OBRA MDS 3.0 for fee-for-service payment (per bulletin excerpts; month only confirmed)."
+   },
+   {
+    "date": "2024-10-01",
+    "event": "Nursing standard payments by PDPM nursing HIPPS code using the 2022 PDPM nursing CMI (per search excerpt of earlier rule text)."
+   },
+   {
+    "date": "2025-10-01",
+    "event": "101 CMR 206.04 table with '(2024)' PDPM nursing CMIs effective."
+   },
+   {
+    "date": "2026-01-26",
+    "event": "Nursing Facility Bulletin 197 effective (per excerpt)."
+   },
+   {
+    "date": "2026-07-01",
+    "event": "Bulletin 201 supersedes Bulletin 197."
+   },
+   {
+    "date": "2026-09-25",
+    "event": "Emergency adoption of 101 CMR 206.00 filed (contents not read)."
+   },
+   {
+    "date": "2026-10-01",
+    "event": "Bulletin 205 (dated November 2026) supersedes Bulletin 201."
+   }
+  ],
+  "mds_audits": "Bulletin 198 excerpt says facilities are audited twice a year at the same time as the MDS audit under Bulletin 197. Method and penalties not verified.",
+  "mds_nurse_points": [
+   "Each resident's PDPM nursing group sets that resident's MassHealth daily nursing payment, so each new assessment can change payment.",
+   "Put the MassHealth provider ID and member ID on the MDS; records without them need a modification before they count.",
+   "Check the weekly MDS Submission Success and Error reports."
+  ],
+  "sources": [
+   {
+    "title": "101 CMR 206.00 Standard Payments to Nursing Facilities (Secretary of the Commonwealth copy)",
+    "url": "https://www.sec.state.ma.us/reg_pub/pdf/100/101206.pdf",
+    "doc_date": "2025-10-01"
+   },
+   {
+    "title": "MassHealth Nursing Facility Bulletin 205 (search excerpt only)",
+    "url": "https://www.mass.gov/doc/nursing-facility-bulletin-205-updates-to-instructions-for-nursing-facility-fee-for-service-payments-minimum-data-set-mds-30-assessments/download",
+    "doc_date": "2026-11"
+   },
+   {
+    "title": "MassHealth Nursing Facility Bulletin 197 (search excerpt only)",
+    "url": "https://www.mass.gov/doc/nursing-facility-bulletin-197-updates-to-transition-to-cms-obra-mds-30-assessments-for-nursing-facility-fee-for-service-payments-0/download",
+    "doc_date": "2026-01"
+   },
+   {
+    "title": "Emergency adoption of 101 CMR 206.00 filed September 25, 2026 (listing only)",
+    "url": "https://www.mass.gov/doc/emergency-adoption-date-filed-september-25-2026-12/download",
+    "doc_date": "2026-09-25"
+   }
+  ],
+  "checked_on": "2026-12-15",
+  "confidence": "medium",
+  "summary": "MassHealth pays each resident a nursing rate by PDPM nursing group, under a 25-row payment table.",
+  "snapshot_kind": "per_resident",
+  "medicaid_capture": {
+   "dep": [
+    "Counts",
+    "Depression moves the PDPM nursing group that Massachusetts Medicaid pays on."
+   ],
+   "rest": [
+    "Counts",
+    "Two or more restorative programs move the nursing group in reduced physical function."
+   ],
+   "iv": [
+    "No Medicaid change",
+    "Massachusetts Medicaid uses the nursing part of PDPM only."
+   ]
+  },
+  "foster_medicaid_check": "Depression, restorative and function items on every Medicaid MDS, since each one sets that resident's rate"
+ },
+ {
+  "code": "MD",
+  "state": "Maryland",
+  "status": "pdpm",
+  "components": "PDPM nursing component only, CMS PDPM nursing CMIs (ES3 3.84 to PA1 0.62) per proposed COMAR 10.09.10.31.",
+  "cmi_basis": "Facility average Medicaid CMI from prior calendar quarters (time-weighted resident roster) adjusts the Nursing Service rate component; a Medicaid CMI equalizer keeps aggregate spending neutral for the October, January and April quarters.",
+  "assessments_counted": null,
+  "picture_dates": "Quarterly, time-weighted roster; no single picture date.",
+  "missing_assessment_rule": "A delinquent MDS gets the lowest CMI in the PDPM system (replaces the RUG 'BC1' rule).",
+  "rate_update_frequency": "Quarterly.",
+  "calculator": "Myers and Stauffer (resident roster and CMI files); Telligen (Utilization Control Agent) does MDS validation; MDH Office of Long Term Services and Supports sets rates.",
+  "key_dates": [
+   {
+    "date": "2023-10-01",
+    "event": "Section GG replaces Section G; MDH says PDPM data replaced RUG data for CMI."
+   },
+   {
+    "date": "2024-07-01",
+    "event": "Educational MDS validation audits begin (no penalties through 6/30/2025)."
+   },
+   {
+    "date": "2025-01-01",
+    "event": "Rates: 75% RUG-based CMI / 25% PDPM-based CMI."
+   },
+   {
+    "date": "2025-04-01",
+    "event": "Rates: 50% RUG / 50% PDPM."
+   },
+   {
+    "date": "2025-07-01",
+    "event": "Rates: 100% PDPM; MDS validation penalties start."
+   },
+   {
+    "date": "2025-07-21",
+    "event": "Nursing Home Transmittal No. 301 on MDS validation."
+   },
+   {
+    "date": "2026-04-17",
+    "event": "Maryland Register proposal 26-014-P to codify PDPM in COMAR 10.09.10 (comments to 2026-05-18)."
+   }
+  ],
+  "mds_audits": "Telligen annual audit: sample = greater of 20% of occupied beds or 20 assessments from the 90 days before the request, stratified by PDPM domain; no MDS changes after the request. Negative error rate >20% = corrective action plan and penalty audit about 2 months later on 100% of Medicaid residents (>40% on first sample goes straight to penalty audit). If still >20%: rate cut for two quarters based on the CMI change, facility pays the audit cost, findings sent to OHCQ; repeat about every 6 months until passed. Appeals to the Office of Administrative Hearings.",
+  "mds_nurse_points": [
+   "Only the PDPM nursing component sets the Maryland Medicaid CMI, using CMS nursing CMIs.",
+   "A delinquent MDS gets the lowest PDPM CMI.",
+   "After Telligen requests records (15th of the prior month), MDS changes are not accepted; a negative error rate above 20% leads to a penalty audit."
+  ],
+  "sources": [
+   {
+    "title": "Maryland Register proposal 26-014-P, COMAR 10.09.10",
+    "url": "https://health.maryland.gov/regs/SiteAssets/Lists/Accordion/NewForm/10.09.10%20Maryland%20Register.pdf",
+    "doc_date": "2026-04-17"
+   },
+   {
+    "title": "Maryland Nursing Home Transmittal No. 301 (PT 02-26), MDS Validation",
+    "url": "https://health.maryland.gov/mmcp/provider/Documents/transmittals/PT02-26Minimum_Data_Set_Validation_7.1.25.pdf",
+    "doc_date": "2025-07-21"
+   },
+   {
+    "title": "COMAR 10.09.10.12 (search excerpt)",
+    "url": "https://regulations.justia.com/states/maryland/title-10/part-2/subtitle-09/chapter-10-09-10/section-10-09-10-12",
+    "doc_date": null
+   },
+   {
+    "title": "MD Time-Weighted CMI Resident Roster User Guide (title only)",
+    "url": "https://dhmh.maryland.gov/mmcp/Documents/MD%20-%20Time-Weighted%20CMI%20Resident%20Roster%20User%20Guide%20-%20March%202020.pdf",
+    "doc_date": "2020-03"
+   }
+  ],
+  "checked_on": "2026-12-15",
+  "confidence": "high",
+  "summary": "Maryland pays the Medicaid nursing rate on the PDPM nursing component, averaged over each quarter, since July 1, 2025.",
+  "snapshot_kind": "quarter_end",
+  "snapshot_md": [
+   "03-31",
+   "06-30",
+   "09-30",
+   "12-31"
+  ],
+  "medicaid_capture": {
+   "dep": [
+    "Counts",
+    "Depression moves the PDPM nursing group that Maryland Medicaid pays on."
+   ],
+   "rest": [
+    "Counts",
+    "Two or more restorative programs move the nursing group in reduced physical function."
+   ],
+   "iv": [
+    "No Medicaid change",
+    "Maryland Medicaid uses the nursing part of PDPM only."
+   ]
+  },
+  "foster_medicaid_check": "Depression, restorative and function items on Medicaid MDS before each quarter closes"
+ },
+ {
+  "code": "ME",
+  "state": "Maine",
+  "status": "pdpm",
+  "components": "PDPM nursing component only, with MaineCare standardized (Maine-specific) case-mix weights based on CMS PDPM nursing weights (billing guide cites CMS 2023 weights), limited to two decimals.",
+  "cmi_basis": "Rule summary says the nursing component sets each member's case-mix index (likely resident-specific) inside a new Direct Care Rate and Routine Care price structure with three-year guardrails. Exact formula not verified.",
+  "assessments_counted": null,
+  "picture_dates": null,
+  "missing_assessment_rule": "Maine documentation guidelines: if I0020/I0020B and J2100 are not completed, the record gets an inaccurate nursing-only class or is categorized as BC1 (unclassifiable). Claim default for a missing assessment not verified.",
+  "rate_update_frequency": null,
+  "calculator": "Office of MaineCare Services (rate setting and Case Mix Team).",
+  "key_dates": [
+   {
+    "date": "2024-12-23",
+    "event": "Notice of Section 67 reimbursement methodology change posted."
+   },
+   {
+    "date": "2025-01-01",
+    "event": "New Section 67 methodology effective; PDPM nursing group billing starts."
+   },
+   {
+    "date": "2025-01-30",
+    "event": "MaineCare standardized PDPM nursing case-mix weights table posted."
+   },
+   {
+    "date": "2025-02-01",
+    "event": "Emergency Section 67 rule effective (per search excerpt)."
+   },
+   {
+    "date": "2025-10-01",
+    "event": "Updated PDPM documentation guidelines apply to ARDs on/after this date (updated 10/8/2025)."
+   }
+  ],
+  "mds_audits": "Case Mix Team quality reviews every 3-8 months (average 6), on site or remote; sample 24% of MaineCare residents. Error rate 34% to <37% = 2% sanction; 37% to <41% = 5%; 41% to <45% = 7%; 45%+ = 10%; 10% if requested reassessments not done in 14 days. Sanction cuts the direct care rate for one quarter. Corrections due within 14 days of exit conference; informal review request within 60 days.",
+  "mds_nurse_points": [
+   "Complete I0020B and J2100 on every assessment, or the record can fall to an unclassifiable (BC1) or inaccurate nursing group.",
+   "No documentation is accepted after the review exit conference. Have records organized and ready.",
+   "Conflicting documentation in the look-back period counts as unsupported; Maine standards can be stricter than the RAI manual."
+  ],
+  "sources": [
+   {
+    "title": "MaineCare Rate System Reform page (Section 67 items)",
+    "url": "https://www1.maine.gov/dhhs/oms/providers/mainecare-rate-system-reform",
+    "doc_date": null
+   },
+   {
+    "title": "Notice of MaineCare Reimbursement Methodology Change, Section 67",
+    "url": "https://www1.maine.gov/dhhs/about/rulemaking/notice-mainecare-reimbursement-methodology-change-mainecare-benefits-manual-chapter-iii-section-67-2024-12",
+    "doc_date": "2024-12-23"
+   },
+   {
+    "title": "MaineCare Benefits Manual Ch. III Section 67 rulemaking page (search excerpt only)",
+    "url": "https://www.maine.gov/dhhs/about/rulemaking/mainecare-benefits-manual-chapter-iii-section-67-principles-reimbursement-nursing-facilities-2025-04-15",
+    "doc_date": "2025-04-15"
+   },
+   {
+    "title": "OMS Case Mix Team Documentation Guidelines, PDPM Nursing Group Payment Methodology",
+    "url": "https://www.mehca.org/Files/QualityRegs/Moe/MDS/Maine_Doc_Guidelines_10.01.25_final.pdf",
+    "doc_date": "2025-10-08"
+   }
+  ],
+  "checked_on": "2026-12-15",
+  "confidence": "medium",
+  "summary": "Maine pays MaineCare on the PDPM nursing component, with Maine weights, since January 1, 2025.",
+  "snapshot_kind": "unknown",
+  "medicaid_capture": {
+   "dep": [
+    "Counts",
+    "Depression moves the PDPM nursing group that Maine Medicaid pays on."
+   ],
+   "rest": [
+    "Counts",
+    "Two or more restorative programs move the nursing group in reduced physical function."
+   ],
+   "iv": [
+    "No Medicaid change",
+    "Maine Medicaid uses the nursing part of PDPM only."
+   ]
+  }
+ },
+ {
+  "code": "MI",
+  "state": "Michigan",
+  "status": "no_case_mix",
+  "components": "None for standard nursing facilities. Facility-specific per diem from annual Medicaid cost reports (variable and plant cost components with limits, plus add-ons).",
+  "cmi_basis": null,
+  "assessments_counted": null,
+  "picture_dates": null,
+  "missing_assessment_rule": null,
+  "rate_update_frequency": "Annual, from facility cost reports, with cost settlement.",
+  "calculator": "MDHHS Long-Term Care Reimbursement Division and LTC Audit Division.",
+  "key_dates": [
+   {
+    "date": "2019-11",
+    "event": "Auditor General recommends that MDHHS re-evaluate its cost-based NF methodology"
+   },
+   {
+    "date": "2026-07",
+    "event": "Auditor General follow-up: reform not funded (FY2024, FY2025), not requested for FY2026; MDHHS keeps the cost-based method"
+   }
+  ],
+  "mds_audits": "No Medicaid case-mix MDS audits apply, because rates are not case-mix adjusted.",
+  "mds_nurse_points": [
+   "MDS coding does not change the standard Michigan Medicaid NF per diem; it still drives Medicare, Medicare Advantage and quality measures.",
+   "A Michigan bulletin defines PDPM for setting 'Class VII' facility rates; check whether your facility is in that class."
+  ],
+  "sources": [
+   {
+    "title": "Michigan Office of the Auditor General follow-up report 391-0570-18F, Administration of Medicaid Payments to Nursing Facilities",
+    "url": "https://audgen.michigan.gov/wp-content/uploads/2026/07/r391057018F-32865.pdf",
+    "doc_date": "2026-07"
+   },
+   {
+    "title": "MDHHS nursing facilities billing and reimbursement page (403 to automated fetch; not read)",
+    "url": "https://www.michigan.gov/mdhhs/doing-business/providers/providers/billingreimbursement/nursing-facilities",
+    "doc_date": "not read"
+   }
+  ],
+  "checked_on": "2026-12-15",
+  "confidence": "high",
+  "summary": "Michigan pays a facility-specific Medicaid rate from cost reports, with no MDS case mix.",
+  "snapshot_kind": "none",
+  "medicaid_capture": {
+   "dep": [
+    "No Medicaid change",
+    "Michigan Medicaid does not move with the MDS."
+   ],
+   "iv": [
+    "No Medicaid change",
+    "Michigan Medicaid does not move with the MDS."
+   ],
+   "rest": [
+    "No Medicaid change",
+    "Michigan Medicaid does not move with the MDS."
+   ]
+  }
+ },
+ {
+  "code": "MN",
+  "state": "Minnesota",
+  "status": "transitioning",
+  "components": "PDPM nursing component only, 25 groups, hierarchical classification (first qualifying group), plus penalty class AAA (0.62) and default class DDF (1.00). CMIs in the SPA: ES3 3.84 down to PA1 0.62 (these match the CMS nursing CMIs used since FY2023).",
+  "cmi_basis": "Resident-specific classification and rate (each resident's class weight), with a facility-level phase-in adjustment computed from the medical assistance (MA) facility average case mix index under RUG-IV and PDPM.",
+  "assessments_counted": "OBRA assessments: admission (by day 14), annual, significant change and quarterly, plus significant corrections and modifications. A facility may instead elect a DDF default (CMI 1.0) for all stays under 14 days.",
+  "picture_dates": "None (resident-specific). Classification effective on the admission day for admission assessments, on the ARD for significant change assessments, and on the first day of the month after the ARD for annual and quarterly assessments.",
+  "missing_assessment_rule": "An assessment not completed or submitted within 7 days of the schedule gets class AAA, the lowest rate for the facility, from the admission day or due date until the first of the month after submission. Short stays without an admission assessment get CMI 1.0 (DDF) under the annual election.",
+  "rate_update_frequency": "Resident class changes with each assessment; facility rates are set each January 1 rate year; blend percentages change each January 1 through 2028.",
+  "calculator": "Minnesota Department of Health (MDH) classifies residents and audits; Department of Human Services (DHS) sets rates.",
+  "key_dates": [
+   {
+    "date": "2012-01-01",
+    "event": "RUG-IV 48-group classes begin"
+   },
+   {
+    "date": "2025-07-01",
+    "event": "MDH classification notices show both RUG-IV and PDPM for ARDs from this date (MDH transition material, via search)"
+   },
+   {
+    "date": "2025-09-30",
+    "event": "CMS ends OSA support; RUG classification only for ARDs on or before this date (Minn. Stat. 144.0724)"
+   },
+   {
+    "date": "2025-10-01",
+    "event": "PDPM classification for ARDs from this date; blend 75% RUG-IV / 25% PDPM MA rate through 2026-12-31"
+   },
+   {
+    "date": "2026-08-11",
+    "event": "CMS approves SPA MN 26-0005 (effective 2026-01-01)"
+   },
+   {
+    "date": "2027-01-01",
+    "event": "Blend 50/50"
+   },
+   {
+    "date": "2028-01-01",
+    "event": "Blend 25/75"
+   },
+   {
+    "date": "2029-01-01",
+    "event": "Phase-in section (256R.531) expires; full PDPM"
+   }
+  ],
+  "mds_audits": "Yes. MDH runs desk and on-site audits (may be unannounced), normally annual (every two years if two successive audits show 5% or less change). Stratified sample of 15% (minimum 10 assessments), expanded at more than 20% change; at 35% or more MDH may audit all assessments. Special audit triggers include late submissions and atypical coding. Incorrect classes are changed. Facilities and residents may request reconsideration within 30 days; MDH decides within 15 business days.",
+  "mds_nurse_points": [
+   "Quarterly and annual assessments change the rate on the first of the next month; significant change assessments change it on the ARD, so time SCSAs carefully.",
+   "A late assessment (more than 7 days past due) pays at AAA, the facility's lowest rate, until the first of the month after submission.",
+   "Minnesota uses hierarchical PDPM nursing classification; the depression split (PHQ) and GG function score drive the group within each category."
+  ],
+  "sources": [
+   {
+    "title": "Minn. Stat. 256R.531 - PDPM phase-in",
+    "url": "https://www.revisor.mn.gov/statutes/2025/cite/256R.531",
+    "doc_date": "2025"
+   },
+   {
+    "title": "Minn. Stat. 144.0724 - Resident reimbursement classification",
+    "url": "https://www.revisor.mn.gov/statutes/?id=144.0724",
+    "doc_date": "2026 edition"
+   },
+   {
+    "title": "CMS approval and SPA pages, MN 26-0005 (Attachment 4.19-D, Sections 14.010-14.040)",
+    "url": "https://www.medicaid.gov/medicaid/spa/downloads/MN-26-0005.pdf",
+    "doc_date": "2026-08-11 (approval); effective 2026-01-01"
+   },
+   {
+    "title": "MDH Case Mix Review - PDPM transition (403 to automated fetch; content seen via search snippet only)",
+    "url": "https://www.health.state.mn.us/facilities/regulation/casemix/docs/pdpmtransition.pdf",
+    "doc_date": "not read"
+   }
+  ],
+  "checked_on": "2026-12-15",
+  "confidence": "high",
+  "summary": "Minnesota is phasing each Medicaid resident's rate onto the PDPM nursing classification.",
+  "snapshot_kind": "per_resident",
+  "medicaid_capture": {
+   "dep": [
+    "Counts",
+    "Depression moves the PDPM nursing group that Minnesota Medicaid pays on."
+   ],
+   "rest": [
+    "Counts",
+    "Two or more restorative programs move the nursing group in reduced physical function."
+   ],
+   "iv": [
+    "No Medicaid change",
+    "Minnesota Medicaid uses the nursing part of PDPM only."
+   ]
+  },
+  "foster_medicaid_check": "Depression, restorative and function items on every Medicaid MDS, since each one sets that resident's rate"
+ },
+ {
+  "code": "MO",
+  "state": "Missouri",
+  "status": "pdpm",
+  "components": "PDPM nursing component only, 25 groups, hierarchical classification. CMIs from the CMS FY2024 SNF PPS final rule table effective 2023-10-01. A mental illness diagnosis add-on is tracked on the resident listing. RUG-IV 48-group was used 2022-07-01 to 2024-06-30.",
+  "cmi_basis": "Facility average (simple average) Medicaid CMI, including Medicaid pending, Medicaid hospice and Medicaid managed care residents. A total (all-resident) CMI is also computed. Patient care per diem is adjusted by the Medicaid CMI.",
+  "assessments_counted": "The most recent MDS (by ARD) in a 180-day look-back ending the day before the snapshot, for residents in the midnight census on the snapshot date. Only assessments in the CMS data sent to the state; no extra assessments required.",
+  "picture_dates": "Quarterly snapshots January 1, April 1, July 1 and October 1.",
+  "missing_assessment_rule": "When facility-specific CMI data are not available, the statewide average CMI is used. Rule for an individual resident with no assessment in the look-back not stated (residents appear to be selected by the 180-day look-back).",
+  "rate_update_frequency": "Semiannual: January 1 (average of the preceding July 1 and October 1 Medicaid CMIs) and July 1 (average of the preceding January 1 and April 1 Medicaid CMIs).",
+  "calculator": "MO HealthNet Division (Department of Social Services) or its authorized contractor.",
+  "key_dates": [
+   {
+    "date": "2022-07-01",
+    "event": "RUG-IV 48-group case mix begins"
+   },
+   {
+    "date": "2024-07-01",
+    "event": "PDPM nursing component used for CMI; MDS reviews begin"
+   },
+   {
+    "date": "2026-04-30",
+    "event": "Current Code of State Regulations 13 CSR 70-10 publication date checked"
+   }
+  ],
+  "mds_audits": "Yes, from 2024-07-01. The division or contractor reviews selected assessments from the latest final resident listing (e.g., Jan-Mar 2026 reviews look at the October 2025 listing). 5 business days notice; daily entrance and exit conferences; only original legal medical record accepted, no new information after the exit conference; altering records may be referred to the Medicaid Fraud Control Unit. Informal reconsideration within 15 business days; summary letter within 20 business days. Unsupported MDS items are corrected and the CMI recalculated; a Validation Improvement Plan may be required. Rate effect: reviews of January/April listings affect July 1 rates; July/October listings affect January 1 rates (after an initial education period).",
+  "mds_nurse_points": [
+   "Review the draft resident listing (at least 2 weeks): payer corrections go to the division; MDS corrections must go through iQIES.",
+   "Only the latest assessment with an ARD before the quarterly snapshot (within 180 days) counts; a well-timed, well-documented OBRA assessment before Jan 1, Apr 1, Jul 1 and Oct 1 matters.",
+   "GG function scores without supporting documentation are a known review target; do not add documentation after the review starts."
+  ],
+  "sources": [
+   {
+    "title": "13 CSR 70-10 (Nursing Home Program), Code of State Regulations, current edition",
+    "url": "https://www.sos.mo.gov/cmsimages/adrules/csr/current/13csr/13c70-10.pdf",
+    "doc_date": "2026-04-30"
+   },
+   {
+    "title": "Missouri DHSS - Missouri Medicaid Case Mix presentation (2024; now redirects)",
+    "url": "https://ltc.health.mo.gov/wp-content/uploads/sites/18/2024/06/3.-Missouri-Medicaid-Case-Mix.pdf",
+    "doc_date": "2024-06 (seen via search snippet only)"
+   }
+  ],
+  "checked_on": "2026-12-15",
+  "confidence": "high",
+  "summary": "Missouri adjusts the Medicaid patient care rate by the PDPM nursing case mix of Medicaid residents on four dates a year.",
+  "snapshot_kind": "picture",
+  "snapshot_md": [
+   "01-01",
+   "04-01",
+   "07-01",
+   "10-01"
+  ],
+  "medicaid_capture": {
+   "dep": [
+    "Counts",
+    "Depression moves the PDPM nursing group that Missouri Medicaid pays on."
+   ],
+   "rest": [
+    "Counts",
+    "Two or more restorative programs move the nursing group in reduced physical function."
+   ],
+   "iv": [
+    "No Medicaid change",
+    "Missouri Medicaid uses the nursing part of PDPM only."
+   ]
+  },
+  "foster_medicaid_check": "Depression, restorative and function items on Medicaid MDS before each Missouri picture date"
+ },
+ {
+  "code": "MS",
+  "state": "Mississippi",
+  "status": "pdpm",
+  "components": "All five PDPM components blended with FY 2025 SNF PPS final rule weights: nursing 50%, PT 15%, OT 15%, NTA 12%, SLP 8% (from SPA 25-0015 draft; seen through search index).",
+  "cmi_basis": "Facility average case mix for all residents (total facility, all payers); direct care base rate x average case mix from two calendar quarters before the rate period.",
+  "assessments_counted": "PDPM classifications for assessments tied to the base cost reporting period ending in 2024 onward; RUG-IV for assessments through 9/30/2025.",
+  "picture_dates": null,
+  "missing_assessment_rule": null,
+  "rate_update_frequency": "Standard rates annually (January 1); case-mix adjustment quarterly.",
+  "calculator": "Mississippi Division of Medicaid.",
+  "key_dates": [
+   {
+    "date": "2025-09-30",
+    "event": "Public notice for SPA 25-0015 (PDPM)"
+   },
+   {
+    "date": "2025-10-10",
+    "event": "DOM PDPM transition memo"
+   },
+   {
+    "date": "2026-01-01",
+    "event": "PDPM case mix used for rates; pass-through adjustment where PDPM vs RUG-IV rate differs by more than $5 (through 2026-12-31)"
+   }
+  ],
+  "mds_audits": "Yes. Case mix (nurse) review of a sample of at least 10% of beds, not limited to Medicaid; clinical record must support MDS; no new documentation after exit conference. Sanction policy: sanction when 25% or more of sampled assessments have errors that change classification, rising on follow-up reviews (policy document may be dated).",
+  "mds_nurse_points": [
+   "All five PDPM components and all payers count, so PT/OT/SLP/NTA coding on every resident's assessment affects the facility rate.",
+   "Case mix reviews accept only documentation present before the exit conference."
+  ],
+  "sources": [
+   {
+    "title": "DOM PDPM Transition Memo",
+    "url": "https://medicaid.ms.gov/wp-content/uploads/2025/10/PDPM-Transition-Memo.pdf",
+    "doc_date": "2025-10-10"
+   },
+   {
+    "title": "MS SPA 25-0015 NF PDPM and PSNF (clean/strike draft)",
+    "url": "https://medicaid.ms.gov/wp-content/uploads/2025/12/MS-SPA-25-0015-NF-PDPM-and-PSNF-clean.strike.pdf",
+    "doc_date": "2025-12"
+   },
+   {
+    "title": "MS SPA 25-0015 public notice",
+    "url": "https://medicaid.ms.gov/wp-content/uploads/2025/09/MS-SPA-25-0015-NF-PDPM-and-PSNF-Public-Notice-combined.pdf",
+    "doc_date": "2025-09-30"
+   },
+   {
+    "title": "23 Miss. Admin. Code 207-2.10 Case Mix Reimbursement and Case Mix Review (RUG-IV text)",
+    "url": "https://www.law.cornell.edu/regulations/mississippi/23-Miss-Code-R-SS-207-2-10",
+    "doc_date": "2022-07-01"
+   },
+   {
+    "title": "DOM Sanction Policy for Inaccurate Case Mix Assessments",
+    "url": "https://medicaid.ms.gov/wp-content/uploads/2019/05/Case-Mix-Sanction-Policy-for-Inaccurate-Assessments.pdf",
+    "doc_date": null
+   }
+  ],
+  "checked_on": "2026-12-15",
+  "confidence": "low",
+  "summary": "Mississippi moved to a facility-wide PDPM case mix of all five components on January 1, 2026.",
+  "snapshot_kind": "quarter_end",
+  "snapshot_md": [
+   "03-31",
+   "06-30",
+   "09-30",
+   "12-31"
+  ],
+  "snapshot_note": "Each quarter sets the rate two quarters later.",
+  "medicaid_capture": {
+   "dep": [
+    "Counts",
+    "Depression moves the PDPM nursing group that Mississippi Medicaid pays on."
+   ],
+   "rest": [
+    "Counts",
+    "Two or more restorative programs move the nursing group in reduced physical function."
+   ],
+   "iv": [
+    "Counts",
+    "Mississippi Medicaid scores NTA points as well as nursing."
+   ]
+  },
+  "foster_medicaid_check": "Nursing and NTA items on Medicaid MDS before each quarter closes"
+ },
+ {
+  "code": "MT",
+  "state": "Montana",
+  "status": "no_case_mix",
+  "components": null,
+  "cmi_basis": null,
+  "assessments_counted": null,
+  "picture_dates": null,
+  "missing_assessment_rule": null,
+  "rate_update_frequency": "Annual state fiscal year (July 1), set by rule amendment to ARM 37.40.307.",
+  "calculator": "Montana DPHHS.",
+  "key_dates": [
+   {
+    "date": "2020-07-01",
+    "event": "Flat-rate component plus Five-Star quality component replaces prior method (ARM 37.40.307)"
+   },
+   {
+    "date": "2025-07-01",
+    "event": "SFY2026 flat rate $287.11 (3.00% over $278.75), applied retroactively"
+   },
+   {
+    "date": "2026-07-24",
+    "event": "MAR Notice 2026-113.1 proposes SFY2027 flat rate $287.11, retroactive to 2026-07-01; hearing 2026-08-13"
+   }
+  ],
+  "mds_audits": null,
+  "mds_nurse_points": [
+   "The Montana Medicaid flat rate is the same for every facility; MDS coding does not change it.",
+   "The quality add-on uses CMS Five-Star staffing and quality ratings; quality measures come from MDS data, so MDS accuracy affects that component."
+  ],
+  "sources": [
+   {
+    "title": "MAR Notice No. 2026-113.1, amendment of ARM 37.40.307",
+    "url": "https://dphhs.mt.gov/assets/rules/2026-113-Pro-Arm.pdf",
+    "doc_date": "2026-07-24"
+   },
+   {
+    "title": "MAR 2025-93 adoption notice (search excerpt)",
+    "url": "https://dphhs.mt.gov/assets/rules/2025-93-adp-arm.pdf",
+    "doc_date": null
+   },
+   {
+    "title": "ARM 37.40.307 Nursing facility reimbursement (Cornell LII)",
+    "url": "https://www.law.cornell.edu/regulations/montana/Mont-Admin-r-37.40.307",
+    "doc_date": null
+   }
+  ],
+  "checked_on": "2026-12-15",
+  "confidence": "high",
+  "summary": "Montana pays one flat Medicaid rate to every facility, plus a Five-Star quality add-on.",
+  "snapshot_kind": "none",
+  "medicaid_capture": {
+   "dep": [
+    "No Medicaid change",
+    "Montana Medicaid does not move with the MDS."
+   ],
+   "iv": [
+    "No Medicaid change",
+    "Montana Medicaid does not move with the MDS."
+   ],
+   "rest": [
+    "No Medicaid change",
+    "Montana Medicaid does not move with the MDS."
+   ]
+  }
+ },
+ {
+  "code": "NC",
+  "state": "North Carolina",
+  "status": "transitioning",
+  "components": "PDPM nursing (68%), NTA (22%) and SLP (10%) with federal component weights (table shows e.g. nursing ES3 3.84, PA1 0.62), times a neutralization factor.",
+  "cmi_basis": "Facility average: facility-wide and Medicaid (includes Medicaid-pending) resident-day-weighted (time-weighted) averages each calendar quarter. Direct care rate adjusted in the second quarter after the updated Medicaid CMI.",
+  "assessments_counted": "Each completed assessment transmitted and accepted by CMS that is active during the quarter.",
+  "picture_dates": "None (time-weighted over each calendar quarter).",
+  "missing_assessment_rule": "Delinquent MDS (more than 121 days from A2300) and records that cannot get a HIPPS code are 'BC1-delinquent' and get the lowest CMI for each PDPM component.",
+  "rate_update_frequency": "Quarterly.",
+  "calculator": "NC Medicaid (Division of Health Benefits) with Myers and Stauffer (MDS Validation Review Program and report help desk).",
+  "key_dates": [
+   {
+    "date": "2022-04-01",
+    "event": "Time-weighted CMI starts"
+   },
+   {
+    "date": "2023-10-01",
+    "event": "OSA required to keep RUG-based case mix"
+   },
+   {
+    "date": "2025-10-01",
+    "event": "Proposed SPA 25-0026 effective date; PDPM groups assigned to assessments active from this date"
+   },
+   {
+    "date": "2025-12-18",
+    "event": "SPA 25-0026 submitted to CMS"
+   },
+   {
+    "date": "2026-04-01",
+    "event": "RUG-III CMI values from 1/1/2026 frozen until PDPM transition"
+   },
+   {
+    "date": "2026-10-01",
+    "event": "Blend starts: 83% legacy / 17% PDPM direct care rate"
+   },
+   {
+    "date": "2027-01-01",
+    "event": "Blend 67/33"
+   },
+   {
+    "date": "2027-04-01",
+    "event": "Blend 50/50"
+   },
+   {
+    "date": "2027-07-01",
+    "event": "Blend 33/67"
+   },
+   {
+    "date": "2027-10-01",
+    "event": "Blend 17/83"
+   },
+   {
+    "date": "2028-01-01",
+    "event": "100% PDPM direct care rate"
+   }
+  ],
+  "mds_audits": "Myers and Stauffer MDS Validation Review Program (supportive documentation reviews). A 2022 bulletin set follow-up on-site reviews for 40% or more unsupported and on-site review within one year for 25-39% (seen through search summary). Current PDPM penalties not confirmed.",
+  "mds_nurse_points": [
+   "An assessment more than 121 days old counts as delinquent and gets the lowest CMI.",
+   "NTA and SLP items (comorbidities, swallowing, cognition) affect NC Medicaid CMI, not only nursing.",
+   "The CMI is time-weighted, so every day each assessment is active counts; late or inaccurate assessments lower the quarter's average."
+  ],
+  "sources": [
+   {
+    "title": "NC SPA 25-0026 ten-day posting package (signature memo and plan pages)",
+    "url": "https://medicaid.ncdhhs.gov/spa-25-0026-10-day-pn/open",
+    "doc_date": "2025-12-18"
+   },
+   {
+    "title": "NC SPA 25-0026 Revised Public Notice #2",
+    "url": "https://medicaid.ncdhhs.gov/spa-25-0026-1-day-revised-public-notice-2-skilled-nursing-facility-rate-methodology/download",
+    "doc_date": "2026-09-28"
+   },
+   {
+    "title": "NC Medicaid: PDPM and Implementation of the Optional State Assessment",
+    "url": "https://medicaid.ncdhhs.gov/blog/2023/05/02/patient-driven-payment-model-and-implementation-optional-state-assessment",
+    "doc_date": "2023-05-02"
+   },
+   {
+    "title": "CMS approval NC 21-0024 (time-weighted CMI)",
+    "url": "https://www.medicaid.gov/medicaid/spa/downloads/NC-21-0024.pdf",
+    "doc_date": "2022-03-25"
+   },
+   {
+    "title": "NC Medicaid Special Bulletin COVID-19 #253: Nursing Facility Program Updates",
+    "url": "https://medicaid.ncdhhs.gov/blog/2022/06/29/special-bulletin-covid-19-253-nursing-facility-program-updates",
+    "doc_date": "2022-06-29"
+   },
+   {
+    "title": "Myers and Stauffer North Carolina provider resources",
+    "url": "https://myersandstauffer.com/provider-resources/north-carolina/",
+    "doc_date": null
+   }
+  ],
+  "checked_on": "2026-12-15",
+  "confidence": "medium",
+  "summary": "North Carolina is blending to a PDPM case mix of nursing, NTA and SLP, reaching 100% on January 1, 2028.",
+  "snapshot_kind": "quarter_end",
+  "snapshot_md": [
+   "03-31",
+   "06-30",
+   "09-30",
+   "12-31"
+  ],
+  "snapshot_note": "Each quarter sets the rate two quarters later.",
+  "medicaid_capture": {
+   "dep": [
+    "Counts",
+    "Depression moves the PDPM nursing group that North Carolina Medicaid pays on."
+   ],
+   "rest": [
+    "Counts",
+    "Two or more restorative programs move the nursing group in reduced physical function."
+   ],
+   "iv": [
+    "Counts",
+    "North Carolina Medicaid scores NTA points as well as nursing."
+   ]
+  },
+  "foster_medicaid_check": "Nursing and NTA items on Medicaid MDS before each quarter closes"
+ },
+ {
+  "code": "ND",
+  "state": "North Dakota",
+  "status": "pdpm",
+  "components": "State-adjusted 'ND PDPM' with three PDPM components: SLP (20%), Nursing (60%), NTA (20%). Classification is a three-letter code (SLP, nursing, NTA); 1,801 classifications. Nursing uses the hierarchical method; nursing CMIs in the manual (e.g., PBC1 1.07, PA1/default 0.62) match the current CMS nursing CMIs. Default letters: SLP Z 0.64, nursing Z 0.62, NTA Z 0.68.",
+  "cmi_basis": "Resident-specific: facility daily base rate x the resident's blended ND PDPM CMI. Rate equalization: Medicaid and private-pay residents are charged the same rate for the same classification.",
+  "assessments_counted": "Resident MDS assessments; classification can change only within 14 days after admission or return from a hospital stay and every three months after that.",
+  "picture_dates": "None (resident-specific).",
+  "missing_assessment_rule": "If any component letter is Z (default), the classification is ZZZ. Penalty rules for late assessments not confirmed.",
+  "rate_update_frequency": "Facility rates change each January 1 (annual cost reports); resident classification changes with assessments.",
+  "calculator": "North Dakota HHS, Medical Services Division (rate setting and classification).",
+  "key_dates": [
+   {
+    "date": "1990-01-01",
+    "event": "Case mix and rate equalization begin"
+   },
+   {
+    "date": "2025-10",
+    "event": "ND PDPM classification manual published"
+   },
+   {
+    "date": "2026-01-01",
+    "event": "ND PDPM classification manual effective; three-letter ND PDPM classifications"
+   }
+  ],
+  "mds_audits": "Not confirmed in this research. Residents may review supporting documentation and appeal their classification; the facility must give the classification notice within three business days (NDCC 50-24.4-01.1(4)).",
+  "mds_nurse_points": [
+   "SLP and NTA items count in North Dakota (20% each), so swallowing, mechanically altered diet, cognitive status and NTA comorbidities on OBRA assessments affect the Medicaid and private-pay rate.",
+   "Give the resident the classification notice within three business days.",
+   "A default letter in any component makes the whole classification ZZZ."
+  ],
+  "sources": [
+   {
+    "title": "ND HHS - Step by Step Guide to Assigning a Classification for PDPM (manual effective 2026-01-01)",
+    "url": "https://www.hhs.nd.gov/sites/default/files/documents/rate-nd-pdpm-classification-manual-exclusion.pdf",
+    "doc_date": "2025-10 (published); January 2026 footer"
+   },
+   {
+    "title": "ND HHS - North Dakota Nursing Facility Payment System FAQs (DN 141 Rev. 1-2026)",
+    "url": "https://www.hhs.nd.gov/sites/www/files/documents/nd-pdpm-resident-faq.pdf",
+    "doc_date": "2026-01"
+   },
+   {
+    "title": "ND HHS - Long Term Care providers page (manual, quick views, case mix values, rate setting manual)",
+    "url": "https://www.hhs.nd.gov/healthcare/medicaid/provider/long-term-care",
+    "doc_date": "accessed 2026-12-15"
+   }
+  ],
+  "checked_on": "2026-12-15",
+  "confidence": "medium",
+  "summary": "North Dakota pays each resident on its own PDPM blend: nursing 60%, SLP 20% and NTA 20%.",
+  "snapshot_kind": "per_resident",
+  "medicaid_capture": {
+   "dep": [
+    "Counts",
+    "Depression moves the PDPM nursing group that North Dakota Medicaid pays on."
+   ],
+   "rest": [
+    "Counts",
+    "Two or more restorative programs move the nursing group in reduced physical function."
+   ],
+   "iv": [
+    "Counts",
+    "North Dakota Medicaid scores NTA points as well as nursing."
+   ]
+  },
+  "foster_medicaid_check": "Nursing and NTA items on every Medicaid MDS, since each one sets that resident's rate"
+ },
+ {
+  "code": "NE",
+  "state": "Nebraska",
+  "status": "pdpm",
+  "components": "PDPM nursing component only (nursing character of the HIPPS code). 25 care levels (LOC codes 201-272) plus STS short-term stay (280, CMI 0.66). CMIs in the bulletin are labeled '10/1/20 PDPM CMI' (ES3 4.06 ... PA1 0.66), the original CMS nursing CMIs.",
+  "cmi_basis": "Resident-specific: Casemix assigns a care level when the assessment reaches the resident's profile and sends it to MMIS with the assessment's effective date; claims pay by the care level in effect on the dates of service.",
+  "assessments_counted": "MDS assessments per the RAI Manual (specific types not listed in the bulletin).",
+  "picture_dates": "None (resident-specific care levels by assessment effective date); monthly care level reports.",
+  "missing_assessment_rule": null,
+  "rate_update_frequency": "Care level changes with each assessment; facility rate sheets set by DHHS (July 1 rate year).",
+  "calculator": "Nebraska DHHS Medicaid and Long-Term Care (Casemix unit).",
+  "key_dates": [
+   {
+    "date": "2023-06-26",
+    "event": "Provider Bulletin 23-17 announces move from RUG-III 5.12 34-group to PDPM nursing"
+   },
+   {
+    "date": "2023-07-01",
+    "event": "PDPM nursing care levels; one-time MMIS conversion of active Medicaid residents"
+   },
+   {
+    "date": "2023-10-01",
+    "event": "Monthly care level reports show PDPM only; RUG-III ends"
+   }
+  ],
+  "mds_audits": "Not confirmed in this research.",
+  "mds_nurse_points": [
+   "Each resident's Medicaid day rate follows the PDPM nursing letter on that resident's latest assessment.",
+   "Nebraska still uses the original CMS nursing CMI values (ES3 4.06), not the later recalibrated values.",
+   "Check monthly care level reports against the MDS; claims pay by the care level effective date."
+  ],
+  "sources": [
+   {
+    "title": "Nebraska Medicaid Provider Bulletin 23-17 - NF Reimbursement Model Migration from RUGs to PDPM",
+    "url": "https://dhhs.ne.gov:443/Medicaid%20Provider%20Bulletins/Provider%20Bulletin%2023-17.pdf",
+    "doc_date": "2023-06-26"
+   },
+   {
+    "title": "Nebraska DHHS Medicaid Provider Nursing Facility Casemix page (not read)",
+    "url": "https://dhhs.ne.gov/Pages/Medicaid-Provider-Nursing-Facility-Casemix.aspx",
+    "doc_date": "not read"
+   }
+  ],
+  "checked_on": "2026-12-15",
+  "confidence": "medium",
+  "summary": "Nebraska pays each Medicaid resident by the PDPM nursing care level on the MDS.",
+  "snapshot_kind": "per_resident",
+  "medicaid_capture": {
+   "dep": [
+    "Counts",
+    "Depression moves the PDPM nursing group that Nebraska Medicaid pays on."
+   ],
+   "rest": [
+    "Counts",
+    "Two or more restorative programs move the nursing group in reduced physical function."
+   ],
+   "iv": [
+    "No Medicaid change",
+    "Nebraska Medicaid uses the nursing part of PDPM only."
+   ]
+  },
+  "foster_medicaid_check": "Depression, restorative and function items on every Medicaid MDS, since each one sets that resident's rate"
+ },
+ {
+  "code": "NH",
+  "state": "New Hampshire",
+  "status": "pdpm",
+  "components": "PDPM nursing component only, called 'State of New Hampshire Acuity Group Classifications', with federal CMS relative weights published each year in the Federal Register. Atypical (special needs) residents excluded.",
+  "cmi_basis": "Facility-wide. An all-payor CMI (residents x weights / residents) case-mix-adjusts the cost-based patient care component (lower of facility case-mix-adjusted cost or statewide median). Trade press reports a picture-date case mix compared with the all-payer mix; the Medicaid-CMI step was not seen in the SPA pages read.",
+  "assessments_counted": "CMS-required OBRA and PPS assessments: admission, annual, significant change, quarterly, and PPS-only.",
+  "picture_dates": "Picture date = last day of the fifth month before the Medicaid rate date. Uses an admission assessment (entry on/before picture date) or the most recent quarterly, annual or significant change with ARD no later than 5 days after the picture date. Must be accepted in the state database by the 20th of the month after the picture date.",
+  "missing_assessment_rule": null,
+  "rate_update_frequency": "Acuity-based rates reviewed at least every six months.",
+  "calculator": "Third-party Medicaid vendor (not named in the SPA) calculates classifications; NH DHHS sets rates.",
+  "key_dates": [
+   {
+    "date": "2024-07-01",
+    "event": "SPA NH-24-0024 effective: PDPM nursing component replaces RUG classifications."
+   },
+   {
+    "date": "2024-10-15",
+    "event": "CMS approves SPA NH-24-0024."
+   },
+   {
+    "date": "2026-04-15",
+    "event": "Trade press reports rate cuts; Senate-passed bill would add $5M for homes below 95% of their July 1, 2025 rate."
+   }
+  ],
+  "mds_audits": "SPA says rates use MDS data 'after review and validation'. No audit program details found.",
+  "mds_nurse_points": [
+   "PPS-only assessments count in NH, so Medicare assessments feed the Medicaid case mix.",
+   "Assessments must be accepted in the state database by the 20th of the month after the picture date.",
+   "An all-payer CMI is in the formula, so MDS accuracy for every payer affects the Medicaid rate."
+  ],
+  "sources": [
+   {
+    "title": "SPA NH-24-0024 (Attachment 4.19-D, PDPM case mix)",
+    "url": "https://www.medicaid.gov/medicaid/spa/downloads/NH-24-0024.pdf",
+    "doc_date": "2024-10-15"
+   },
+   {
+    "title": "Skilled Nursing News: State bill targets 9.11% cut (trade press)",
+    "url": "https://skillednursingnews.com/2026/04/state-bill-targets-9-11-cut-to-nursing-home-medicaid-payments-linked-to-outdated-methodology/",
+    "doc_date": "2026-04-15"
+   },
+   {
+    "title": "NH Admin. Rules He-E 800 (He-E 806, search excerpt; text still cites RUG-IV)",
+    "url": "https://gc.nh.gov/rules/state_agencies/he-e800.html",
+    "doc_date": null
+   }
+  ],
+  "checked_on": "2026-12-15",
+  "confidence": "medium",
+  "summary": "New Hampshire adjusts the Medicaid patient care rate by an all-payer PDPM nursing case mix on a picture date.",
+  "snapshot_kind": "unknown",
+  "medicaid_capture": {
+   "dep": [
+    "Counts",
+    "Depression moves the PDPM nursing group that New Hampshire Medicaid pays on."
+   ],
+   "rest": [
+    "Counts",
+    "Two or more restorative programs move the nursing group in reduced physical function."
+   ],
+   "iv": [
+    "No Medicaid change",
+    "New Hampshire Medicaid uses the nursing part of PDPM only."
+   ]
+  }
+ },
+ {
+  "code": "NJ",
+  "state": "New Jersey",
+  "status": "no_case_mix",
+  "components": "None applied to current fee-for-service rates in sources found. Rule and state plan text still describe a RUG-based direct care case-mix price system.",
+  "cmi_basis": "Historical: facility average Medicaid CMI from quarterly resident rosters (per rule and secondary source). Current FFS rate = at least the prior June 30 rate plus add-ons.",
+  "assessments_counted": null,
+  "picture_dates": null,
+  "missing_assessment_rule": null,
+  "rate_update_frequency": "Annual budget-driven per diem (state fiscal year starting July 1); no acuity update found.",
+  "calculator": "NJ DHS Division of Medical Assistance and Health Services.",
+  "key_dates": [
+   {
+    "date": "2014-07-01",
+    "event": "From SFY2014 rates no longer based on cost reports (Mercer/DMAHS deck)."
+   },
+   {
+    "date": "2023-03-16",
+    "event": "DMAHS/Mercer town hall targets a new methodology for January 2025 (not found adopted)."
+   },
+   {
+    "date": "2023-12-19",
+    "event": "SPA 23-0020 approved (effective 7/1/2023) with rate-floor budget language."
+   },
+   {
+    "date": "2026-06-30",
+    "event": "SFY2027 notice: FFS rate no less than June 30, 2026 rate, plus add-ons."
+   }
+  ],
+  "mds_audits": null,
+  "mds_nurse_points": [
+   "No evidence that current MDS acuity changes the NJ FFS Medicaid per diem.",
+   "MDS still matters: SFY2027 performance add-ons use CMS long-stay quality measures such as weight loss and high-risk pressure ulcers.",
+   "MCO-paid stays use negotiated rates; check each contract for acuity terms."
+  ],
+  "sources": [
+   {
+    "title": "NJ DHS Legal Notice: Medicaid Nursing Facility Reimbursement SFY2027",
+    "url": "https://www.nj.gov/humanservices/notices/documents/public-notices/PUBLICNOTICE%20-%20SFY27NFReimbursement.pdf",
+    "doc_date": "2026-06-30"
+   },
+   {
+    "title": "SPA NJ-23-0020 (Attachment 4.19-D)",
+    "url": "https://www.medicaid.gov/medicaid/spa/downloads/NJ-23-0020.pdf",
+    "doc_date": "2023-12-19"
+   },
+   {
+    "title": "NJ NF Rates Town Hall (DMAHS/Mercer)",
+    "url": "https://www.nj.gov/humanservices/doas/documents/NJ%20NF%20Rates%20Town%20Hall%20Presentation_Final.pdf",
+    "doc_date": "2023-03-16"
+   },
+   {
+    "title": "Bara Analytics NJ Medicaid nursing home payment page (secondary lead)",
+    "url": "https://bara-analytics.com/tools/medicaid-rates/new-jersey/",
+    "doc_date": "2026-10-11"
+   }
+  ],
+  "checked_on": "2026-12-15",
+  "confidence": "low",
+  "summary": "New Jersey's Medicaid rate does not currently move with case mix. The RUG-based rule text appears dormant.",
+  "snapshot_kind": "none",
+  "medicaid_capture": {
+   "dep": [
+    "No Medicaid change",
+    "New Jersey Medicaid does not move with the MDS."
+   ],
+   "iv": [
+    "No Medicaid change",
+    "New Jersey Medicaid does not move with the MDS."
+   ],
+   "rest": [
+    "No Medicaid change",
+    "New Jersey Medicaid does not move with the MDS."
+   ]
+  }
+ },
+ {
+  "code": "NM",
+  "state": "New Mexico",
+  "status": "no_case_mix",
+  "components": "No MDS case mix. Cost-related prospective per diem with two rates per facility: High NF level of care and Low NF level of care.",
+  "cmi_basis": null,
+  "assessments_counted": null,
+  "picture_dates": null,
+  "missing_assessment_rule": null,
+  "rate_update_frequency": "Rebased every three years from audited costs and inflated by the nursing home market basket; ad hoc legislative increases.",
+  "calculator": "New Mexico Health Care Authority (formerly Human Services Department), Medical Assistance Division",
+  "key_dates": [
+   {
+    "date": "2021-09-01",
+    "event": "8.312.3 NMAC repealed and replaced"
+   },
+   {
+    "date": "2024-08-01",
+    "event": "SPA NM-24-0007: High rate +$14.19/day, Low rate +$9.69/day"
+   }
+  ],
+  "mds_audits": "No Medicaid case-mix MDS audit program found.",
+  "mds_nurse_points": [
+   "New Mexico pays a high or low NF level-of-care rate, not an MDS case-mix rate; the level-of-care determination, not MDS scoring, decides which rate applies.",
+   "MDS accuracy still matters for survey, quality measures and Medicare PDPM."
+  ],
+  "sources": [
+   {
+    "title": "CMS SPA NM-24-0007 (approved 2024-12-18)",
+    "url": "https://www.medicaid.gov/medicaid/spa/downloads/NM-24-0007.pdf",
+    "doc_date": "2024-12-18"
+   },
+   {
+    "title": "NM HSD Provider Rate Benchmarking Study Phase 2",
+    "url": "https://www.hsd.state.nm.us/wp-content/uploads/Provider-Rate-Benchmarking-Study-P2-8.5.22.pdf",
+    "doc_date": "2022-08-05"
+   },
+   {
+    "title": "8.312.3 NMAC (could not be opened, HTTP 403)",
+    "url": "https://srca.nm.gov/parts/title08/08.312.0003.html",
+    "doc_date": null
+   }
+  ],
+  "checked_on": "2026-12-15",
+  "confidence": "medium",
+  "summary": "New Mexico pays a high or low level-of-care Medicaid rate, with no MDS case mix.",
+  "snapshot_kind": "none",
+  "medicaid_capture": {
+   "dep": [
+    "No Medicaid change",
+    "New Mexico Medicaid does not move with the MDS."
+   ],
+   "iv": [
+    "No Medicaid change",
+    "New Mexico Medicaid does not move with the MDS."
+   ],
+   "rest": [
+    "No Medicaid change",
+    "New Mexico Medicaid does not move with the MDS."
+   ]
+  }
+ },
+ {
+  "code": "NV",
+  "state": "Nevada",
+  "status": "pdpm",
+  "components": "Myers and Stauffer reviews the PDPM nursing, NTA and SLP components. Secondary source reports nursing CMI weight 65%; component weights not confirmed in a primary source.",
+  "cmi_basis": "Medicaid CMI (facility Medicaid average of residents' blended CMIs per secondary source).",
+  "assessments_counted": null,
+  "picture_dates": null,
+  "missing_assessment_rule": "Myers and Stauffer review guidance: assessments missing I0020B or J2100 classify as BC1 (unclassifiable). Rate-setting default rule not confirmed.",
+  "rate_update_frequency": "Quarterly (state fiscal year quarters).",
+  "calculator": "Nevada Medicaid (Nevada Health Authority, formerly DHCFP) rates team; Myers and Stauffer LC prepares MDS documentation guidelines and case mix reviews.",
+  "key_dates": [
+   {
+    "date": "2024-10-01",
+    "event": "PDPM phase-in reported to start (secondary source)"
+   },
+   {
+    "date": "2024-11-27",
+    "event": "MSM Chapter 500 revised for move from RUG-III to PDPM"
+   },
+   {
+    "date": "2025-01-01",
+    "event": "PDPM case mix reviews under Nevada supportive documentation rules begin"
+   },
+   {
+    "date": "2025-04-01",
+    "event": "Rate sheet blend: PDPM 37.5% / RUG 62.5% (search excerpt)"
+   },
+   {
+    "date": "2025-07-01",
+    "event": "Blend 50% / 50%; new guidelines apply to ARD on or after this date"
+   },
+   {
+    "date": "2025-10-01",
+    "event": "Blend PDPM 62.5% / RUG 37.5% (search excerpt); CMS ended OSA, Nevada handling unknown"
+   },
+   {
+    "date": "2026-07-01",
+    "event": "Full PDPM reported (secondary source; not confirmed in a primary document)"
+   }
+  ],
+  "mds_audits": "Yes. PDPM case mix reviews by Myers and Stauffer RNs check MDS accuracy and that Medicaid case mix payments were appropriate. Late-entry notes more than 72 hours after the ARD are not accepted; Z0400 dates for BIMS/PHQ-9 must be on or before the ARD. Review frequency, error thresholds and penalties not confirmed.",
+  "mds_nurse_points": [
+   "Nevada reviews nursing, NTA and SLP items, so diagnosis and NTA coding (Section I, O) matter, not only nursing.",
+   "Documentation entered more than 72 hours after the ARD is not accepted in a case mix review.",
+   "Complete I0020B and J2100, or the assessment is classified BC1."
+  ],
+  "sources": [
+   {
+    "title": "Nevada Medicaid Web Announcement 3620 (MSM Chapter 500 update)",
+    "url": "https://medicaid.nv.gov/Downloads/provider/web_announcement_3620_20250428.pdf",
+    "doc_date": "2025-04-28"
+   },
+   {
+    "title": "Nevada Medicaid MDS Supportive Documentation Guidelines, PDPM (Myers and Stauffer)",
+    "url": "https://mds.nv.gov/uploadedFiles/mdsnvgov/content/Home/features/NV%20MDS%20Documentation%20Guidelines%20-%20Final.pdf",
+    "doc_date": "effective ARD on or after 2025-07-01"
+   },
+   {
+    "title": "Nevada Medicaid MDS site",
+    "url": "https://www.mds.nv.gov/",
+    "doc_date": "2026-12-02 (page update)"
+   },
+   {
+    "title": "DHCFP NF rates SFY 2025 Q4 (search excerpt only)",
+    "url": "https://dhcfp.nv.gov/uploadedFiles/dhcfpnvgov/content/Resources/Rates/NF%20SFY%202025%20Q4%20Website%20Update.pdf",
+    "doc_date": "2025-04-01"
+   },
+   {
+    "title": "DHCFP NF rates SFY 26 Q1 (search excerpt only)",
+    "url": "https://dhcfp.nv.gov/uploadedFiles/dhcfpnvgov/content/Resources/Rates/SFY%2026%20Q1%20Nursing%20Facility%20Rates%20Website%20Posting.pdf",
+    "doc_date": "2025-07-01"
+   },
+   {
+    "title": "DHCFP NF rates SFY 26 Q2 (search excerpt only)",
+    "url": "https://dhcfp.nv.gov/uploadedFiles/dhcfpnvgov/content/Resources/Rates/SFY%2026%20Q2%20Nursing%20Facility%20Rates%2010012025.pdf",
+    "doc_date": "2025-10-01"
+   },
+   {
+    "title": "DHCFP NF rates SFY 26 Q3 (search excerpt only)",
+    "url": "https://dhcfp.nv.gov/uploadedFiles/dhcfpnvgov/content/Resources/Rates/SFY%2026%20Q3%20Nursing%20Facility%20Rates%2001012026.pdf",
+    "doc_date": "2026-01-01"
+   },
+   {
+    "title": "Gravity Consulting Medicaid PDPM transitions guide (secondary, lead only)",
+    "url": "https://gravityconsulting.com/wp-content/uploads/2025/07/PDPM-Medicaid-State-by-State-Transititions-Guide.pdf",
+    "doc_date": "2025-07"
+   }
+  ],
+  "checked_on": "2026-12-15",
+  "confidence": "low",
+  "summary": "Nevada is blending its Medicaid case mix from RUG-III to PDPM, reviewed for nursing, NTA and SLP.",
+  "snapshot_kind": "unknown"
+ },
+ {
+  "code": "NY",
+  "state": "New York",
+  "status": "proposed",
+  "components": "Current: RUG-III case mix frozen at the July 1, 2023 adjustment. Proposed (August 2026, per LeadingAge NY): PDPM nursing component. DOH/MSLC analysis found only nursing and NTA reliably derivable.",
+  "cmi_basis": "Before the freeze: Medicaid-only case mix from all Medicaid assessments submitted to CMS in the prior six months, adjusting the direct component of the price.",
+  "assessments_counted": "Before the freeze: all Medicaid-only assessments submitted to CMS in the six-month window. Proposed PDPM method: not found.",
+  "picture_dates": "No picture date before the freeze (six-month windows: April-September for January; October-March for July). No case-mix updates since July 1, 2023.",
+  "missing_assessment_rule": null,
+  "rate_update_frequency": "Semiannual (January and July) before the freeze; frozen since July 1, 2023.",
+  "calculator": "NYS DOH; Myers and Stauffer contracted since April 15, 2024 for PDPM planning and analysis.",
+  "key_dates": [
+   {
+    "date": "2021-07-01",
+    "event": "Six-month all-assessment Medicaid-only case-mix method starts."
+   },
+   {
+    "date": "2023-07-01",
+    "event": "Last case-mix adjustment (MDS October 2022-March 2023, per LeadingAge NY)."
+   },
+   {
+    "date": "2024-04-01",
+    "event": "SPA 24-43 freeze effective (approved 2024-09-05)."
+   },
+   {
+    "date": "2025-06-01",
+    "event": "DOH new MDS data collection for PDPM (I0020, J2100, O0400D memo)."
+   },
+   {
+    "date": "2026-08-10",
+    "event": "State proposes acuity adjustment on PDPM nursing component (LeadingAge NY; not primary)."
+   }
+  ],
+  "mds_audits": null,
+  "mds_nurse_points": [
+   "Current MDS coding does not change today's NY Medicaid rate because case mix is frozen.",
+   "Complete I0020B, J2100 and O0400D on all assessments; DOH uses this data to build the PDPM method.",
+   "The proposed method is nursing-component based, so nursing items will matter most when acuity adjustment resumes."
+  ],
+  "sources": [
+   {
+    "title": "NY SPA 24-43 approval package (case mix rate freeze)",
+    "url": "https://healthweb-back.health.ny.gov/regulations/state_plans/status/ltcare/approved/docs/app_2024-09-05_spa_24-43.pdf",
+    "doc_date": "2024-09-05"
+   },
+   {
+    "title": "NYS DOH PDPM Case Mix Project Update",
+    "url": "https://healthweb-back.health.ny.gov/facilities/long_term_care/reimbursement/nhr/2025/2025-05-13_pdpm_slides.htm",
+    "doc_date": "2025-05-13"
+   },
+   {
+    "title": "LeadingAge NY PDPM page (search excerpts; trade association)",
+    "url": "https://leadingageny.org/providers/nursing-homes/pdpm/",
+    "doc_date": "2026-08-10"
+   }
+  ],
+  "checked_on": "2026-12-15",
+  "confidence": "medium",
+  "summary": "New York froze its RUG-III Medicaid case mix in July 2023 and has proposed the PDPM nursing component.",
+  "snapshot_kind": "none",
+  "medicaid_capture": {
+   "dep": [
+    "No Medicaid change",
+    "New York Medicaid does not move with the MDS."
+   ],
+   "iv": [
+    "No Medicaid change",
+    "New York Medicaid does not move with the MDS."
+   ],
+   "rest": [
+    "No Medicaid change",
+    "New York Medicaid does not move with the MDS."
+   ]
+  }
+ },
+ {
+  "code": "OH",
+  "state": "Ohio",
+  "status": "transitioning",
+  "components": "PDPM nursing component only ('Only the nursing index of the PDPM classification system will be used'). 25 nursing groups with the CMS nursing CMIs listed in SPA Appendix B (ES3 3.84 down to PA1 0.62; these values match the CMS nursing CMIs in use since the FY2023 parity recalibration). During the transition each direct care peer group has a case mix multiplier (peer-group average RUG-IV semiannual score in effect 2025-12-31 divided by peer-group average PDPM nursing semiannual score effective 2026-01-01) that scales PDPM scores to the RUG scale. Before PDPM: RUG-IV 57-group.",
+  "cmi_basis": "Facility average Medicaid case mix score (Medicaid residents only). Quarterly facility average Medicaid scores are averaged into a semiannual score that sets the direct care rate (peer-group price x semiannual score). The annual (all-resident) score is used for cost per case-mix unit.",
+  "assessments_counted": "Under the RUG rule (OAC 5160-3-43.1, 2016 version): the MDS in effect on the reporting period end date for residents present, admitted that day or on temporary leave; comprehensive, quarterly, significant change/correction and Medicare-required PPS assessments count; OMRAs do not. A PDPM-specific version of this rule was not found, so the PDPM assessment set is not confirmed.",
+  "picture_dates": "Reporting period end date = last day of each calendar quarter (2016 rule). July 1 rates use the quarters ending Dec 31 and Mar 31; January 1 rates use the quarters ending Jun 30 and Sep 30 (SPA OH-25-0017).",
+  "missing_assessment_rule": "Records with missing or out-of-range classification items go to a default group with the lowest relative weight of the classification system (PDPM: PA1, 0.62). Under the 2016 rule, ODM may assign default scores for untimely records, may assign facility scores if more than 10% of records are in the default group, and may assign a quarterly score if data arrive after the 45th day after the quarter end.",
+  "rate_update_frequency": "Semiannual acuity adjustment (January 1 and July 1).",
+  "calculator": "Ohio Department of Medicaid (ODM).",
+  "key_dates": [
+   {
+    "date": "2016-07-01",
+    "event": "RUG-IV (57-group) used for Ohio case mix (OAC 5160-3-43.1)"
+   },
+   {
+    "date": "2025-07-01",
+    "event": "SPA OH-25-0017 effective; for July 2025 rates each provider chose either its OSA-based semiannual Medicaid score (quarters ending 2024-12-31 and 2025-03-31) or its frozen first-quarter 2023 score"
+   },
+   {
+    "date": "2026-01-01",
+    "event": "PDPM nursing scores and peer-group case mix multipliers used; rate change limited to one-third of the difference between the 2025-01-01 direct care rate and the PDPM-based rate"
+   },
+   {
+    "date": "2026-07-01",
+    "event": "SFY 2027: rate change limited to two-thirds of the difference"
+   },
+   {
+    "date": "2026-10-01",
+    "event": "CMS approval of SPA OH-25-0017 (effective 2025-07-01)"
+   },
+   {
+    "date": "2027-07-01",
+    "event": "Inferred: full PDPM-based direct care rate with no phase-in (SPA says 'thereafter' after SFY 2027)"
+   }
+  ],
+  "mds_audits": "Not confirmed. Ohio Revised Code 5165.192 (version effective 2025-09-30) reportedly lets ODM set a facility's cost per case-mix unit 5% below its peer group figure when the facility submits incorrect resident data (seen in a search summary; the statute text was not read). No current description of Ohio exception reviews was found.",
+  "mds_nurse_points": [
+   "Only the PDPM nursing group matters for Ohio Medicaid. Depression (PHQ items), GG function score and restorative nursing all move the nursing group.",
+   "The MDS in effect on the last day of each calendar quarter for Medicaid residents feeds the semiannual rate; a missing or out-of-range item puts the resident in the lowest group (PA1).",
+   "The 2026-2027 rate is a blend toward the PDPM-based rate (1/3 in calendar 2026 H1, 2/3 in SFY 2027), so coding changes now affect the rate only in part until the phase-in ends."
+  ],
+  "sources": [
+   {
+    "title": "CMS approval and SPA pages, OH-25-0017 (Attachment 4.19-D, transition to PDPM)",
+    "url": "https://www.medicaid.gov/medicaid/spa/downloads/OH-25-0017.pdf",
+    "doc_date": "2026-10-01 (approval); effective 2025-07-01"
+   },
+   {
+    "title": "Ohio Admin. Code 5160-3-43.1 (MDS and case mix data; RUG-IV), version effective 2016-03-01",
+    "url": "https://codes.ohio.gov/ohio-administrative-code/rule-5160-3-43.1",
+    "doc_date": "2016-03-01"
+   },
+   {
+    "title": "Ohio Revised Code 5165.192 (as of 2025-09-30)",
+    "url": "https://codes.ohio.gov/assets/laws/revised-code/authenticated/51/5165/5165.192/9-30-2025/5165.192-9-30-2025.pdf",
+    "doc_date": "2025-09-30"
+   }
+  ],
+  "checked_on": "2026-12-15",
+  "confidence": "medium",
+  "summary": "Ohio is moving its Medicaid direct care rate to the PDPM nursing component, averaged over Medicaid residents each quarter.",
+  "snapshot_kind": "quarter_end",
+  "snapshot_md": [
+   "03-31",
+   "06-30",
+   "09-30",
+   "12-31"
+  ],
+  "snapshot_note": "Two quarters set each January 1 and July 1 rate.",
+  "medicaid_capture": {
+   "dep": [
+    "Counts",
+    "Depression moves the PDPM nursing group that Ohio Medicaid pays on."
+   ],
+   "rest": [
+    "Counts",
+    "Two or more restorative programs move the nursing group in reduced physical function."
+   ],
+   "iv": [
+    "No Medicaid change",
+    "Ohio Medicaid uses the nursing part of PDPM only."
+   ]
+  },
+  "foster_medicaid_check": "Depression, restorative and function items on Medicaid MDS before each quarter closes"
+ },
+ {
+  "code": "OK",
+  "state": "Oklahoma",
+  "status": "no_case_mix",
+  "components": "No acuity case mix. Rate = statewide base rate (includes Quality of Care fee) + facility-specific direct care add-on (relative direct care cost per day, 90th percentile ceiling, from a 70% pool) + uniform other-cost add-on (30% pool) + Pay-for-Performance incentive (formerly Focus on Excellence).",
+  "cmi_basis": null,
+  "assessments_counted": "Not used for the rate. MDS long-stay quality measures drive Pay-for-Performance awards.",
+  "picture_dates": null,
+  "missing_assessment_rule": null,
+  "rate_update_frequency": "Rates reviewed at least annually and approved by the OHCA Board; PFP awarded quarterly.",
+  "calculator": "Oklahoma Health Care Authority (OHCA)",
+  "key_dates": [
+   {
+    "date": "2007-07-01",
+    "event": "Focus on Excellence incentive component begins"
+   },
+   {
+    "date": "2019-10-01",
+    "event": "Pay-for-Performance (renamed from Focus on Excellence by 2019 statute): up to average $5.00 per Medicaid day, $1.25 per metric per quarter"
+   },
+   {
+    "date": "2025-03-05",
+    "event": "SB 904 (2025 version adding a case-mix component) passes Senate Appropriations 20-2"
+   },
+   {
+    "date": "2026-05-12",
+    "event": "SB 904 signed after a 2026 floor substitute; enacted bill relates to a different subject, with no nursing facility case-mix text"
+   }
+  ],
+  "mds_audits": "No case-mix MDS validation program found (no case mix in rate). PFP awards depend on MDS-based long-stay quality measures; a deficiency at scope/severity I or above tied to a measure removes that quarter's award for the measure.",
+  "mds_nurse_points": [
+   "Oklahoma Medicaid rates do not change with resident acuity, so MDS coding does not change the Medicaid daily rate.",
+   "MDS accuracy still pays: Pay-for-Performance uses four long-stay MDS quality measures (high-risk pressure ulcers, unnecessary weight loss, antipsychotic use, UTI), each worth $1.25 per Medicaid day per quarter.",
+   "Watch for new legislation: a 2025 Senate bill proposed tying half of the direct care component to case mix, but it did not become law in that form."
+  ],
+  "sources": [
+   {
+    "title": "OHCA Attachment 4.19-D, Methods and Standards for Establishing Payment Rates for Nursing Facilities (draft revised 10-01-19, SPA 19-0025 notes)",
+    "url": "https://oklahoma.gov/content/dam/ok/en/okhca/documents/a0400/23663.pdf",
+    "doc_date": "2019-10-01"
+   },
+   {
+    "title": "OAC 317:30-5-131 Rates of payments",
+    "url": "https://www.law.cornell.edu/regulations/oklahoma/OAC-317-30-5-131",
+    "doc_date": "2008-05-25"
+   },
+   {
+    "title": "OAC 317:30-5-131.2 Quality of care fund requirements and report",
+    "url": "https://www.law.cornell.edu/regulations/oklahoma/OAC-317-30-5-131.2",
+    "doc_date": null
+   },
+   {
+    "title": "SB 904 Senate committee substitute (2025)",
+    "url": "https://www.oklegislature.gov/cf_pdf/2025-26%20COMMITTEE%20SUBS/SCS/SB904%20CS.PDF",
+    "doc_date": "2025-03"
+   },
+   {
+    "title": "Oklahoma Legislature SB 904 bill information page",
+    "url": "http://www.oklegislature.gov/BillInfo.aspx?Bill=SB904&Session=2600",
+    "doc_date": "2026-05-13"
+   }
+  ],
+  "checked_on": "2026-12-15",
+  "confidence": "medium",
+  "summary": "Oklahoma pays a Medicaid base rate plus cost add-ons, with no case mix. Four MDS quality measures earn Pay-for-Performance dollars.",
+  "snapshot_kind": "none",
+  "medicaid_capture": {
+   "dep": [
+    "No Medicaid change",
+    "Oklahoma Medicaid does not move with the MDS."
+   ],
+   "iv": [
+    "No Medicaid change",
+    "Oklahoma Medicaid does not move with the MDS."
+   ],
+   "rest": [
+    "No Medicaid change",
+    "Oklahoma Medicaid does not move with the MDS."
+   ]
+  }
+ },
+ {
+  "code": "OR",
+  "state": "Oregon",
+  "status": "no_case_mix",
+  "components": null,
+  "cmi_basis": null,
+  "assessments_counted": null,
+  "picture_dates": null,
+  "missing_assessment_rule": null,
+  "rate_update_frequency": "Annual, effective July 1 (rebased from allowable cost per Medicaid day under OAR 411-070-0442).",
+  "calculator": "Oregon Department of Human Services, Aging and People with Disabilities (APD).",
+  "key_dates": [
+   {
+    "date": "2026-07-01",
+    "event": "Basic rate $568.23; Complex Medical Needs $795.52; Pediatric $1,538.80; Ventilator $1,335.34; Bariatric $1,051.23"
+   }
+  ],
+  "mds_audits": null,
+  "mds_nurse_points": [
+   "MDS coding does not change the Oregon Medicaid per diem; the state pays a flat statewide basic rate.",
+   "Higher payment comes from APD-authorized add-ons (complex medical, ventilator, bariatric, pediatric) based on listed services and documentation, not on the MDS."
+  ],
+  "sources": [
+   {
+    "title": "ODHS APD notice: Medicaid reimbursement rate change effective July 1, 2026",
+    "url": "https://www.oregon.gov/odhs/licensing/apd/provideralerts/odhs-26-028-003-nf-medicaid-reimbursement-rates.pdf",
+    "doc_date": "2026-06-16"
+   },
+   {
+    "title": "OAR 411-070-0027 Complex medical add-on payment authorization",
+    "url": "https://www.law.cornell.edu/regulations/oregon/Or-Admin-Code-SS-411-070-0027",
+    "doc_date": null
+   },
+   {
+    "title": "OAR 411-070-0091 Complex medical add-on services",
+    "url": "https://www.law.cornell.edu/regulations/oregon/Or-Admin-Code-SS-411-070-0091",
+    "doc_date": null
+   },
+   {
+    "title": "OAR 411-070-0442 Rate setting",
+    "url": "https://www.law.cornell.edu/regulations/oregon/Or-Admin-Code-SS-411-070-0442",
+    "doc_date": null
+   }
+  ],
+  "checked_on": "2026-12-15",
+  "confidence": "high",
+  "summary": "Oregon pays flat statewide Medicaid rates by level of care, with no MDS case mix.",
+  "snapshot_kind": "none",
+  "medicaid_capture": {
+   "dep": [
+    "No Medicaid change",
+    "Oregon Medicaid does not move with the MDS."
+   ],
+   "iv": [
+    "No Medicaid change",
+    "Oregon Medicaid does not move with the MDS."
+   ],
+   "rest": [
+    "No Medicaid change",
+    "Oregon Medicaid does not move with the MDS."
+   ]
+  }
+ },
+ {
+  "code": "PA",
+  "state": "Pennsylvania",
+  "status": "transitioning",
+  "components": "PDPM nursing component only; PDPM CMI scores published by Pennsylvania Bulletin notice as 55 Pa. Code Appendix D (values not verified).",
+  "cmi_basis": "Facility MA CMI = mean of individual PDPM CMIs for MA residents on the picture-date CMI report (sets the quarterly resident care rate); statewide average MA CMI if no MA residents. Total facility CMI (all payers) from the February 1 picture date is used for price setting.",
+  "assessments_counted": "Blend period (Apr-Dec 2026): most recent comprehensive assessment for the PDPM portion. From January 1, 2027: most recent classifiable assessment of any type. Residents in census if admitted on/before the picture date and not discharged return-not-anticipated.",
+  "picture_dates": "First day of the second month of each quarter: Feb 1 (July 1 rate), May 1 (October 1 rate), Aug 1 (January 1 rate), Nov 1 (April 1 rate).",
+  "missing_assessment_rule": "No valid assessment in the time frame: lowest PDPM CMI for the MA CMI and highest PDPM CMI for the total facility CMI. Uncorrected error on a classifiable item = 'no/not present'. No valid CMI report in time: same lowest/highest rule.",
+  "rate_update_frequency": "Quarterly.",
+  "calculator": "PA DHS Office of Long-Term Living with Myers and Stauffer (Resident Data Reporting Manual). Facilities must return a valid CMI report within the set time frame.",
+  "key_dates": [
+   {
+    "date": "2024-10-12",
+    "event": "Proposed rule 'Transition to Patient Driven Payment Model' published (54 Pa.B. No. 41)."
+   },
+   {
+    "date": "2025-08-02",
+    "event": "SPA PA-25-0020 effective date."
+   },
+   {
+    "date": "2025-11-01",
+    "event": "First picture date for the April 1, 2026 rate (PDPM CMIs)."
+   },
+   {
+    "date": "2025-11-13",
+    "event": "CMS approves SPA PA-25-0020."
+   },
+   {
+    "date": "2026-04-01",
+    "event": "Blend: 75% RUG-III / 25% PDPM."
+   },
+   {
+    "date": "2026-07-01",
+    "event": "Blend: 50% RUG-III / 50% PDPM."
+   },
+   {
+    "date": "2026-10-01",
+    "event": "Blend: 25% RUG-III / 75% PDPM."
+   },
+   {
+    "date": "2027-01-01",
+    "event": "100% PDPM; most recent classifiable assessment of any type used."
+   }
+  ],
+  "mds_audits": null,
+  "mds_nurse_points": [
+   "Know the picture dates (Feb 1, May 1, Aug 1, Nov 1). A resident with no valid assessment gets the lowest PDPM CMI for the MA CMI.",
+   "Correct errors on classifiable items in the time frame; an uncorrected item is treated as 'no/not present'.",
+   "Through December 2026 the PDPM portion uses the most recent comprehensive assessment; from January 2027 any most recent classifiable assessment (including quarterlies) counts."
+  ],
+  "sources": [
+   {
+    "title": "SPA PA-25-0020 (Attachment 4.19-D, PDPM)",
+    "url": "https://www.medicaid.gov/medicaid/spa/downloads/PA-25-0020.pdf",
+    "doc_date": "2025-11-13"
+   },
+   {
+    "title": "Pennsylvania Bulletin Vol. 54 No. 41, proposed rulemaking",
+    "url": "https://pacodeandbulletin.gov/secure/pabulletin/data/vol54/54-41/54_41_prm.pdf",
+    "doc_date": "2024-10-12"
+   },
+   {
+    "title": "PA Resident Data Reporting Manual (title only)",
+    "url": "https://prddhs.pwpca.pa.gov/providers/Documents/Long_Term_Nursing_Facilities/Resident%20Data%20Reporting%20Manual_10.01.2023.pdf",
+    "doc_date": "2023-10-01"
+   }
+  ],
+  "checked_on": "2026-12-15",
+  "confidence": "high",
+  "summary": "Pennsylvania is blending its Medicaid case mix from RUG-III to PDPM nursing, reaching 100% PDPM on January 1, 2027.",
+  "snapshot_kind": "picture",
+  "snapshot_md": [
+   "02-01",
+   "05-01",
+   "08-01",
+   "11-01"
+  ],
+  "snapshot_note": "It sets the rate two months later.",
+  "medicaid_capture": {
+   "dep": [
+    "Counts",
+    "Depression moves the PDPM nursing group that Pennsylvania Medicaid pays on."
+   ],
+   "rest": [
+    "Counts",
+    "Two or more restorative programs move the nursing group in reduced physical function."
+   ],
+   "iv": [
+    "No Medicaid change",
+    "Pennsylvania Medicaid uses the nursing part of PDPM only."
+   ]
+  },
+  "foster_medicaid_check": "Depression, restorative and function items on Medicaid MDS before each Pennsylvania picture date"
+ },
+ {
+  "code": "RI",
+  "state": "Rhode Island",
+  "status": "pdpm",
+  "components": "PDPM nursing component only: the 3rd character of the provider-calculated HIPPS code (Z0100A) on the MDS. The state does not regroup. Weights set by RI EOHHS (values not verified).",
+  "cmi_basis": "Resident-specific: each Medicaid day priced at the PDPM nursing weight of the resident's MDS record on file in MMIS.",
+  "assessments_counted": "All MDS records sent by CMS through RIDOH: comprehensive, quarterly, PPS, IPA, PPS discharge (NPE), discharge (ND), entry tracking (NT). The ARD starts each record's date span; the prior record ends the day before.",
+  "picture_dates": "None. If a claim month has more than one code, MMIS uses the code on file on the 15th of the month.",
+  "missing_assessment_rule": "A record with no PDPM code loads as base weight 'ZZZZ'; any ZZZZ day in the claim span pays the whole claim at ZZZZ. A claim day with no PDPM record suspends 30 days, then denies.",
+  "rate_update_frequency": "Per claim, from the MDS on file; weights and rates supplied by EOHHS.",
+  "calculator": "RI EOHHS sets weights and rates; Gainwell loads MDS into MMIS weekly from RIDOH.",
+  "key_dates": [
+   {
+    "date": "2024-09-01",
+    "event": "RI starts collecting MDS data needed for PDPM HIPPS codes."
+   },
+   {
+    "date": "2025-10-01",
+    "event": "PDPM applies to dates of service on/after this date; OSA no longer required except for retroactive RUG assessments with ARD before 10/1/2025."
+   },
+   {
+    "date": "2025-11-01",
+    "event": "First PDPM claims run in the November 2025 financial cycle."
+   },
+   {
+    "date": "2026-05-19",
+    "event": "EOHHS posts updated PDPM deck."
+   }
+  ],
+  "mds_audits": null,
+  "mds_nurse_points": [
+   "Put the resident SSN and date of birth on every MDS (Section X for corrections); otherwise MMIS will not load it and the claim suspends, then denies.",
+   "Z0100A drives payment. A blank HIPPS code on any record pays the whole claim at the ZZZZ base rate.",
+   "Submit separate entry and discharge records, and send corrections or inactivations on a different day from the record they fix."
+  ],
+  "sources": [
+   {
+    "title": "RI EOHHS Updated Patient Driven Payment Model deck",
+    "url": "https://eohhs.ri.gov/sites/g/files/xkgbur226/files/2026-05/Updated%20Patient%20Driven%20Payment%20Model%20-%205.19.26.pdf",
+    "doc_date": "2026-05-19"
+   },
+   {
+    "title": "RI EOHHS PDPM Information Guide v1.0 (title only)",
+    "url": "https://eohhs.ri.gov/sites/g/files/xkgbur226/files/2025-08/PDPM%20Information%20Guide%20%20v1.0_0.pdf",
+    "doc_date": "2025-08"
+   },
+   {
+    "title": "SPA RI-25-0014 (search excerpt only)",
+    "url": "https://www.medicaid.gov/medicaid/spa/downloads/RI-25-0014.pdf",
+    "doc_date": "2025-08-29"
+   }
+  ],
+  "checked_on": "2026-12-15",
+  "confidence": "high",
+  "summary": "Rhode Island pays each Medicaid day by the PDPM nursing letter of the HIPPS code on the MDS.",
+  "snapshot_kind": "per_resident",
+  "medicaid_capture": {
+   "dep": [
+    "Counts",
+    "Depression moves the PDPM nursing group that Rhode Island Medicaid pays on."
+   ],
+   "rest": [
+    "Counts",
+    "Two or more restorative programs move the nursing group in reduced physical function."
+   ],
+   "iv": [
+    "No Medicaid change",
+    "Rhode Island Medicaid uses the nursing part of PDPM only."
+   ]
+  },
+  "foster_medicaid_check": "Depression, restorative and function items on every Medicaid MDS, since each one sets that resident's rate"
+ },
+ {
+  "code": "SC",
+  "state": "South Carolina",
+  "status": "no_case_mix",
+  "components": null,
+  "cmi_basis": "None for the base per diem. Rates are cost-based with cost center standards and a 'skilled percent' from Medicaid paid days.",
+  "assessments_counted": null,
+  "picture_dates": null,
+  "missing_assessment_rule": null,
+  "rate_update_frequency": "Annual (October 1).",
+  "calculator": "SCDHHS Division of Long-Term Care Reimbursements.",
+  "key_dates": [
+   {
+    "date": "2023-10-01",
+    "event": "Qualifying non-state governmental NFs with a supplemental payment must use the OSA to calculate RUG-IV groups"
+   },
+   {
+    "date": "2026-10-01",
+    "event": "Rates from FYE 9/30/2025 cost reports, 1.7% inflation, 90% minimum occupancy"
+   }
+  ],
+  "mds_audits": null,
+  "mds_nurse_points": [
+   "MDS coding does not change the base South Carolina Medicaid per diem.",
+   "Non-state governmental facilities in the supplemental (EPSN) program used RUG-IV through the OSA; check with SCDHHS how this works after the OSA ended."
+  ],
+  "sources": [
+   {
+    "title": "SCDHHS Public Notice of Final Action, LTC payment rates effective Oct. 1, 2026",
+    "url": "https://www.scdhhs.gov/sites/dhhs/files/2026%20Final%20NH%20Public%20Notice.pdf",
+    "doc_date": "2026-09-08"
+   },
+   {
+    "title": "SCDHHS Public Notice of Final Action, LTC payment rates effective Oct. 1, 2023",
+    "url": "https://scdhhs.gov/sites/dhhs/files/documents/Public%20Notice-FINAL%20NH%2010-1-23%20(v7)%20w%20RMK%20signature.pdf",
+    "doc_date": "2023-09-15"
+   },
+   {
+    "title": "SCDHHS Final Action: Essential Public Safety Net Nursing Facility Payment Program",
+    "url": "https://scdhhs.gov/communications/final-action-essential-public-safety-net-nursing-facility-payment-program",
+    "doc_date": "2019-12-31"
+   }
+  ],
+  "checked_on": "2026-12-15",
+  "confidence": "high",
+  "summary": "South Carolina pays a cost-based Medicaid rate, with no MDS case mix in the base rate.",
+  "snapshot_kind": "none",
+  "medicaid_capture": {
+   "dep": [
+    "No Medicaid change",
+    "South Carolina Medicaid does not move with the MDS."
+   ],
+   "iv": [
+    "No Medicaid change",
+    "South Carolina Medicaid does not move with the MDS."
+   ],
+   "rest": [
+    "No Medicaid change",
+    "South Carolina Medicaid does not move with the MDS."
+   ]
+  }
+ },
+ {
+  "code": "SD",
+  "state": "South Dakota",
+  "status": "pdpm",
+  "components": "PDPM nursing component (25 groups) sets the case-mix adjusted direct care rate. Weight version not confirmed. Replaced M3PI/RUG-III (34-group).",
+  "cmi_basis": "Facility direct care rate set annually from a facility average case mix score (cost normalization); payment for each Medicaid resident follows the resident's level of care by PDPM nursing case mix weight. Non-direct care rate is flat per facility.",
+  "assessments_counted": null,
+  "picture_dates": null,
+  "missing_assessment_rule": null,
+  "rate_update_frequency": "Annual (rates set before July 1 for July 1 - June 30); per-resident level changes with assessments.",
+  "calculator": "South Dakota Department of Human Services / DSS Medicaid, with contractor Myers and Stauffer (design and rebase).",
+  "key_dates": [
+   {
+    "date": "2023-07-01",
+    "event": "PDPM-based case mix and rebase to 2021 cost reports (SPA approved 2024-01-30)"
+   },
+   {
+    "date": "2024-07-24",
+    "event": "SDAHO resource document describes the methodology"
+   }
+  ],
+  "mds_audits": "Not confirmed in this research.",
+  "mds_nurse_points": [
+   "The PDPM nursing group on each Medicaid resident's assessment drives that resident's direct care payment.",
+   "Extraordinary care add-ons (behavior, vent, wounds, TBI/SCI, TPN, complex conditions) are separate from case mix and need their own documentation."
+  ],
+  "sources": [
+   {
+    "title": "South Dakota Medicaid State Plan Attachment 4.19-D, Payment Methodologies for NFs and ICFs",
+    "url": "https://dss.sd.gov/docs/medicaid/medicaidstateplan/4_GeneralProgramAdministration/4.19/Attachment_4.19_D_Payment_Methodologies_for_NFs_and_ICFs.pdf",
+    "doc_date": "approval 2024-01-30; pages effective 2023-07-01 and 2025-07-01"
+   },
+   {
+    "title": "SDAHO - Nursing Facility Rate Methodology Resource Document (2024 update)",
+    "url": "https://sdaho.org/wp-content/uploads/2024/08/NF-Rate-Methodology-2024-Update.pdf",
+    "doc_date": "2024-07-24"
+   },
+   {
+    "title": "SD adopted rules ARSD 67:16:04 (PDPM case mix score definition; seen via search snippet)",
+    "url": "https://rules.sd.gov/Uploads/764_AdoptedRules.pdf",
+    "doc_date": "not read"
+   }
+  ],
+  "checked_on": "2026-12-15",
+  "confidence": "medium",
+  "summary": "South Dakota pays each Medicaid resident's direct care by the PDPM nursing case-mix weight.",
+  "snapshot_kind": "per_resident",
+  "medicaid_capture": {
+   "dep": [
+    "Counts",
+    "Depression moves the PDPM nursing group that South Dakota Medicaid pays on."
+   ],
+   "rest": [
+    "Counts",
+    "Two or more restorative programs move the nursing group in reduced physical function."
+   ],
+   "iv": [
+    "No Medicaid change",
+    "South Dakota Medicaid uses the nursing part of PDPM only."
+   ]
+  },
+  "foster_medicaid_check": "Depression, restorative and function items on every Medicaid MDS, since each one sets that resident's rate"
+ },
+ {
+  "code": "TN",
+  "state": "Tennessee",
+  "status": "pdpm",
+  "components": "PDPM nursing component (hierarchy over 25 nursing groups). CMI version not confirmed.",
+  "cmi_basis": "Facility-wide and Medicaid semiannual time-weighted average CMIs; direct care price x Medicaid semiannual average CMI.",
+  "assessments_counted": "MDS assessments transmitted and accepted by CMS in a window that starts 10 months and ends 4 months before the semiannual rate period.",
+  "picture_dates": "None (time-weighted MDS collection period).",
+  "missing_assessment_rule": "Delinquent MDS gets the lowest CMI (BC1-Delinquent or successor).",
+  "rate_update_frequency": "Semiannual.",
+  "calculator": "TennCare or its contractor (Myers and Stauffer named in TennCare MDS/PDPM memo). Preliminary Case Mix Index Report about the 15th day of the second month after the collection period; 10 business days to correct; Final report with cut-off date.",
+  "key_dates": [
+   {
+    "date": "2018-07-01",
+    "event": "Acuity-based (case mix) reimbursement starts"
+   },
+   {
+    "date": "2024-07-01",
+    "event": "PDPM used for rate periods beginning on this date (per June 2026 rule compilation; search index only)"
+   },
+   {
+    "date": "2026-06-29",
+    "event": "Rule amendments effective; RUG-IV references replaced with PDPM in report process"
+   },
+   {
+    "date": "2026-07-01",
+    "event": "New MDS case-mix review penalty procedure applies to reviews starting on or after this date (rule 1200-13-02-.18)"
+   }
+  ],
+  "mds_audits": "Yes (rule 1200-13-02-.18): random-sample MDS case-mix reviews; if the unsupported share exceeds a threshold, an expanded sample; if still above, the Administrative and Operating cost component is reduced by a percentage that grows with consecutive unsupported reviews (first review about 0.50% to 1.50%); lost pay not recoverable. Exact table not verified.",
+  "mds_nurse_points": [
+   "Rates change twice a year from a fixed MDS window, so late or weak assessments can affect a full six-month rate.",
+   "Use the 10-business-day window after the Preliminary Case Mix Index Report to fix missing or wrong MDS records.",
+   "From July 2026, unsupported MDS coding in a case-mix review can cut the Administrative and Operating rate component."
+  ],
+  "sources": [
+   {
+    "title": "Tenn. Comp. R. & Regs. ch. 1200-13-02, June 2026 revision",
+    "url": "https://publications.tnsosfiles.com/rules/1200/1200-13/1200-13-02.20260629.pdf",
+    "doc_date": "2026-06-29"
+   },
+   {
+    "title": "TN rule filing adding 1200-13-02-.18 (MDS case-mix reviews)",
+    "url": "https://publications.tnsosfiles.com/rules_filings/01-18-26.pdf",
+    "doc_date": "2026-01"
+   },
+   {
+    "title": "Tenn. Comp. R. & Regs. 1200-13-02-.07 Case Mix Index Calculation (older RUG-IV text)",
+    "url": "https://www.law.cornell.edu/regulations/tennessee/Tenn-Comp-R-Regs-1200-13-02-.07",
+    "doc_date": "2021-04-28"
+   },
+   {
+    "title": "Tenn. Comp. R. & Regs. 1200-13-02-.08 Case Mix Index Reports Process (older text)",
+    "url": "https://www.law.cornell.edu/regulations/tennessee/Tenn-Comp-R-Regs-1200-13-02-.08",
+    "doc_date": "2018-07-30"
+   },
+   {
+    "title": "TennCare MDS PDPM memo",
+    "url": "https://www.tn.gov/content/dam/tn/tenncare/documents/TennCareMDSPDPMMemo.pdf",
+    "doc_date": null
+   }
+  ],
+  "checked_on": "2026-12-15",
+  "confidence": "medium",
+  "summary": "Tennessee adjusts the Medicaid direct care rate by a time-weighted PDPM nursing case mix, twice a year.",
+  "snapshot_kind": "unknown",
+  "medicaid_capture": {
+   "dep": [
+    "Counts",
+    "Depression moves the PDPM nursing group that Tennessee Medicaid pays on."
+   ],
+   "rest": [
+    "Counts",
+    "Two or more restorative programs move the nursing group in reduced physical function."
+   ],
+   "iv": [
+    "No Medicaid change",
+    "Tennessee Medicaid uses the nursing part of PDPM only."
+   ]
+  }
+ },
+ {
+  "code": "TX",
+  "state": "Texas",
+  "status": "pdpm",
+  "components": "Texas-specific PDPM LTC: Nursing (6 groups, one per PDPM nursing category: E, H, L, C, B, P) and NTA (3 groups: score 9+, 3-8, 0-2) are case-mix adjusted; plus a BIMS/cognitive impairment level (adds 5% of the highest CMI-adjusted nursing rate) and an HIV/AIDS enhanced rate (highest NTA rate plus 18% of the nursing rate, billed with ICD-10 B20). Nursing and NTA CMIs are based on CMS Medicare SNF PDPM CMIs from the FY2024 final rule. No PT, OT or SLP components. HHSC does not use the CMS HIPPS code. Other rate components (1 TAC 355.318): Dietary, Operations, Administration, Fixed Capital Assets (non-case-mix).",
+  "cmi_basis": "Resident-specific: each resident's PDPM LTC group sets that resident's daily rate (bill codes PD001 and up; level shown on MESAV). Not a facility average.",
+  "assessments_counted": "All MDS OBRA assessments from a Medicaid-contracted NF, with the LTCMI section completed for medical necessity and Medicaid payment. Admission assessment effective on entry date (A1600); other OBRA assessments effective on date signed complete (Z0500). PPS-only assessments: not confirmed.",
+  "picture_dates": "No snapshot; continuous per-resident levels by assessment effective date. Residents moved to PDPM LTC at the first MDS with ARD on or after 2025-09-01 in their normal cycle.",
+  "missing_assessment_rule": "Pre-PDPM late-assessment and effective-date rules unchanged. Z01 = PDPM LTC value from an incomplete MDS. PCE = default level requested through the LTCMI to fill a gap in a resident's level record; PCE rates differ for RUG and PDPM LTC.",
+  "rate_update_frequency": "Per-resident level changes with each new effective assessment; rate amounts set by HHSC rate actions (generally each state fiscal year from September 1).",
+  "calculator": "HHSC (rates, Provider Finance Department); TMHP LTC Online Portal calculates the PDPM LTC score before LTCMI submission.",
+  "key_dates": [
+   {
+    "date": "2022-04",
+    "event": "NF-PMAC recommends a Texas version of PDPM"
+   },
+   {
+    "date": "2024-09-11",
+    "event": "HHSC adopts TAC amendments establishing PDPM LTC"
+   },
+   {
+    "date": "2024-10-01",
+    "event": "Public rate hearing on PDPM LTC rates"
+   },
+   {
+    "date": "2025-06-03",
+    "event": "HHSC provider engagement webinar and FAQ"
+   },
+   {
+    "date": "2025-09-01",
+    "event": "PDPM LTC effective; RUG-III ends (residents switch at first ARD on or after this date)"
+   },
+   {
+    "date": "2026-02-04",
+    "event": "IL 2026-03: RUG-III rules 1 TAC 355.306 and 355.307 repealed; components listed per 355.318"
+   },
+   {
+    "date": "2027",
+    "event": "OIG expects to start reviewing calendar-2025 MDS assessments under PDPM"
+   }
+  ],
+  "mds_audits": "HHS-OIG Surveillance Utilization Review (SUR) does retrospective MDS reviews of paid claims (in 2025 it was reviewing claims paid 4/1/2022-8/31/2022). OIG expects to begin reviewing calendar-2025 PDPM-era MDS in calendar 2027. Penalty/recoupment details for PDPM LTC not confirmed.",
+  "mds_nurse_points": [
+   "Texas does not use the CMS HIPPS code. The Texas PDPM LTC group comes from the TMHP portal and shows on MESAV; complete the LTCMI section or the MDS is not used for Medicaid payment.",
+   "Only nursing category, NTA score band (0-2, 3-8, 9+) and cognitive impairment change the Texas rate. Accurate NTA conditions and BIMS coding carry most of the acuity money.",
+   "HIV/AIDS cannot be coded on the MDS. Bill the HIV/AIDS PDPM LTC bill code with ICD-10 B20 on the claim to get the enhanced rate."
+  ],
+  "sources": [
+   {
+    "title": "HHSC PFD: Patient Driven Payment Model for Long-Term Care Rate Setting Methodology for Nursing Facilities",
+    "url": "https://pfd.hhs.texas.gov/long-term-services-supports/nursing-facility/patient-driven-payment-model-long-term-care-rate-setting-methodology-nursing-facilities",
+    "doc_date": null
+   },
+   {
+    "title": "HHSC Nursing Facility PDPM LTC Provider Engagement webinar slides",
+    "url": "https://pfd.hhs.texas.gov/sites/default/files/documents/long-term-svcs/pdpm-ltc-webinar-presen-6-3-25.pdf",
+    "doc_date": "2025-06-03"
+   },
+   {
+    "title": "HHSC NF PDPM LTC Provider Engagement Webinar FAQ",
+    "url": "https://pfd.hhs.texas.gov/sites/default/files/documents/long-term-svcs/pdpm-ltc-overview-6-3-25-webinar-faqs.pdf",
+    "doc_date": "2025-06-03"
+   },
+   {
+    "title": "HHSC Information Letter No. 2026-03 (Rider 25 and SB 457: PDPM LTC methodology)",
+    "url": "https://pfd.hhs.texas.gov/sites/default/files/documents/il2026-03.pdf",
+    "doc_date": "2026-02-04"
+   }
+  ],
+  "checked_on": "2026-12-15",
+  "confidence": "high",
+  "summary": "Texas pays each Medicaid resident's rate from a Texas version of PDPM, nursing and NTA, since September 1, 2025.",
+  "snapshot_kind": "per_resident",
+  "medicaid_capture": {
+   "dep": [
+    "No Medicaid change",
+    "Texas's nursing groups have no depression split."
+   ],
+   "rest": [
+    "No Medicaid change",
+    "Texas's nursing groups have no restorative split."
+   ],
+   "iv": [
+    "Counts",
+    "Texas Medicaid scores NTA points as well as nursing."
+   ]
+  },
+  "foster_medicaid_check": "Nursing and NTA items on every Medicaid MDS, since each one sets that resident's rate"
+ },
+ {
+  "code": "UT",
+  "state": "Utah",
+  "status": "pdpm",
+  "components": "Not confirmed in primary text. R414-504 defines PDPM and the rate sheet column is 'Case Mix x Base PDPM'. A consultant guide says all five PDPM components with Medicare CMIs and the Salt Lake City wage index (unverified). Rate = case mix component (includes raw food) + flat rate component + property (FRV) component, plus add-ons (SRS, behavioral complex tiers).",
+  "cmi_basis": "Facility-wide average case mix score of Medicaid residents, normalized (rate sheet 'Case Mix Normal'), times a quarterly dollar conversion factor (base $107.64 for Jan-Mar 2026).",
+  "assessments_counted": "Three months of MDS assessment data per quarter; assessments for intensive skilled add-on residents excluded; inaccurate or incomplete data excluded. Assessment types not confirmed.",
+  "picture_dates": "Quarterly, with lag: Jan-Mar MDS sets July 1 rates; Apr-Jun sets Oct 1; Jul-Sep sets Jan 1; Oct-Dec sets Apr 1. Data extracted around the last business day of the second month before the rate date.",
+  "missing_assessment_rule": "Inaccurate or incomplete MDS excluded; state may withhold payments for late or inaccurate MDS. Facilities with under 20% Medicaid FFS days or under six months of data, and new facilities, get the state average CMI.",
+  "rate_update_frequency": "Quarterly (case mix); inflation and FRV each July 1.",
+  "calculator": "Utah DHHS, Division of Integrated Healthcare (reimbursement unit)",
+  "key_dates": [
+   {
+    "date": "2023-07-01",
+    "event": "OSA required with OBRA/PPS assessments for all facilities to gather RUG data for the UPL"
+   },
+   {
+    "date": "2025-07-02",
+    "event": "R414-504 last changed"
+   },
+   {
+    "date": "2026-03-01",
+    "event": "Behavioral complex Tier 1/Tier 2 and SRS add-on amounts effective (TN 26-0001)"
+   },
+   {
+    "date": "2026-07-01",
+    "event": "Routine/non-routine services aligned with Medicare PDPM (therapy etc. moved into daily rate); case mix component increased; 'RUG' removed from UPL section (TN 24-0003, approved 2026-08-11)"
+   },
+   {
+    "date": "2027-01-01",
+    "event": "Final rates for Jan 1 - Mar 31, 2027 posted"
+   }
+  ],
+  "mds_audits": "No onsite case-mix audit program found. Department may exclude inaccurate or incomplete MDS and may withhold Title XIX payments until MDS submission or accuracy issues are fixed. Facilities can request a preview report to correct errors before each quarter.",
+  "mds_nurse_points": [
+   "Request the MDS Case Mix Preview Report about two months before each rate quarter (around Nov 1, Feb 1, May 1, Aug 1) and correct MDS errors fast; corrections reach Medicaid with about a three-day lag.",
+   "Only Medicaid residents' assessments count toward the facility case mix, and inaccurate or incomplete records are dropped.",
+   "Late or inaccurate MDS submission can lead the state to withhold Medicaid payments."
+  ],
+  "sources": [
+   {
+    "title": "Utah Admin. Code R414-504 Nursing Facility Payments",
+    "url": "https://adminrules.utah.gov/Rule/1002",
+    "doc_date": "2025-07-02"
+   },
+   {
+    "title": "Utah Medicaid State Plan Attachment 4.19-D",
+    "url": "https://medicaid-documents.dhhs.utah.gov/stateplan/spa/4.19-D.pdf",
+    "doc_date": "2026-08-11"
+   },
+   {
+    "title": "Utah DHHS MDS Case Mix Preview Report page",
+    "url": "https://medicaid.utah.gov/stplan/longtermcarenfcmr",
+    "doc_date": null
+   },
+   {
+    "title": "Utah DHHS Long-Term Care Resources: Nursing Facility Rates",
+    "url": "https://medicaid.utah.gov/stplan/longtermcarenfra/",
+    "doc_date": null
+   },
+   {
+    "title": "Utah Medicaid Nursing Home Rates SFQ 20263 (Jan 1 - Mar 31, 2026), final",
+    "url": "https://medicaid-documents.dhhs.utah.gov/stateplan/NursingHomes/Rates/NF/2026%20Q3%20NF%20Final%20Rates-Industry.pdf",
+    "doc_date": "2026-01-01"
+   },
+   {
+    "title": "Utah DHHS Medicaid update, UHCA conference",
+    "url": "https://medicaid-documents.dhhs.utah.gov/stateplan/UHCA%20Presentation%202024.pdf",
+    "doc_date": "2024-04-17"
+   }
+  ],
+  "checked_on": "2026-12-15",
+  "confidence": "low",
+  "summary": "Utah sets a quarterly Medicaid case-mix index from PDPM-based MDS data for Medicaid residents.",
+  "snapshot_kind": "quarter_end",
+  "snapshot_md": [
+   "03-31",
+   "06-30",
+   "09-30",
+   "12-31"
+  ],
+  "snapshot_note": "Each quarter sets the rate two quarters later."
+ },
+ {
+  "code": "VA",
+  "state": "Virginia",
+  "status": "pdpm",
+  "components": "All five PDPM components (PT, OT, SLP, nursing, NTA). Component CMIs are Medicare values as of September 1 before the rebasing date, weighted by Medicare per diem shares. Weights file 'PDPM Weights Effective October 1, 2025' not read.",
+  "cmi_basis": "Resident-specific: each claim pays facility direct rate x the resident's PDPM weight from the HIPPS code. A facility average Medicaid CMI from quarterly picture dates is used to neutralize costs at rebasing. Crossover claims use weight 1.0.",
+  "assessments_counted": "All valid MDS assessment types accepted; Medicaid-primary claims use the most recent OBRA assessment (may be combined with a Medicare assessment); fifth HIPPS character '6' for OBRA on Medicaid-primary claims.",
+  "picture_dates": "For facility average CMI: March 31, June 30, September 30, December 31 (most recent assessment in the quarter). Rates effective 10/1/2025 used MDS records from 7/1/2023 to 6/30/2024.",
+  "missing_assessment_rule": "Late OBRA assessment (e.g. quarterly ARD more than 92 days after last OBRA ARD): bill the default PDPM code from that day until the next OBRA ARD. Discharge before admission assessment: bill default code (FAQ writes 'ZZZZ'). Unclassifiable assessments get the lowest CMI in the facility average.",
+  "rate_update_frequency": "Rates updated each July 1 (or as the Appropriation Act directs); rebased every three years. Per-resident PDPM code changes with each new assessment.",
+  "calculator": "DMAS (rate setting); Myers and Stauffer is cost settlement and audit contractor. Picture-date CMI report to facilities with a 30-day correction window (state plan text).",
+  "key_dates": [
+   {
+    "date": "2025-10-01",
+    "event": "Claims change from RUG-IV to PDPM codes; OSA no longer needed"
+   },
+   {
+    "date": "2026-05-19",
+    "event": "DMAS PDPM nursing facility FAQ file date"
+   },
+   {
+    "date": "2026-10-01",
+    "event": "VA 26-0027 effective (approved 2026-12-03): special peer group operating rates 25.4% above price-based rates"
+   }
+  ],
+  "mds_audits": null,
+  "mds_nurse_points": [
+   "All five PDPM components count, so PT/OT function and primary diagnosis, SLP and NTA items on OBRA assessments change Medicaid pay for each resident.",
+   "A late OBRA assessment puts the resident on the default code from the day it was due until the next OBRA ARD.",
+   "Report the ARD with Occurrence Code 50 on the claim; if an MDS correction changes the PDPM code, the claims must be adjusted."
+  ],
+  "sources": [
+   {
+    "title": "DMAS bulletin: Change from RUG to PDPM Grouper for Nursing Facility Claim Payments Effective October 1, 2025",
+    "url": "https://vamedicaid.dmas.virginia.gov/vamed/download-pdf-bulletin/22102",
+    "doc_date": "2025-10-01"
+   },
+   {
+    "title": "DMAS Nursing Facility Reimbursement FAQ (Updated for PDPM Implementation)",
+    "url": "https://www.dmas.virginia.gov/media/l2tfu202/nursing-facility-faq-for-pdpm-final_5-19-2026.pdf",
+    "doc_date": "2026-05-19"
+   },
+   {
+    "title": "DMAS SPA 25-019 Nursing Facility Reimbursement Methodology (submission package)",
+    "url": "https://dmas.virginia.gov/media/x2bbekn3/spa-25-019_nursing-facility-reimbursement-methodology.pdf",
+    "doc_date": null
+   },
+   {
+    "title": "CMS approval VA 26-0027",
+    "url": "https://www.medicaid.gov/medicaid/spa/downloads/VA-26-0027.pdf",
+    "doc_date": "2026-12-03"
+   }
+  ],
+  "checked_on": "2026-12-15",
+  "confidence": "high",
+  "summary": "Virginia pays each Medicaid claim by the resident's PDPM code, using all five components, since October 1, 2025.",
+  "snapshot_kind": "per_resident",
+  "medicaid_capture": {
+   "dep": [
+    "Counts",
+    "Depression moves the PDPM nursing group that Virginia Medicaid pays on."
+   ],
+   "rest": [
+    "Counts",
+    "Two or more restorative programs move the nursing group in reduced physical function."
+   ],
+   "iv": [
+    "Counts",
+    "Virginia Medicaid scores NTA points as well as nursing."
+   ]
+  },
+  "foster_medicaid_check": "Nursing and NTA items on every Medicaid MDS, since each one sets that resident's rate"
+ },
+ {
+  "code": "VT",
+  "state": "Vermont",
+  "status": "pdpm",
+  "components": "PDPM nursing component only ('variant of PDPM'), 25 classes; manual weights match CMS PDPM nursing CMIs (for example HBC1 1.76, PA1 0.62).",
+  "cmi_basis": "Facility average. Quarterly average case-mix score of Medicaid residents adjusts the nursing care rate (rate per case-mix point x new average). All-resident average used for base-year nursing cost per case-mix point.",
+  "assessments_counted": null,
+  "picture_dates": "Quarterly certification by DLP; snapshot rule not found.",
+  "missing_assessment_rule": null,
+  "rate_update_frequency": "Quarterly: January 1, April 1, July 1, October 1.",
+  "calculator": "DAIL Division of Licensing and Protection computes and certifies average case-mix scores; AHS Division of Rate Setting sets rates. SFY2026 rebase used scores calculated directly from CMS data.",
+  "key_dates": [
+   {
+    "date": "2024-07-01",
+    "event": "Phase-in: 75% last RUG-IV score / 25% PDPM."
+   },
+   {
+    "date": "2024-10-01",
+    "event": "Phase-in: 50% RUG-IV / 50% PDPM."
+   },
+   {
+    "date": "2025-01-01",
+    "event": "Phase-in: 25% RUG-IV / 75% PDPM."
+   },
+   {
+    "date": "2025-04-01",
+    "event": "100% PDPM (phase-in section ends 3/31/2025)."
+   },
+   {
+    "date": "2025-12-15",
+    "event": "AHS/DVHA report: contractor engaged for PDPM validation audits; audits to launch in 2026."
+   }
+  ],
+  "mds_audits": "Independent contractor PDPM data validation audits (documentation, coding, CMI calculations) with an education period, launching in 2026. Penalties not found.",
+  "mds_nurse_points": [
+   "Only nursing-component items move the Vermont Medicaid case-mix score.",
+   "The Medicaid average score updates the nursing rate every quarter, so errors show up fast.",
+   "PDPM validation audits start in 2026; document to support each nursing item."
+  ],
+  "sources": [
+   {
+    "title": "Vermont Nursing Facility Provider Manual",
+    "url": "https://vtmedicaid.com/assets/manuals/NursingFacilityProviderManual.pdf",
+    "doc_date": "2024-06-11"
+   },
+   {
+    "title": "AHS/DVHA Report to the Legislature (Act 27 of 2025, Sec. E.306)",
+    "url": "https://legislature.vermont.gov/assets/Legislative-Reports/DVHA-Legislative-Report-EFR-FINAL.pdf",
+    "doc_date": "2025-12-15"
+   }
+  ],
+  "checked_on": "2026-12-15",
+  "confidence": "medium",
+  "summary": "Vermont adjusts the Medicaid nursing rate each quarter by the PDPM nursing case mix of Medicaid residents.",
+  "snapshot_kind": "unknown",
+  "medicaid_capture": {
+   "dep": [
+    "Counts",
+    "Depression moves the PDPM nursing group that Vermont Medicaid pays on."
+   ],
+   "rest": [
+    "Counts",
+    "Two or more restorative programs move the nursing group in reduced physical function."
+   ],
+   "iv": [
+    "No Medicaid change",
+    "Vermont Medicaid uses the nursing part of PDPM only."
+   ]
+  }
+ },
+ {
+  "code": "WA",
+  "state": "Washington",
+  "status": "pdpm",
+  "components": "PDPM nursing component only (nursing CMG from the HIPPS code). CMI version or state normalization not stated in sources read.",
+  "cmi_basis": "Medicaid average CMI (day-weighted, default cases included) updates the direct care rate semiannually; facility average CMI (defaults excluded) sets cost per case mix unit in rebasing (RCW 74.46.501).",
+  "assessments_counted": "MDS assessments completed and transmitted for residents in the facility during each calendar quarter; Medicaid average uses Medicaid residents only; each weight multiplied by days in the group.",
+  "picture_dates": "No single picture date. Quarterly day-weighted CMIs (Jan-Mar, Apr-Jun, Jul-Sep, Oct-Dec); data cut-off one month and one day after quarter end; July 1, 2025 rate used the '1 Semiannual 2025 Case Mix Report'.",
+  "missing_assessment_rule": "WAC 388-96-738 (last amended 2015): death or acute transfer before initial assessment = group HD2; other discharge before initial assessment or untimely assessment = default BC1; all counted as Medicaid. These are RUG-era codes; a 2024 preproposal (WSR 24-14-072) to update them for PDPM was found, but no adopted change.",
+  "rate_update_frequency": "Direct care rate updated semiannually (July 1 and January 1) from quarterly CMIs; annual July 1 rate letter.",
+  "calculator": "DSHS ALTSA Management Services Division / Office of Rates Management (state agency).",
+  "key_dates": [
+   {
+    "date": "2024-06-28",
+    "event": "WSR 24-14-072 preproposal to update default case mix groups (WAC 388-96-738) for PDPM"
+   },
+   {
+    "date": "2024-07-01",
+    "event": "PDPM nursing component replaces RUG for Medicaid rate setting and CMAR reviews; transition floor of at least 9% increase vs June 30, 2024 rate"
+   },
+   {
+    "date": "2025-07-01",
+    "event": "Rates use 1 Semiannual 2025 PDPM nursing component report; minimum 6% and cap 15-16% Direct Care increase vs June 30, 2024; ESSB 5167 add-on holds Direct/Indirect at FY2025 levels"
+   },
+   {
+    "date": "2025-10-01",
+    "event": "CMS ended OSA; no WA impact found because WA already used PDPM"
+   }
+  ],
+  "mds_audits": "Yes. DSHS Case Mix Accuracy Review (CMAR) RN team does periodic on-site MDS reviews (WAC 388-96-905). Error = correction that changes the PDPM nursing component; facility error rate calculated and published; facility must correct data and the rate can change up or down. Decision letter within 5 working days of exit conference; appeal within 10 calendar days.",
+  "mds_nurse_points": [
+   "Only the PDPM nursing component drives the Washington Medicaid rate, so nursing CMG items (GG function, depression PHQ, clinical categories, restorative) matter most.",
+   "Late or missing assessments fall to default groups (BC1, or HD2 for death/acute transfer before the initial assessment), so submit on time.",
+   "CMAR counts an error when a correction changes the nursing component; the facility must correct the MDS and the rate may change."
+  ],
+  "sources": [
+   {
+    "title": "DSHS ALTSA letter NH #2024-037: PDPM replaced RUG for MDS accuracy",
+    "url": "https://www.dshs.wa.gov/sites/default/files/ALTSA/rcs/documents/nh/024-037.pdf",
+    "doc_date": "2024-08-09"
+   },
+   {
+    "title": "DSHS July 1, 2025 Medicaid payment rate letter (NH Rates #2025-001)",
+    "url": "https://www.dshs.wa.gov/sites/default/files/ALTSA/msd/documents/Dear%20Admin%20Rates%20Letter%207-25%20FINAL.pdf",
+    "doc_date": "2025-06-25"
+   },
+   {
+    "title": "RCW 74.46.501 Average case mix indexes",
+    "url": "https://app.leg.wa.gov/RCW/default.aspx?cite=74.46.501",
+    "doc_date": "2024 (2024 c 246 s 4)"
+   },
+   {
+    "title": "WAC 388-96-738 Default case mix group",
+    "url": "https://app.leg.wa.gov/WAC/default.aspx?cite=388-96-738",
+    "doc_date": "2015-05-08 (WSR 15-09-025)"
+   },
+   {
+    "title": "WSR 24-14-072 Preproposal statement of inquiry",
+    "url": "https://lawfilesext.leg.wa.gov/law/wsr/2024/14/24-14-072.htm",
+    "doc_date": "2024-06-28"
+   },
+   {
+    "title": "WAC 388-96-905 Case mix accuracy review",
+    "url": "https://app.leg.wa.gov/WAC/default.aspx?cite=388-96-905",
+    "doc_date": "1998-10-01 (WSR 98-20-023)"
+   }
+  ],
+  "checked_on": "2026-12-15",
+  "confidence": "high",
+  "summary": "Washington adjusts the Medicaid direct care rate twice a year by a day-weighted PDPM nursing case mix.",
+  "snapshot_kind": "quarter_end",
+  "snapshot_md": [
+   "03-31",
+   "06-30",
+   "09-30",
+   "12-31"
+  ],
+  "snapshot_note": "Data closes one month after the quarter ends.",
+  "medicaid_capture": {
+   "dep": [
+    "Counts",
+    "Depression moves the PDPM nursing group that Washington Medicaid pays on."
+   ],
+   "rest": [
+    "Counts",
+    "Two or more restorative programs move the nursing group in reduced physical function."
+   ],
+   "iv": [
+    "No Medicaid change",
+    "Washington Medicaid uses the nursing part of PDPM only."
+   ]
+  },
+  "foster_medicaid_check": "Depression, restorative and function items on Medicaid MDS before each quarter closes"
+ },
+ {
+  "code": "WI",
+  "state": "Wisconsin",
+  "status": "pdpm",
+  "components": "PDPM Nursing Payment Group (NPG) and NTA, using the Medicare PPS CMIs for those components with no variable per diem (durational) factor. NPG CMI weights the Direct Care - Nursing allowance; NTA CMI weights the Direct Care - Other Supplies and Services base. PT, OT and SLP characters are on the claim but are not case-mix adjusted. Special fixed CMIs for bed hold (0.32/0.32), DD, ventilator and hospice room and board classes.",
+  "cmi_basis": "Resident-specific: each Medicaid FFS claim carries the resident's 5-character HIPPS code and is priced from its NPG (3rd character) and NTA (4th character) CMIs. All-resident non-DD CMIs per quarter are used only for cost allocation.",
+  "assessments_counted": "Active OBRA assessments, PPS 5-day, IPA and combined OBRA/PPS assessments. OSAs, Medicare Part A PPS discharge assessments and assessments submitted only to Medicare Advantage plans are not valid for billing. The 5-day may carry over after a Medicare-to-Medicaid change until the next required assessment.",
+  "picture_dates": "None: HIPPS from the active assessment applies from the ARD (or admission date) to the day before the next assessment's ARD.",
+  "missing_assessment_rule": "Default HIPPS ZZZZZ (lowest CMIs) when the assessment is more than 92 days old, for late admission assessments (ARD more than 14 days after admission; default for the late days), and for residents discharged before an assessment.",
+  "rate_update_frequency": "Per-resident with each new assessment; base allowances set annually (state fiscal year from July 1) in the Methods of Implementation.",
+  "calculator": "Wisconsin DHS Bureau of Rate Setting (billing guidance prepared by Myers and Stauffer).",
+  "key_dates": [
+   {
+    "date": "2021-07-01",
+    "event": "SPA WI 21-0016 effective (approved 2022-04-29): RUG pricing July-Dec 2021, PDPM pricing from 2022-01-01"
+   },
+   {
+    "date": "2022-01-01",
+    "event": "PDPM acuity-specific per-resident HIPPS billing begins"
+   },
+   {
+    "date": "2022-03-03",
+    "event": "Billing guidance version 2 (Myers and Stauffer)"
+   },
+   {
+    "date": "2026-08-28",
+    "event": "DHS nursing home payment public meeting (SFY 2027 methods)"
+   }
+  ],
+  "mds_audits": "DHS reviews HIPPS codes and MDS data to check billing at the right PDPM level; over-coding may lead to claim recoupment or referral to the Office of the Inspector General. Facilities correct HIPPS codes by revised claims.",
+  "mds_nurse_points": [
+   "The full 5-character HIPPS code must be on the Medicaid claim even though OBRA-only MDS shows a shorter code.",
+   "Both the nursing group and the NTA group pay in Wisconsin, so NTA comorbidities coded on OBRA assessments matter for Medicaid.",
+   "Do not bill from an OSA or a Part A PPS discharge assessment; an assessment older than 92 days falls to ZZZZZ."
+  ],
+  "sources": [
+   {
+    "title": "Wisconsin Medicaid Nursing Home PDPM Acuity Specific Billing Guidance (effective 1/1/2022, v2)",
+    "url": "https://www.dhs.wisconsin.gov/nh-rates/pdpm-billing-guidance.pdf",
+    "doc_date": "2022-03-03"
+   },
+   {
+    "title": "CMS approval and Methods of Implementation, WI 21-0016 (Attachment 4.19-D)",
+    "url": "https://www.medicaid.gov/medicaid/spa/downloads/WI-21-0016.pdf",
+    "doc_date": "2022-04-29 (approval); effective 2021-07-01"
+   },
+   {
+    "title": "DHS Nursing Home Rate Setting page",
+    "url": "https://www.dhs.wisconsin.gov/nh-rates/rate-setting.htm",
+    "doc_date": "last revised 2026-04-01"
+   },
+   {
+    "title": "DHS nursing payment public meeting slides",
+    "url": "https://www.dhs.wisconsin.gov/nh-rates/nursing-payment-meeting-08282026.pdf",
+    "doc_date": "2026-08-28"
+   }
+  ],
+  "checked_on": "2026-12-15",
+  "confidence": "high",
+  "summary": "Wisconsin prices each Medicaid claim from the HIPPS code on the MDS, using the PDPM nursing and NTA groups.",
+  "snapshot_kind": "per_resident",
+  "medicaid_capture": {
+   "dep": [
+    "Counts",
+    "Depression moves the PDPM nursing group that Wisconsin Medicaid pays on."
+   ],
+   "rest": [
+    "Counts",
+    "Two or more restorative programs move the nursing group in reduced physical function."
+   ],
+   "iv": [
+    "Counts",
+    "Wisconsin Medicaid scores NTA points as well as nursing."
+   ]
+  },
+  "foster_medicaid_check": "Nursing and NTA items on every Medicaid MDS, since each one sets that resident's rate"
+ },
+ {
+  "code": "WV",
+  "state": "West Virginia",
+  "status": "pdpm",
+  "components": "PDPM nursing component only (third HIPPS character). CMS nursing CMIs effective October 1, 2023 (FY 2024), held until a rebase.",
+  "cmi_basis": "Resident-specific at the claim level (HIPPS code on revenue code 0550). Facility cost report period CMI is used to normalize direct care cost.",
+  "assessments_counted": "Normal RAI assessments; PDPM items required on stand-alone OBRA assessments since 10/1/2020. WV Section S still required.",
+  "picture_dates": null,
+  "missing_assessment_rule": "HIPPS ZZZZZ identifies that no MDS is available (pay level not confirmed).",
+  "rate_update_frequency": "Semiannual (July 1 and January 1); components rebased every two years; quality component semiannual.",
+  "calculator": "Bureau for Medical Services with Myers and Stauffer (rate questions to WVNF@mslc.com); Gainwell for billing.",
+  "key_dates": [
+   {
+    "date": "2023-10-01",
+    "event": "OSA required with each federally required assessment (to 2024-09-30)"
+   },
+   {
+    "date": "2024-10-01",
+    "event": "PDPM nursing component replaces WV 29-group system; OSA no longer needed"
+   },
+   {
+    "date": "2025-08-28",
+    "event": "CMS approves WV 24-0004"
+   },
+   {
+    "date": "2025-07-01",
+    "event": "Rate phase-in 50% base RUG-era rate / 50% PDPM-based rate"
+   },
+   {
+    "date": "2026-07-01",
+    "event": "Phase-in 25% / 75%; FRV capital added (WV 26-0003, approved 2026-11-23)"
+   },
+   {
+    "date": "2027-07-01",
+    "event": "Phase-in ends: 100% PDPM-based rate"
+   }
+  ],
+  "mds_audits": null,
+  "mds_nurse_points": [
+   "Only the nursing group (third HIPPS character) changes Medicaid pay; PT/OT/SLP/NTA do not.",
+   "Bill the full 5-character HIPPS code; add '0' if the code has 4 characters.",
+   "Complete the WV Section S and PDPM items on stand-alone OBRA assessments."
+  ],
+  "sources": [
+   {
+    "title": "CMS approval WV 24-0004 (PDPM transition)",
+    "url": "https://www.medicaid.gov/medicaid/spa/downloads/WV-24-0004.pdf",
+    "doc_date": "2025-08-28"
+   },
+   {
+    "title": "CMS approval WV 26-0003 (FRV; phase-in table)",
+    "url": "https://www.medicaid.gov/medicaid/spa/downloads/WV-26-0003.pdf",
+    "doc_date": "2026-11-23"
+   },
+   {
+    "title": "WV Case Mix Reimbursement System FAQ (Myers and Stauffer)",
+    "url": "https://bms.wv.gov/media/25531/download?inline",
+    "doc_date": "2024-09-12"
+   },
+   {
+    "title": "WV Payment and Billing Procedures, effective 10/1/2024",
+    "url": "https://bms.wv.gov/media/25541/download?inline",
+    "doc_date": "2024-08-02"
+   },
+   {
+    "title": "BMS memo: MDS 3.0 v1.17.2 PDPM calculations on OBRA assessments",
+    "url": "https://bms.wv.gov/media/25551/download?inline",
+    "doc_date": "2020-07-14"
+   },
+   {
+    "title": "BMS Long-Term Care Services page",
+    "url": "https://bms.wv.gov/node/18371",
+    "doc_date": null
+   }
+  ],
+  "checked_on": "2026-12-15",
+  "confidence": "high",
+  "summary": "West Virginia pays each Medicaid claim by the PDPM nursing letter of the HIPPS code, since October 1, 2024.",
+  "snapshot_kind": "per_resident",
+  "medicaid_capture": {
+   "dep": [
+    "Counts",
+    "Depression moves the PDPM nursing group that West Virginia Medicaid pays on."
+   ],
+   "rest": [
+    "Counts",
+    "Two or more restorative programs move the nursing group in reduced physical function."
+   ],
+   "iv": [
+    "No Medicaid change",
+    "West Virginia Medicaid uses the nursing part of PDPM only."
+   ]
+  },
+  "foster_medicaid_check": "Depression, restorative and function items on every Medicaid MDS, since each one sets that resident's rate"
+ },
+ {
+  "code": "WY",
+  "state": "Wyoming",
+  "status": "pdpm",
+  "components": "PDPM nursing component (preliminary report lists PDPM Nursing Component classification). CMI version not stated.",
+  "cmi_basis": "Facility weighted average Medicaid CMI (day-weighted) divided by the statewide simple average Medicaid CMI, applied to a common healthcare starting price.",
+  "assessments_counted": "Assessments for Medicaid residents in the prior quarter completed and accepted into the CMS system; Medicaid = non-PPS assessment with a valid Medicaid number in A0700; weighted by days in each group.",
+  "picture_dates": "No single picture date; prior quarter day-weighted.",
+  "missing_assessment_rule": "Default group and weight (set by the Department) for death or discharge before the initial assessment and for untimely assessments. Zero CMI uses the most recent quarter; no data uses the statewide average.",
+  "rate_update_frequency": "Quarterly.",
+  "calculator": "Wyoming Department of Health, Division of Healthcare Financing (contractor not confirmed).",
+  "key_dates": [
+   {
+    "date": "2025-07-01",
+    "event": "PDPM case mix effective (SPA WY-25-0007)"
+   },
+   {
+    "date": "2025-09-22",
+    "event": "SPA WY-25-0007 submitted to CMS"
+   },
+   {
+    "date": "2025-10-01",
+    "event": "CMS ended OSA; Wyoming already on PDPM"
+   },
+   {
+    "date": "2026-11-05",
+    "event": "CMS approved WY-25-0007"
+   }
+  ],
+  "mds_audits": "Yes. The Department conducts MDS reviews; errors that change the CMI lead to retroactive rate adjustment for all affected quarters (default-classified residents excluded). Frequency not stated.",
+  "mds_nurse_points": [
+   "Check the preliminary roster report before each rate quarter and submit missing assessments or corrections to iQIES before the final rate.",
+   "Only non-PPS assessments with a valid Medicaid number in A0700 count as Medicaid.",
+   "Untimely assessments get a default group, and MDS errors found later are recovered for every affected quarter."
+  ],
+  "sources": [
+   {
+    "title": "CMS approval WY-25-0007, Attachment 4.19-D (PDPM)",
+    "url": "https://www.medicaid.gov/medicaid/spa/downloads/WY-25-0007.pdf",
+    "doc_date": "2026-11-05"
+   },
+   {
+    "title": "WDH nursing home rates 04/01/2026-06/30/2026 (search excerpt)",
+    "url": "https://health.wyo.gov/wp-content/uploads/2026/04/NH-rates-04.01.2026.pdf",
+    "doc_date": "2026-04"
+   }
+  ],
+  "checked_on": "2026-12-15",
+  "confidence": "high",
+  "summary": "Wyoming adjusts Medicaid rates each quarter by a day-weighted PDPM nursing case mix, approved in November 2026.",
+  "snapshot_kind": "quarter_end",
+  "snapshot_md": [
+   "03-31",
+   "06-30",
+   "09-30",
+   "12-31"
+  ],
+  "medicaid_capture": {
+   "dep": [
+    "Counts",
+    "Depression moves the PDPM nursing group that Wyoming Medicaid pays on."
+   ],
+   "rest": [
+    "Counts",
+    "Two or more restorative programs move the nursing group in reduced physical function."
+   ],
+   "iv": [
+    "No Medicaid change",
+    "Wyoming Medicaid uses the nursing part of PDPM only."
+   ]
+  },
+  "foster_medicaid_check": "Depression, restorative and function items on Medicaid MDS before each quarter closes"
+ }
+]
