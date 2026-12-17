@@ -235,40 +235,44 @@
     .tile-wrap { animation: fadein 1.2s var(--ease) .35s both }
 
     /* ---------- stats ---------- */
-    .stats { padding-bottom: 80px }
+    main:has(+ .stats) { padding-bottom: clamp(32px, 4vh, 56px) }
+    .stats { padding-bottom: 72px }
+    @media (min-width: 961px) and (max-height: 860px) {
+      main:has(+ .stats) { padding-top: 32px }
+      main:has(+ .stats) .tile { max-height: calc(100svh - 420px); min-height: 300px }
+    }
 
     .stat-grid {
       display: grid;
       grid-template-columns: repeat(4, minmax(0, 1fr));
-      gap: clamp(16px, 2.2vw, 44px);
+      gap: clamp(16px, 1.8vw, 32px);
       list-style: none;
     }
 
     .stat {
       display: flex;
       flex-direction: column;
-      gap: clamp(28px, 3vw, 52px);
-      min-height: clamp(220px, 17vw, 320px);
-      padding: clamp(28px, 3vw, 64px) clamp(24px, 2.2vw, 48px);
+      gap: clamp(16px, 1.6vw, 28px);
+      padding: clamp(22px, 2.2vw, 36px) clamp(22px, 2vw, 34px);
       background: transparent;
       border: 1px solid #DCDCD4;
       border-radius: 10px;
     }
 
     .stat-num {
-      font: 400 clamp(60px, 5.6vw, 104px)/1 var(--serif);
+      font: 400 clamp(48px, 4.2vw, 76px)/1 var(--serif);
       letter-spacing: -.02em;
       color: var(--ink);
     }
 
     .stat-label {
-      font: 500 clamp(16px, 1.3vw, 20px)/1.45 var(--sans);
+      font: 500 clamp(15px, 1.15vw, 18px)/1.45 var(--sans);
       color: var(--ink);
       text-wrap: pretty;
     }
 
     @media (max-width: 960px) { .stat-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) } }
-    @media (max-width: 420px) { .stat { min-height: 0; padding: 24px 18px 26px; gap: 22px } .stat-num { font-size: 52px } .stat-label { font-size: 15px } }
+    @media (max-width: 420px) { .stat { padding: 22px 18px 24px; gap: 16px } .stat-num { font-size: 46px } .stat-label { font-size: 15px } }
 
     /* ---------- join band ---------- */
     .band {
