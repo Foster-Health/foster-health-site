@@ -9,7 +9,7 @@ const TEXT = "text/plain; charset=utf-8";
 
 // These statements repeat the copy on the home page. Change them when the home page copy changes.
 const SUMMARY =
-  "Foster Health helps skilled nursing facilities (SNFs) get paid for the care they already give. Foster pairs an AI-powered clinical engine with expert Minimum Data Set (MDS) nurses who know the Patient-Driven Payment Model (PDPM) inside and out. Together, they help facilities code more accurately, reduce denials, and complete MDS work faster.";
+  "Foster Health helps skilled nursing facilities (SNFs) get paid for the care they already give. Foster combines AI with expert Minimum Data Set (MDS) nurses who know the Patient-Driven Payment Model (PDPM) to help facilities capture missed reimbursement, code more accurately, and reduce denials, while taking work off their teams' plates.";
 
 function oneLine(value) {
   return String(value || "").replace(/\s+/g, " ").trim();
