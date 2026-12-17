@@ -234,6 +234,41 @@
     .hero .hero-cta { animation: rise .9s var(--ease) .42s both }
     .tile-wrap { animation: fadein 1.2s var(--ease) .35s both }
 
+    /* ---------- stats ---------- */
+    .stats { padding-bottom: 72px }
+
+    .stat-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 20px;
+      list-style: none;
+    }
+
+    .stat {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      padding: 28px 26px 30px;
+      background: #fff;
+      border: 1px solid var(--line);
+      border-radius: 6px;
+    }
+
+    .stat-num {
+      font: 400 clamp(48px, 4.4vw, 72px)/1 var(--serif);
+      letter-spacing: -.02em;
+      color: var(--cobalt);
+    }
+
+    .stat-label {
+      font: 400 15px/1.45 var(--sans);
+      color: #3A4046;
+      text-wrap: pretty;
+    }
+
+    @media (max-width: 960px) { .stat-grid { grid-template-columns: repeat(2, minmax(0, 1fr)) } }
+    @media (max-width: 420px) { .stat { padding: 22px 18px 24px } .stat-label { font-size: 14px } }
+
     /* ---------- join band ---------- */
     .band {
       padding-top: 24px;
@@ -451,6 +486,17 @@
       </div>
     </div>
   </main>
+
+  <section class="stats" aria-label="Results">
+    <div class="wrap">
+      <ul class="stat-grid">
+        <li class="stat"><span class="stat-num">$35</span><span class="stat-label">Average PDPM boost per Medicare patient day</span></li>
+        <li class="stat"><span class="stat-num">10x</span><span class="stat-label">Return on Foster&rsquo;s fee</span></li>
+        <li class="stat"><span class="stat-num">12&nbsp;hrs</span><span class="stat-label">MDS time saved per building each month</span></li>
+        <li class="stat"><span class="stat-num">$0</span><span class="stat-label">Additional headcount cost</span></li>
+      </ul>
+    </div>
+  </section>
 
   <section class="band">
     <div class="wrap">
