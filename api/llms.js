@@ -9,7 +9,7 @@ const TEXT = "text/plain; charset=utf-8";
 
 // These statements repeat the copy on the home page. Change them when the home page copy changes.
 const SUMMARY =
-  "Foster Health is the clinical intelligence behind skilled nursing facility (SNF) reimbursement. Foster uncovers missed reimbursement, helps Minimum Data Set (MDS) teams code accurately and work more efficiently, and gives facilities an extra set of hands from real-time chart review to denial management.";
+  "Foster Health helps skilled nursing facilities (SNFs) get paid for the care they already give. Foster combines AI with expert Minimum Data Set (MDS) nurses who know the Patient-Driven Payment Model (PDPM) to help facilities capture missed reimbursement, code more accurately, and reduce denials, while taking work off their teams' plates.";
 
 function oneLine(value) {
   return String(value || "").replace(/\s+/g, " ").trim();
