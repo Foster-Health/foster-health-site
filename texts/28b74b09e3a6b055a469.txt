@@ -88,16 +88,6 @@ Kickoff Meeting Presentation (PDF) and Recording - 1/26/2023
 APM Draft Rate & Service Model Public Review & Comment Version 2 (PDF) & (Corrected) Version 3 (PDF) & Recording - 11/20/2023
 Services : All
 Effective Date: TBD
-67, Nursing Facilities: Individuals with Brain Injury or Medical-Psychiatric Needs
-Initiation 1/12/2023
-Kickoff 2/1/2023
-Listening Session Invite - 4/28/2025
-Specialty NF - Present Draft Rates and Models - 8/20/2025
-Kickoff Meeting Presentation (PDF) and Recording - 2/1/2023
-Specialty Care Listening Session (PDF) and Recording - 5/1/2025
-Draft Rate Model presentation ( PDF ) and NF Value Based Purchasing update ( PDF ) with recording - 9/3/2025
-Services : Individuals with Brain Injury or Medical-Psychiatric Needs
-Effective Date: TBD
 97, Appendix C, Private Non-Medical Institutions (PNMI), Medical & Remedial Facilities (RCFs)
 Initiation - 1/12/2023
 Kickoff 2/1/2023
@@ -248,13 +238,18 @@ Kickoff Meeting Presented Materials Notice - 11/17/2026
 Kickoff Meeting Recording and Presentation ( PDF ) - 11/16/2026
 Services :
 Effective Date: TBD
+25, Dental Services
+Initiation - 12/14/2026
+Services:
+Effective Date: TBD
+97, Appendix D, Children's Residential Care Facilities
+Initiation - 12/14/2026
+Services:
+Effective Date: TBD
 Rate Determinations - Upcoming
 Public Notices
 Presented Materials and Other Documents
 Other Information
-25, Dental Services
-Services: Limited
-Effective Date:
 45, Hospitals (Professional Reimbursement)
 Services:
 Effective Date:
@@ -266,9 +261,6 @@ Services:
 Effective Date:
 80, Services by Pharmacists (e.g. Vaccines, Smoking Cessation, HIV PrEP)
 Services:
-Effective Date:
-97, Appendix D, Children’s Residential Facilities
-Services: TBD
 Effective Date:
 97, Appendix E, Residences for Persons with Mental Illness (PNMI E)
 Services:
@@ -283,6 +275,19 @@ Rate Determinations - Completed
 Public Notices
 Presented Materials and Other Documents
 Other Information
+67, Nursing Facilities: Individuals with Brain Injury or Medical-Psychiatric Needs
+Initiation 1/12/2023
+Kickoff 2/1/2023
+Listening Session Invite - 4/28/2025
+Specialty NF - Present Draft Rates and Models - 8/20/2025
+Specialty NF - Final Recommended Draft Rate Model and Comment Summary - 12/17/2026
+Kickoff Meeting Presentation (PDF) and Recording - 2/1/2023
+Specialty Care Listening Session (PDF) and Recording - 5/1/2025
+Draft Rate Model presentation ( PDF ) and NF Value Based Purchasing update ( PDF ) with recording - 9/3/2025
+Final Rate Model - 12/15/2026
+Comment Summary - 12/15/2026
+Services : Individuals with Brain Injury or Medical-Psychiatric Needs
+Effective Date: TBD
 80 Pharmacy (Specific to Pharmacy Dispensing Fees)
 Initiation - 12/2/2024
 Kickoff Meeting and Draft Rates Public Review & Comment - 5/11/2026

@@ -280,7 +280,7 @@ Size: 18.79 MB
 Last modified: Mon. November 24th, 2025
 2026
 2 files
-Size: 4.92 GB
+Size: 5.12 GB
 Last modified: Thu. April 23rd, 2026
 Basic Training Webinars
 2 files
@@ -359,9 +359,9 @@ Slides - Basic Training Webinar - October 2026.pdf
 Size: 12.65 MB
 Last modified: Thu. November 5th, 2026
 Bi-Monthly Webinars
-5 files
-Size: 820.87 MB
-Last modified: Tue. October 13th, 2026
+6 files
+Size: 1016.82 MB
+Last modified: Thu. December 17th, 2026
 NTA Component Webinar - January 2026
 2 files
 Size: 99.48 MB
@@ -402,6 +402,16 @@ Last modified: Wed. April 1st, 2026
 Slides - SLP Component and Section Q Webinar - March 2026.pdf
 Size: 8.35 MB
 Last modified: Wed. April 1st, 2026
+Section GG Refresher Webinar - December 2026
+2 files
+Size: 195.95 MB
+Last modified: Thu. December 17th, 2026
+Recording - Section GG Refresher Webinar - December 2026.mp4
+Size: 188.74 MB
+Last modified: Thu. December 17th, 2026
+Section GG Refresher Webinar - December 2026.pdf
+Size: 7.21 MB
+Last modified: Thu. December 17th, 2026
 Supportive Documentation Guidelines FAQ Webinar - May 2026
 2 files
 Size: 186.17 MB
@@ -419,6 +429,9 @@ Calendar
 CALENDAR - 2026 NC TW CMI Resident Roster Report Calendar.pdf
 Size: 186.36 KB
 Last modified: Tue. December 9th, 2025
+CALENDAR - 2027 NC TW CMI Resident Roster Report Calendar.pdf
+Size: 188.65 KB
+Last modified: Thu. December 17th, 2026
 FAQs
 2025
 1 files
@@ -428,9 +441,9 @@ FAQs - 2025 North Carolina Webinars.pdf
 Size: 353.83 KB
 Last modified: Tue. October 13th, 2026
 2026
-5 files
-Size: 676.96 KB
-Last modified: Thu. November 5th, 2026
+6 files
+Size: 871.64 KB
+Last modified: Fri. December 18th, 2026
 FAQs - 2026 Spring Webinars.pdf
 Size: 166.42 KB
 Last modified: Tue. October 13th, 2026
@@ -446,14 +459,14 @@ Last modified: Tue. October 13th, 2026
 FAQs - Restorative Nursing and PDPM Reviews Webinar - September 2026.pdf
 Size: 141.94 KB
 Last modified: Tue. October 13th, 2026
+FAQs - Section GG Refresher Webinar - December 2026.pdf
+Size: 194.68 KB
+Last modified: Fri. December 18th, 2026
 MDS 3.0
 MDS 3.0 NC Item Set v1.20.1v4 - Effective October 2025.pdf
 Size: 1.04 MB
 Last modified: Wed. December 10th, 2025
 Newsletters
-2025-12 NORTH CAROLINA NEWS - DECEMBER 2025.pdf
-Size: 3.01 MB
-Last modified: Mon. December 22nd, 2025
 2026-03 NORTH CAROLINA NEWS - MARCH 2026.pdf
 Size: 1.79 MB
 Last modified: Tue. March 24th, 2026
@@ -463,6 +476,9 @@ Last modified: Thu. June 25th, 2026
 2026-09 NORTH CAROLINA NEWS - SEPTEMBER 2026_REVISED.pdf
 Size: 850.01 KB
 Last modified: Wed. September 23rd, 2026
+2026-12 NORTH CAROLINA NEWS - DECEMBER 2026.pdf
+Size: 2.01 MB
+Last modified: Mon. December 21st, 2026
 Report & Portal Reference Materials
 NC - Correcting Duplicate Residents.pdf
 Size: 203.65 KB

@@ -53,14 +53,14 @@ Calendar
 CALENDAR-2026 LA Time-Weighted Case Mix Index Report Calendar.pdf
 Size: 186.35 KB
 Last modified: Thu. July 23rd, 2026
+CALENDAR-2027 LA Time-Weighted Case Mix Index Report Calendar.pdf
+Size: 188.69 KB
+Last modified: Thu. December 17th, 2026
 MDS 3.0
 MDS 3.0 NC Item Set v1.20.1v4 - Effective October 2025.pdf
 Size: 1.04 MB
 Last modified: Thu. July 23rd, 2026
 Louisiana Advisor Newsletter
-2025-12_LOUISIANA_ADVISOR_DECEMBER_2025.pdf
-Size: 3.18 MB
-Last modified: Thu. July 23rd, 2026
 2026-03_LOUISIANA_ADVISOR_MARCH_2026.pdf
 Size: 2.24 MB
 Last modified: Thu. July 23rd, 2026
@@ -70,6 +70,9 @@ Last modified: Thu. July 23rd, 2026
 2026-09_LOUISIANA_ADVISOR_SEPTEMBER_2026.pdf
 Size: 2.11 MB
 Last modified: Mon. September 28th, 2026
+2026-12_LOUISIANA_ADVISOR_DECEMBER_2026.pdf
+Size: 3.81 MB
+Last modified: Fri. December 18th, 2026
 Report and Portal Reference Materials
 LA - Correcting Duplicate Residents.pdf
 Size: 203.67 KB

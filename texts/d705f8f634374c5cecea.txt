@@ -23,9 +23,9 @@ requirements for eligibility and the services provided through the Choices for
 Independence (CFI) home and community based services
 (HCBS-CFI) medicaid waiver program . The program serves individuals who are financially
 eligible for medicaid coverage and clinically
-eligible for long-term-services and supports (LTSS),
-who choose to receive care in their home or another community setting instead
-of care in an institutional setting .
+eligible for long-term-services and supports (LTSS), who choose to receive care
+in their home or another community setting instead of care in an institutional
+setting .
 Source. � (See Revision Note at part heading for He-E
 801) #9969, eff 8-8-11; ss by #12830, INTERIM, eff 8-7-19, EXPIRED: 2-3-20
 New. � #13340, eff 1-29-22
@@ -191,8 +191,7 @@ law to act on behalf of another individual, and who is acting within the scope
 of his or her authority:
 (1) � An attorney;
 (2) � A guardian or conservator;
-(3) � An agent acting under a
-power of attorney;
+(3) � An agent acting under a power of attorney;
 (4) � An authorized representative acting on behalf
 of an applicant in some or all of the aspects of initial and continuing eligibility in accordance with He-W
 803.01; or
@@ -273,8 +272,8 @@ with the environment in which the participant lives;
 address physical conditions along with ancillary supplies and equipment
 necessary to the proper functioning of such items;
 (4) � Other durable and non-durable medical
-equipment not available under the New Hampshire Medicaid state plan that are necessary to address participant functional limitations;
-and
+equipment not available under the New Hampshire Medicaid state plan that are
+necessary to address participant functional limitations; and
 (5) � Necessary medical supplies not available
 under the New Hampshire medicaid state plan.
 ��������� ( aq ) � �Supported
@@ -283,8 +282,8 @@ participant who, because of his or her disabilities, require intensive on-going
 supports to obtain and maintain competitive employment customized employment or
 self-employment in an integrated work setting, and includes the following:
 (1) � Vocational or job-related discovery or
-assessment and job skill trainings necessary to assist
-with integration in a job setting;
+assessment and job skill trainings necessary to assist with integration in a
+job setting;
 (2) � Job placement;
 (3) � Job development and negotiation with
 prospective employers;
@@ -352,9 +351,8 @@ the provision of at least one of the CFI waiver services pursuant to He-E
 801.12, as documented in the identified needs list, and receives at least one
 of the CFI waiver services � monthly; and
 (6) � Has chosen,
-or whose legal representative has chosen, by signing the application
-in (1) above, CFI waiver services as an alternative to institutional
-care.
+or whose legal representative has chosen, by signing the application in (1)
+above, CFI waiver services as an alternative to institutional care.
 (b) � Pursuant to 42 CFR 441.301 (b)(1)(iii) and
 (b)(6), eligibility shall be restricted to individuals who meet the target
 population criteria approved by the centers for medicare
@@ -378,8 +376,9 @@ the facility, except for services that have been prior authorized for the
 purpose of enabling the participant to transition back to his or her community
 and targeted case management in accordance with RSA 151-E:17; and
 (2) � The
-participant�s clinical eligibility shall be maintained until such time that an eligibility redetermination is conducted in accordance
-with He-E 801.07 and the participant is determined ineligible.
+participant�s clinical eligibility shall be maintained until such time that an
+eligibility redetermination is conducted in accordance with He-E 801.07 and the
+participant is determined ineligible.
 Source. � (See Revision Note at part heading for He-E
 801) #9969, eff 8-8-11; ss by #12830, INTERIM, eff 8-7-19, EXPIRED: 2-3-20
 New. � #13340, eff 1-29-22
@@ -421,11 +420,10 @@ period in (3) above, the department shall extend the deadline in (3) above for
 a maximum of 30 days if the practitioner or applicant states that he or she has
 documentation that supports eligibility and will provide it within that time
 period; and
-(6) �
-If the information required
-by (3) above is not received by the date specified in the notice, or as
-extended by the department in accordance with (5) above, the applicant shall be
-determined to be clinically ineligible.
+(6) � If the
+information required by (3) above is not received by the date specified in the
+notice, or as extended by the department in accordance with (5) above, the
+applicant shall be determined to be clinically ineligible.
 (b) � For each applicant who meets the clinical
 eligibility requirements, a skilled professional medical
 personnel shall estimate the costs of the provision of home-based
@@ -436,9 +434,9 @@ for the CFI waiver program if it is determined that the applicant meets the
 financial eligibility requirements described in He-W 600 and He-W 800, the
 clinical eligibility requirements of He-E 801.03(a)(4), and the other
 eligibility requirements pursuant to He-E 801.03.
-(d) � Upon a determination
-of eligibility, the applicant or his or her legal representative shall be sent
-an approval notice, including:
+(d) � Upon a determination of eligibility, the
+applicant or his or her legal representative shall be sent an approval notice,
+including:
 (1) � The name
 and contact information of the case management agency chosen by the applicant
 or assigned to the applicant by the department, if available at the time of the
@@ -493,7 +491,7 @@ He-E 801.05(c) and within 6 business days, the department shall authorize
 services that meet the needs identified in the clinical assessment in He-E
 801.04(a) and other later established needs.
 (b) � Service authorizations shall include specific
-types, units, and frequencies of the needed services .
+types, units, and frequencies of the needed services.
 (c) � Service authorizations shall be issued to
 specific service providers identified by the participant and his or her case
 manager as a result of person-centered planning.
@@ -595,9 +593,9 @@ He-E 801.09 � Cost Control Methodology .
 (a) � The total cost of a participant�s or
 applicant�s home-based services shall include the costs of all LTSS services
 provided under the CFI waiver program.
-(b) � Costs associated with services rendered
-for acute care needs, EAS, and community transitions shall not be included in
-the calculation in (a) above.
+(b) � Costs associated with services rendered for
+acute care needs, EAS, and community transitions shall not be included in the
+calculation in (a) above.
 (c) � The average annual cost
 for the provision of services to a person in a nursing facility shall be
 calculated by adding:
@@ -616,8 +614,8 @@ Post-Eligibility Computation of Cost of Care for CFI Waiver Services .
 liable to contribute toward the cost of his or her CFI waiver services shall be
 computed as follows:
 (1) � The amount
-of the participant�s gross earned income as defined in
-He-W 601.04(o) shall be determined;
+of the participant�s gross earned income as defined in He-W 601.04(o) shall be
+determined;
 (2) � The
 employment expense disregard, as specified in He-W 654.18 for old age
 assistance (OAA) or aid to the needy blind (ANB) recipients or the earned
@@ -634,8 +632,8 @@ subtracted from the participant�s net income;
 (5) � For the
 maintenance needs of the participant, 300% of the maximum supplemental security
 income (SSI) benefit for an eligible participant as determined in accordance
-with 20 CFR 416.410, adjusted by cost of living increases pursuant
-to 20 CFR 416.405 shall be subtracted from the amount in (4) above;
+with 20 CFR 416.410, adjusted by cost of living increases pursuant to 20 CFR
+416.405 shall be subtracted from the amount in (4) above;
 (6) � The cost of
 the following medical expenses incurred by the participant that are not subject
 to third-party payment shall be subtracted from the amount in (5) above:
@@ -657,9 +655,8 @@ Social Security Act, shall be subtracted from the amount in (6) above;
 veterans affairs aid and attendance allowance shall be added to the amount in
 (6) or (7) above as required by 42 CFR 435.733 (c); and
 (9) � The result
-in (8) above shall be the amount of income for which
-the individual is liable to remit as payment toward the cost of his or her CFI
-waiver services.
+in (8) above shall be the amount of income for which the individual is liable
+to remit as payment toward the cost of his or her CFI waiver services.
 Source. � (See Revision Note at part heading for He-E
 801) #9969, eff 8-8-11; ss by #12830, INTERIM, eff 8-7-19, EXPIRED: 2-3-20
 New. � #13340, eff 1-29-22 (formerly He-E 801.11)
@@ -669,9 +666,9 @@ Service Provision .
 eligible participants when the services:
 (1) � Are
 provided as specified in the participant�s comprehensive care plan;
-(2) � Are
-provided in accordance with the service descriptions in He-E 801.14 through
-He-E 801.33; and
+(2) � Are provided
+in accordance with the service descriptions in He-E 801.14 through He-E 801.33;
+and
 (3) � Are
 authorized by the department in accordance with He-E 801.06.
 (b) � CFI waiver services shall be provided in
@@ -734,8 +731,8 @@ insurance, and the participant is eligible for that service;
 covered service;
 (4) � Duplicates another service being provided to
 the participant;
-(5) � Addresses needs being
-met by another paid or unpaid service;
+(5) � Addresses needs being met by another paid or
+unpaid service;
 (6) � Is provided by a legally responsible
 relative;
 (7) � Is primarily for the purpose of recreation;
@@ -753,7 +750,8 @@ He-E 801.13 � Adult
 Family Care .
 (a) � Adult
 family care, as defined in He-E 801.02(c), shall be covered:
-(1) � When provided at a private residence in the community that is either:
+(1) � When provided at a private residence in the
+community that is either:
 a. � Certified in
 accordance with RSA 151 and He-P 813; or
 b. � Not required
@@ -785,7 +783,7 @@ bedroom, bathroom, common living spaces, and mobility and medical devices;
 unless for multiple CFI participants, including cleaning the food preparation
 area after the food is served;
 (4) � Maintaining a safe environment in areas of
-the home used by the participant ;
+the home used by the participant;
 (5) � Rearranging light-weight furniture to assure
 the participant can safely ambulate to reach food, water, medicine, and other
 essential items; and
@@ -828,8 +826,8 @@ activities.
 services shall not be a covered service under this part when:
 (1) � Provided to a participant receiving
 residential care facility services; or
-(2) � Provided to a
-participant receiving adult family care services.
+(2) � Provided to a participant receiving adult
+family care services.
 (d) � Adult day
 service providers shall comply with the provider and documentation requirements
 specified in He-E 803 and He-P 818, in addition to the requirements in He-E
@@ -889,7 +887,8 @@ licensed practitioner has determined the need for one or more of the services
 in (b) below;
 (2) � The participant�s case manager has requested
 prior authorization for the service in accordance with (d) below;
-(3) � The department has provided the prior authorization for the service;
+(3) � The department has provided the prior
+authorization for the service;
 (4) � The service is completed by an EAS provider
 who is enrolled with the department in accordance with (e) below; and
 (5) The services
@@ -938,11 +937,10 @@ c. � The proposed
 training plan for the participant and as applicable, the caregiver, to ensure
 safe use of the adaptation;
 (3) � Proposals from at least 2 EAS providers for
-proposals that have a total cost more than $5,000,
-except that one proposal may be submitted with a written explanation of why
-only one proposal is available or appropriate or when a proposal indicates the
-total cost is $5,000 or less, including the following, as applicable to the
-project:
+proposals that have a total cost more than $5,000, except that one proposal may
+be submitted with a written explanation of why only one proposal is available
+or appropriate or when a proposal indicates the total cost is $5,000 or less,
+including the following, as applicable to the project:
 a. � A list of
 supplies and materials;
 b. � Blueprints
@@ -1138,8 +1136,8 @@ salt restricted diets, or both, as requested by the case manager;
 participant is home and that there are no unusual circumstances that may cause
 someone to suspect harm or potential harm to the participant; and
 (5) � Report any observations of unusual
-circumstances to the designated agency supervisor or, in the
-case of an emergency, call emergency personnel.
+circumstances to the designated agency supervisor or, in the case of an
+emergency, call emergency personnel.
 (d) �
 Home-delivered meals services shall not be a covered service when the
 meal is provided at an adult day program, residential care facility, or a
@@ -1154,16 +1152,18 @@ aide services, as defined in He-E 801.02(w) �
 shall be covered for non-acute needs when provided by a licensed nursing
 assistant (LNA) licensed in accordance with RSA 326-B and employed by a home
 health care agency licensed in accordance with RSA 151:2 and He-P 809.
-(b) � The following home health aide services
-shall be covered:
-(1) � Those services allowed within the LNA scope of practice, pursuant to Nur
-700 that are not personal care services; and
+(b) � The
+following home health aide services shall be covered:
+(1) � Those services allowed
+within the LNA scope of practice, pursuant to Nur 700 that are not personal
+care services; and
 (2) � Personal care services, as
 described in He-E 801.25, when the participant�s provider care plan contains
 documentation that his or her medical condition necessitates the performance of
 such tasks by an LNA and not an unlicensed provider.
-(c) � Home health aide services shall not be covered separately when
-provided at an adult day program or at a residential care facility.
+(c) � Home health
+aide services shall not be covered separately when provided at an adult day
+program or at a residential care facility.
 Source. � (See Revision Note at part heading for He-E
 801) #9969, eff 8-8-11; ss by #12830, INTERIM, eff 8-7-19, EXPIRED: 2-3-20
 New. � #13340, eff 1-29-22 (formerly He-E 801.19)
@@ -1187,8 +1187,8 @@ personal clothing items, towels, and bedding;
 the participant�s bedroom, bathroom, and mobility and medical devices and
 common living spaces;
 (3) � When the participant lives
-alone, light cleaning of the kitchen and entry way
-areas, � and common living spaces in order to maintain a safe environment;
+alone, light cleaning of the kitchen and entry way areas, � and common living spaces in
+order to maintain a safe environment;
 (4) � Errands for necessary tasks
 identified in the comprehensive care plan; and
 (5) � Preparation of non-communal
@@ -1203,9 +1203,9 @@ New. � #13340, eff 1-29-22 (formerly He-E 801.20)
 He-E 801.22 � Non-Medical
 Transportation Services .
 (a) � Non-medical
-transportation services, as defined in He-E 801.02(ae) ,
-provided to enable participants to access the community when personal
-care services shall do so as articulated in the comprehensive care plan.
+transportation services, as defined in He-E 801.02(ae), provided to enable
+participants to access the community when personal care services shall do so as
+articulated in the comprehensive care plan.
 (b) � The
 participant�s case manager shall:
 (1) Document in
@@ -1334,8 +1334,8 @@ b. � Light
 cleaning limited to the participant�s bedroom, bathroom, mobility and medical
 devices, and common living spaces;
 c. � Light
-cleaning of the kitchen, entry way areas, and common
-living spaces, to maintain a safe environment for the participant;
+cleaning of the kitchen, entry way areas, and common living spaces, to maintain
+a safe environment for the participant;
 d. � Errands for
 necessary tasks identified in the provider care plan;
 e. � Preparing
@@ -1373,13 +1373,13 @@ participant�s agent acting under a designated power of attorney pursuant to RS
 c. � The
 participant�s legal guardian.
 (d) � The
-participant, his or her legal guardian, or a person granted authority under a power of attorney of the participant may designate a PCS
-representative to act on the participant�s behalf:
+participant, his or her legal guardian, or a person granted authority under a
+power of attorney of the participant may designate a PCS representative to act
+on the participant�s behalf:
 (1) � To direct the PCS being provided; and
 (2) � Under the following conditions:
-a. � The following persons
-shall not serve as a PCS representative for purposes
-of directing personal care services:
+a. � The following persons shall not serve as a
+PCS representative for purposes of directing personal care services:
 1. � The personal
 care worker providing services;
 2. � The
@@ -1411,12 +1411,11 @@ Communicate concerns or satisfaction to the provider agency that employs
 that personal care worker; and
 c. � The written document designating the PCS
 representative shall be signed by the participant or his or her legal guardian
-or by the person granted authority under a power of
-attorney and a witness and be maintained by the provider agency.
-(e) �
-When a PCS representative
-is designated, the participant, his or her guardian, or the person granted
-authority under a power of attorney shall:
+or by the person granted authority under a power of attorney and a witness and
+be maintained by the provider agency.
+(e) � When a PCS
+representative is designated, the participant, his or her guardian, or the
+person granted authority under a power of attorney shall:
 (1) � Notify the provider agency in writing of the
 PCS representative�s name and scope of authority; and
 (2) � Notify the provider agency in writing of any
@@ -1430,8 +1429,8 @@ Emergency Response Systems Services .
 emergency response systems (PERS), as defined in He-E 801.02(al), services
 shall be a covered service for participants who:
 (1) � Live alone, live only with someone in poor or
-failing health, or who are alone at home for 8 hours
-or more per day, and who are:
+failing health, or who are alone at home for 8 hours or more per day, and who
+are:
 � �
 a. � Ambulatory and at risk of falls as assessed
 by a physician, registered nurse, or occupational or physical therapist; or
@@ -1446,7 +1445,8 @@ care services.
 participant receiving a PERS, the coverage shall include:
 (1) � Setting up the PERS in the participant�s
 home;
-(2) � Demonstrating to the participant how to use the PERS ;
+(2) � Demonstrating to the participant how to use
+the PERS;
 (3) � Providing 24/7 monitoring, including the
 capacity to summon emergency assistance on behalf of the individual as needed;
 and
@@ -1485,11 +1485,11 @@ the participant in accordance with (e) below.
 (e) � Supported
 residential care facilities shall be reimbursed at the base residential care
 facility rate unless the supported residential care facility has qualified
-staff assess the needs of the participant using BEAS 3755, �Resident Level of Care
-Sheet� (January 2022).
+staff assess the needs of the participant using BEAS 3755, �Resident Level of
+Care Sheet� (January 2022).
 (f) Supported residential care facilities that
-complete BEAS 3755 shall be reimbursed a per diem rate
-based on the participant�s needs as follows:
+complete BEAS 3755 shall be reimbursed a per diem rate based on the
+participant�s needs as follows:
 (1) � The base
 residential care facility rate for participants with needs assessed 0-8 on BEAS
 3755;
@@ -1521,8 +1521,7 @@ certified in accordance with RSA 161-I and He-P 601.
 care services shall be:
 (1) � Provided to the participant on a short-term
 basis, as described in (2) below, because of the temporary absence or need for
-relief of those persons normally providing that
-participant�s care; and
+relief of those persons normally providing that participant�s care; and
 (2) � Limited to 30 24-hour days of care per state
 fiscal year.
 Source. � (See Revision Note at part heading for He-E
@@ -1561,7 +1560,8 @@ licensed practitioner or physical or occupational therapist has determined the
 clinical need for one or more of the items in (b) below;
 (2) � The participant�s case manager has requested
 prior authorization for the item in accordance with (c) below;
-(3) � The department has provided the prior authorization for the item; and
+(3) � The department has provided the prior
+authorization for the item; and
 (4) � The service is completed by a NH enrolled medicaid provider.
 (b) � Covered
 specialized medical equipment services shall include the following durable
@@ -1612,8 +1612,8 @@ least costly device that is appropriate for the participant; and
 (20) � Other durable medical equipment items that
 are:
 a. � Specified in the
-comprehensive care plan which enable participants to
-increase their ability to perform activities of daily living;
+comprehensive care plan which enable participants to increase their ability to
+perform activities of daily living;
 b. � Specified in the
 comprehensive care plan to help the participant perceive, control, or
 communicate with the environment in which they live;
@@ -1622,7 +1622,8 @@ to address physical conditions along with ancillary supplies and equipment
 necessary to the proper functioning of such items;
 d. � Not available under the state
 plan that is necessary to address the participant�s functional limitation; or
-e. � Necessary medical supplies not available under the state plan.
+e. � Necessary medical supplies
+not available under the state plan.
 (c) � The
 participant�s case manager shall submit the following when requesting prior
 authorization for specialized medical equipment:
@@ -1649,13 +1650,12 @@ b. � A
 description of the equipment, including measurements when necessary; and
 (4) � If a participant prefers one proposal over
 the other(s), then an explanation of the preference.
-(d) �
-Specialized medical equipment
-services shall not be covered separately for participants receiving residential
-care facility services if the facility is otherwise required to provide the
-equipment pursuant to He-P 804, He-P 805, a residential services agreement, or
-the specialized medical equipment is included in the residential care facility
-service rate.
+(d) � Specialized
+medical equipment services shall not be covered separately for participants
+receiving residential care facility services if the facility is otherwise
+required to provide the equipment pursuant to He-P 804, He-P 805, a residential
+services agreement, or the specialized medical equipment is included in the
+residential care facility service rate.
 (e) � Payment for
 specialized medical equipment shall:
 (1) � Be for the most cost-effective item, as
@@ -1663,9 +1663,8 @@ identified by the department, that would effectively meet the participant�s
 needs; and
 (2) � Not exceed the participant limit specified in
 the HCBs-CFI waiver approved by CMS.
-(f) �
-If , within 90 days of
-delivery of the specialized medical equipment:
+(f) � If, within
+90 days of delivery of the specialized medical equipment:
 (1) � There is a discrepancy between the proposal
 and the delivered or installed equipment for a participant, the specialized
 equipment provider shall replace the equipment; and �
@@ -1794,8 +1793,8 @@ a. � Acquiring or developing acceptable work
 standards and workplace behavior;
 b. � Adjusting to the job site and work culture;
 and
-c. � Using accommodations ,
-including any customized modifications made to perform the job;
+c. � Using accommodations, including any customized
+modifications made to perform the job;
 (5) � Implementation of the fading plan;
 (6) � Consultations or contacts with the businesses
 and the participant, as needed to assist the participant to remain successfully
@@ -1837,9 +1836,9 @@ a. � Creating a resume and employment portfolio;
 b. � Practicing job interviews; and
 c. � Learning soft skills that are essential for
 succeeding in the workplace;
-(4) Assist the participant to become
-as independent as possible in his or her employment, internships, and education
-and training opportunities by:
+(4) Assist the participant to become as independent as
+possible in his or her employment, internships, and education and training
+opportunities by:
 a. � Developing accommodations;
 b. � Utilizing assistive technology; and
 c. � Creating and implementing a fading plan;
@@ -1850,9 +1849,8 @@ b. � Earn wages of at least minimum wage or
 prevailing wage, unless the participant is pursuing income based on
 self-employment;
 c. Assess ,
-cultivate, and utilize natural supports within the
-workplace to assist the participant to achieve independence to the greatest
-extent possible;
+cultivate, and utilize natural supports within the workplace to assist the
+participant to achieve independence to the greatest extent possible;
 d. � Help the participant to learn about, and develop
 appropriate social skills to actively participate in, the culture of his or her
 workplace;
@@ -1933,8 +1931,8 @@ participant�s preferences identified in the comprehensive care plan;
 (2) � The provider
 care plan shall contain, at a minimum:
 a. � A
-description of the participant�s needs and the scope
-of services to be provided;
+description of the participant�s needs and the scope of services to be
+provided;
 b. � The dates
 upon which services will begin and end;
 c. � The
@@ -1949,8 +1947,7 @@ f. � The
 anticipated goals and outcomes of service provision;
 (3) � The
 provider care plan shall be updated at least annually and as necessary to
-reflect change in the participant�s need for services;
-and
+reflect change in the participant�s need for services; and
 (4) � The
 provider shall provide a copy of the provider care plan to the participant�s
 case manager, upon the completion or revision of the plan, and shall make the
@@ -2016,8 +2013,8 @@ supplies.
 (d) � Payment to providers of CFI waiver services
 shall be made in accordance with rates established by the department in
 accordance with RSA 161:4, VI(a) and RSA 126-A:18-a, as applicable.
-Source. � #12610, eff 8-23-18; ss by #12830, INTERIM, eff
-8-07-19, EXPIRED: 2-3-10
+Source. � #12610, eff 8-23-18; ss by #12830, INTERIM,
+eff 8-07-19, EXPIRED: 2-3-10
 New. � #13340, eff 1-29-22 (formerly He-E 801.31)
 He-E 801.35 � Utilization
 Review and Control . � The department
@@ -2032,24 +2029,23 @@ Party Liability .
 providers shall determine if third party liability exists and file a claim with the third party before billing medicaid .
 (c) � If third
 party liability exists, and the provider is not enrolled with the third party
-in a manner that allows the provider to submit a claim for service, the
-provider shall not bill medicaid or the CFI
-participant.
+in a manner that allows the provider to submit a claim for service, the provider
+shall not bill medicaid or the CFI participant.
 Source. � #13340, eff 1-29-22 (formerly He-E 801.33)
 ��������� He-E 801.37 � Waivers .
 ��������� (a) � An
 applicant, case manager, provider agency, participant, or guardian, may request
 a waiver of specific procedures outlined in this part using the form titled
 BEAS 3865 �Choices for Independence Program Waiver Request Form.� (January
-2022) The case management agency or provider agency
-shall submit the request in writing to (c) below.
+2022) The case management agency or provider agency shall submit the request in
+writing to (c) below.
 ��������� (b) � A completed waiver request
 form shall be signed by:
 (1) � The participant or the participant�s legal
 representative indicating agreement with the request; and
 (2) The case manager and
-provider agency executive director or designee
-recommending approval of the waiver.
+provider agency executive director or designee recommending approval of the
+waiver.
 ��������� (c) � A waiver request shall be submitted electronically or mailed to:
 Bureau of Elderly and Adult Services
 Hugh
@@ -2172,9 +2168,9 @@ or persons with related conditions� as defined in 42 CFR 435.1010.
 for mental diseases (IMD)� means �institution for mental diseases� as defined
 in 42 CFR 435.1010.
 (n) �Legal
-representative� means one of the following individuals, duly appointed or
-designated in the manner required by law to act on behalf of another
-individual, and who is acting within the scope of his/her authority:
+representative� means one of the following individuals, duly appointed or designated
+in the manner required by law to act on behalf of another individual, and who
+is acting within the scope of his/her authority:
 (1) An
 attorney;
 (2) A
@@ -2289,9 +2285,9 @@ providers; and
 (3) � Meet the Medicare certification criteria for
 skilled nursing care.
 ��������� (b) �
-All NFs shall inform the bureau via a �Change of Status/Transfer/Discharge
-Form�, incorporated by reference in He-E 802.19(a), of any change in the
-resident�s status, including:
+All NFs shall inform the bureau via a �Change of
+Status/Transfer/Discharge Form�, incorporated by reference in He-E 802.19(a),
+of any change in the resident�s status, including:
 (1) � Source of reimbursement;
 (2) � Death of the resident;
 (3) � Transfer to a different facility;
@@ -2310,8 +2306,8 @@ Source. � #7751, eff 8-17-02,
 EXPIRED: 8-17-10
 New. � #9786, INTERIM, eff
 9-20-10; ss by #9888-A, eff 3-19-11, EXPIRED: 3-19-19
-New. � #12741, INTERIM, eff 3-20-19,
-EXPIRED: 9-16-19
+New. � #12741, INTERIM, eff
+3-20-19, EXPIRED: 9-16-19
 New. � #13130, eff 10-30-20
 ��������� He-E 802.03 � Eligibility .
 ��������� (a) �
@@ -2345,8 +2341,7 @@ An individual who requires review in accordance with He-M 1302 shall be
 reviewed in accordance with He-M 1302 prior to an eligibility determination
 being made pursuant to this rule.
 Source. � (See Revision Note at part
-heading for He-E 802) # 9888-A, eff 3-19-11, EXPIRED:
-3-19-19
+heading for He-E 802) #9888-A, eff 3-19-11, EXPIRED: 3-19-19
 New. � #12741, INTERIM, eff 3-20-19, EXPIRED:
 9-16-19
 New. � #13130, eff 10-30-20
@@ -2383,7 +2378,8 @@ determined in accordance with the following criteria:
 rehabilitative services, or both;
 (2) � The individual requires one of the covered
 services listed in He-E 802.09; and
-(3) � The individual has or is one or more of the following:
+(3) � The individual has or is one or more of the
+following:
 a. � An acquired, non-degenerative brain injury
 resulting in residual deficits and disability;
 An injury which occurred within one year of the date of admission to the
@@ -2391,7 +2387,8 @@ non-behavioral unit, or in the alternative, has an injury older than one year
 of such admission which will show significant improvement with treatment based
 on the assessment in (a) above; or
 c. � Ventilator-dependent or has other specific
-needs that require extensive nursing or rehabilitative services 24 hour per day.
+needs that require extensive nursing or rehabilitative services 24 hour per
+day.
 ��������� (e) �
 Eligibility for atypical behavioral long-term care services shall be
 determined in accordance with the following criteria:
@@ -2484,15 +2481,16 @@ Within the 30 day period in (b) above, if the
 requested information is not received within 20 calendar days, the department
 shall send a second notice to the applicable licensed practitioner(s) with a
 copy to the applicant requesting the information.
-��������� (d) � Upon request from the treating
-licensed practitioner or applicant, the department shall extend the deadline in
-(b) above for a maximum of 30 days if the practitioner or applicant states that
-he or she has documentation that supports eligibility and will provide it
-within that time period .
-��������� (e) � If the information required by (b)
-above is not received by the date specified in the notice, or as extended by
-the department in accordance with (d) above, clinical eligibility shall be
-denied pursuant to RSA 541-A:29.
+��������� (d) �
+Upon request from the treating licensed practitioner or applicant, the
+department shall extend the deadline in (b) above for a maximum of 30 days if
+the practitioner or applicant states that he or she has documentation that
+supports eligibility and will provide it within that time
+period .
+��������� (e) �
+If the information required by (b) above is not received by the date
+specified in the notice, or as extended by the department in accordance with
+(d) above, clinical eligibility shall be denied pursuant to RSA 541-A:29.
 ��������� (f) �
 The applicant shall be determined clinically eligible if it is
 determined that the applicant meets the financial eligibility requirements
@@ -2530,8 +2528,7 @@ the result is a reversal of the bureau�s decision, retroactive payment shall b
 made to the NF or, if the individual is occupying a swing bed, to the hospital
 where the swing bed is located.
 Source. � (See Revision Note at part
-heading for He-E 802) # 9888-A, eff 3-19-11, EXPIRED:
-3-19-19
+heading for He-E 802) #9888-A, eff 3-19-11, EXPIRED: 3-19-19
 New. � #12741, INTERIM, eff 3-20-19, EXPIRED:
 9-16-19
 New. � #13130, eff 10-30-20
@@ -2541,8 +2538,7 @@ participant may reapply at any time following a denial, termination of
 services, or change in level or frequency of services, and eligibility shall be
 determined in accordance with He-E 802.03, He-E 802.04, and He-E 802.05.
 Source. � (See Revision Note at part
-heading for He-E 802) # 9888-A, eff 3-19-11, EXPIRED:
-3-19-19
+heading for He-E 802) #9888-A, eff 3-19-11, EXPIRED: 3-19-19
 New. � #12741, INTERIM, eff 3-20-19, EXPIRED:
 9-16-19
 New. � #13130, eff 10-30-20
@@ -2630,10 +2626,10 @@ authorization period; and
 d. � The bureau shall determine continued
 placement authorization if, based on the documentation in c. above, the
 eligibility criteria in He-E 802.04(e) are met.
-��������� (f) � If the NF fails to submit timely
-utilization review documentation and supporting documentation in accordance
-with this section, the authorization for services and the payment for services
-provided shall end.
+��������� (f) �
+If the NF fails to submit timely utilization review documentation and
+supporting documentation in accordance with this section, the authorization for
+services and the payment for services provided shall end.
 ��������� (g) �
 When, as a result of utilization review, the medical condition of a
 resident in a specific placement no longer meets the criteria specified in He-E
@@ -2780,9 +2776,9 @@ specialized care in behavioral approaches which meet the needs addressed in the
 resident�s behavior modification plan.
 Source. � #7751, eff 8-17-02,
 EXPIRED: 8-17-10
-New. � #9786, INTERIM, eff 9-20-10;
-ss and renumbered by #9888-A, eff 3-19-11, EXPIRED: 3-19-19 (formerly He-E
-802.04)
+New. � #9786, INTERIM, eff
+9-20-10; ss and renumbered by #9888-A, eff 3-19-11, EXPIRED: 3-19-19 (formerly
+He-E 802.04)
 New. � #12741, INTERIM, eff 3-20-19, EXPIRED:
 9-16-19
 New. � #13130, eff 10-30-20
@@ -2807,15 +2803,14 @@ entertainment offered outside the scope of the activities program, provided
 under He-E 802.08(a)(3);
 (10) � Non-covered special care
 services such as privately hired nurses or aides;
-(11) � Private room, except when therapeutically required, for example, isolation for
-infection control;
+(11) � Private room, except when
+therapeutically required, for example, isolation for infection control;
 (12) � Specially prepared or
 alternative food requested instead of the food generally prepared by the
 facility, as required by He-E 802.08(a)(2); and
 (13) � Barber and beauty services.
 Source. � (See Revision Note at part
-heading for He-E 802) # 9888-A, eff 3-19-11, EXPIRED:
-3-19-19
+heading for He-E 802) #9888-A, eff 3-19-11, EXPIRED: 3-19-19
 New. � #12741, INTERIM, eff 3-20-19, EXPIRED:
 9-16-19
 New. � #13130, eff 10-30-20
@@ -2833,9 +2828,10 @@ resident�s stay in the NF.
 ��������� (b) �
 Receipt of the information in (a) above, and any amendments to it, shall
 be acknowledged in writing by the resident or his or her legal representative.
-��������� (c) � A NF shall establish and maintain
-identical policies and practices for all residents, regardless of the payment
-source, regarding transfers, discharges, and the provision of services.
+��������� (c) �
+A NF shall establish and maintain identical policies and practices for
+all residents, regardless of the payment source, regarding transfers,
+discharges, and the provision of services.
 Source. � #7751, eff 8-17-02,
 EXPIRED: 8-17-10
 New. � #9786, INTERIM, eff
@@ -2852,13 +2848,12 @@ permanent resident record. � The resident
 has the right to participate in the development and implementation of his or
 her plan of care.
 ��������� (b) �
-The plan of care
-shall be updated at least every 90 days by the physician and other personnel
-involved in the care of the resident .
+The plan of care shall be updated at
+least every 90 days by the physician and other personnel involved in the care
+of the resident.
 ��������� (c) �
 The NF shall include the following
-information in the resident�s
-plan of care:
+information in the resident�s plan of care:
 (1) � The resident�s :
 a. � Full name;
 b. � Address;
@@ -2918,9 +2913,10 @@ distinct part of the NF that is not skilled care to a part of the NF that is a
 skilled NF; or
 (3) � Solely for the convenience of staff pursuant
 to 42 CFR 483.10(e)(7) iii.
-��������� (c) � A NF shall provide a resident with
-written notification before the resident�s room location is changed or before
-the resident�s roommate is changed.
+��������� (c) �
+A NF shall provide a resident with written notification before the
+resident�s room location is changed or before the resident�s roommate is
+changed.
 Source. � #7751, eff 8-17-02,
 EXPIRED: 8-17-10
 New. � #9786, INTERIM, eff 9-20-10; ss and
@@ -2962,15 +2958,14 @@ is longer than 10 days:
 (1) � The resident shall have the option to return
 to the NF to the next available bed; and
 (2) � If more than one person has a right of
-readmission, vacancies shall be allocated on a first
-request made, first request honored basis, and without
-regard to the source of payment.
+readmission, vacancies shall be allocated on a first request made, first
+request honored basis, and without regard to the source of payment.
 ��������� (b) �
 If a resident leaves the NF for any reason, and there is reason to
 believe that the resident might be absent during the next midnight census, then
 the following shall apply:
-(1) � The NF shall provide to the resident and his or her legal representative
-the NF�s written policy regarding bed-hold periods;
+(1) � The NF shall provide to the resident and his
+or her legal representative the NF�s written policy regarding bed-hold periods;
 (2) � The NF shall document the notification in the
 resident�s record, along with the resident�s and legal representative�s written
 agreement to pay, or rejection of the option to pay, for the bed-hold period;
@@ -3023,23 +3018,21 @@ notice and to whom the notice shall be sent, including the long-term care
 ombudsman�s office. �
 ��������� (c) �
 Written notice shall also include information regarding
-the resident�s right to an administrative hearing
-pursuant to He-C 200, including :
+the resident�s right to an administrative hearing pursuant to He-C 200,
+including :
 (1) � A statement that the hearing is required to
 be requested in writing by the resident or his or her representative within 30
 days of receiving the notice;
 (2) � A statement indicating that if a request for
 a hearing is filed within 20 days of receipt of the notice:
-a. � The resident shall
-be allowed to remain in the NF until a final decision is made by the
-administrative appeals unit, except as may be allowable under the provisions of
-RSA 151:26, II(b); and
-b. � That if the resident
-receives Medicaid, payments to the NF shall continue while the appeal is
-pending; and
+a. � The resident shall be allowed to remain in
+the NF until a final decision is made by the administrative appeals unit,
+except as may be allowable under the provisions of RSA 151:26, II(b); and
+b. � That if the resident receives Medicaid,
+payments to the NF shall continue while the appeal is pending; and
 (3) � With regard to transfers or discharges
-involving less than 30 days� notice, a statement informing the resident of his or her right to an expedited hearing, as
-described in He-E 802.17(d).
+involving less than 30 days� notice, a statement informing the resident of his
+or her right to an expedited hearing, as described in He-E 802.17(d).
 ��������� (d) �
 No resident shall be transferred or discharged with less than 30 days�
 notice from the date the notice of transfer or discharge is received by the
@@ -3047,10 +3040,10 @@ resident except as allowed by RSA 151:26, II(b).
 ��������� (e) �
 When the written notice is delivered to the resident, NF staff shall:
 (1) � Communicate orally to the resident, in a
-language he or she understands, all information contained in the written notice,
-or, if the resident is hearing-impaired or cannot communicate orally due to a
-disability, consult with the bureau on how to make reasonable accommodation for
-communicating with the resident;
+language he or she understands, all information contained in the written
+notice, or, if the resident is hearing-impaired or cannot communicate orally
+due to a disability, consult with the bureau on how to make reasonable
+accommodation for communicating with the resident;
 (2) � Offer to help the resident contact a family
 member, legal representative, the office of the state long term care ombudsman,
 or any of the organizations identified in the notice; and
@@ -3063,8 +3056,7 @@ in the event of a proposed transfer or discharge from the facility, and for
 residents who are 60 years or older, contact information of the provider(s) of
 legal services under 42 USC 3058 et. seq.
 ��������� (g) �
-The NF shall document delivery of the notice to the resident
-by:
+The NF shall document delivery of the notice to the resident by:
 (1) � Requesting the signature of the resident on a
 dated statement of receipt, if the resident is able and willing to sign a
 receipt;
@@ -3072,9 +3064,10 @@ receipt;
 resident in the resident�s record; and
 (3) � Recording whether and when the notice was
 mailed to the resident�s legal representative or family members.
-��������� (h) � If less than 30 days� notice of a
-transfer or discharge is given as allowed by RSA 151:26, II(b), the facility,
-in addition to all other requirements in this section, shall:
+��������� (h) �
+If less than 30 days� notice of a transfer or discharge is given as
+allowed by RSA 151:26, II(b), the facility, in addition to all other
+requirements in this section, shall:
 (1) � Provide verbal notice to the resident and his
 legal representative and to family members in accordance with any instructions
 or limitations given by the resident;
@@ -3096,14 +3089,14 @@ transfer;
 (2) � All efforts made to locate the resident to
 the setting of his or her choice, and if the resident�s wishes could not be
 accommodated, the reasons why;
-(3) � The location of the new setting and, if a facility , confirmation that the facility has accepted the
-resident;
+(3) � The location of the new setting and, if a
+facility, confirmation that the facility has accepted the resident;
 (4) � A comprehensive description of the medical,
-social, and rehabilitative needs of the resident and
-how the resident�s needs will be met in the new
-setting;
-(5) � Documentation of consultation with the resident , family, or other interested parties, if and to the
-extent that this has been reasonably possible; and
+social, and rehabilitative needs of the resident and how the resident�s needs
+will be met in the new setting;
+(5) � Documentation of consultation with the
+resident, family, or other interested parties, if and to the extent that this
+has been reasonably possible; and
 (6) � Documentation of consultation with the resident�s personal physician or APRN regarding the
 transfer or discharge.
 ��������� (k) �
@@ -3133,13 +3126,13 @@ compliance with He-E 802.17, or within 30 days of the date the resident learns
 of the right to appeal if the NF fails to provide the required written notice.
 ��������� (c) � If a resident requests a hearing within 20
 days after receiving the notice from the NF, the resident�s transfer or
-discharge shall be suspended until after the hearing
-decision is issued, and the resident shall not be transferred or discharged
-from the NF except as allowed under the provisions of He-E 802.16(d).
+discharge shall be suspended until after the hearing decision is issued, and
+the resident shall not be transferred or discharged from the NF except as
+allowed under the provisions of He-E 802.16(d).
 ��������� (d) �
-In the event of a transfer or discharge with less than 30 days-notice under
-the provisions of He-E 802.16(d), a resident may request an expedited hearing,
-subject to the following conditions:
+In the event of a transfer or discharge with less than 30 days-notice
+under the provisions of He-E 802.16(d), a resident may request an expedited
+hearing, subject to the following conditions:
 (1) � The request for an expedited hearing shall be
 made within 10 calendar days of the notice of transfer or discharge;
 (2) � An expedited hearing shall be held within 5
@@ -3181,10 +3174,10 @@ The resident and his or her legal representative shall:
 (1) � Upon an oral or written request, be given
 access to all records pertaining to the resident, including current clinical
 records, within 24 hours, excluding weekends and holidays; and
-(2) � After receipt of his
-or her records for inspection, be allowed to purchase at a cost not to exceed
-25 cents per page, photocopies of the records or any portions of them upon
-request and after providing advance notice of 2 working days to the NF.
+(2) � After receipt of his or her records for
+inspection, be allowed to purchase at a cost not to exceed 25 cents per page,
+photocopies of the records or any portions of them upon request and after
+providing advance notice of 2 working days to the NF.
 ��������� (k) � A NF seeking to transfer or discharge a
 resident shall have the burden of proving by clear and convincing evidence, as
 described in He-C 203.14, that the transfer complies with the requirements of
@@ -3254,10 +3247,10 @@ Each NF notifying the department under He-E 802.07(b)(3), (d)(3), and
 Each NF notifying the department under He-E 802.07(d)(3)c. shall
 complete and submit Form 3825, �Memory and Behavior Checklist� (September
 2020).
-��������� (d) �
-Each NF notifying the department under He-E 802.07(d)(3)d. shall submit
-a behavior summary which includes the same information as the bureau�s Form
-3830, �Behavior Summary Report� (September 2020).
+��������� (d) � Each NF notifying the department under He-E
+802.07(d)(3)d. shall submit a behavior summary which includes the same
+information as the bureau�s Form 3830, �Behavior Summary Report� (September
+2020).
 ��������� (e) �
 Each NF requesting a specialized rate setting shall complete and submit
 Form �Specialized Service Rate Request Form-Nursing Facility� (September 2020)
@@ -3267,8 +3260,8 @@ PART He-E � 803 �
 ADULT MEDICAL DAY CARE SERVICES
 ��������� He-E
 803.01 � Purpose. � The purpose of this rule is to describe the
-requirements relative to adult medical
-day services reimbursed under Medicaid, including:
+requirements relative to adult medical day services reimbursed under Medicaid,
+including:
 ��������� (a) � Eligibility requirements for individuals
 seeking adult medical day services; and
 ��������� (b) � Adult medical day program requirements for
@@ -3290,10 +3283,10 @@ services provided at an adult medical day program that are described in He-E
 ��������� (d) � �Care plan� means a written guide developed
 by the adult medical day program as a result of the assessment described in
 He-P 818.16 and for the provision of services, based on the written orders from
-the participant�s licensed practitioner, and in consultation with personnel,
-the participant, and the participant�s guardian, agent or personal
-representative, if any, as a result of the assessment and for the provision of
-care and services.
+the participant�s licensed practitioner, and in consultation with personnel, the
+participant, and the participant�s guardian, agent or personal representative,
+if any, as a result of the assessment and for the provision of care and
+services.
 ��������� (e) � �Department� means the New Hampshire department of health and human
 services.
 ��������� (f) � �Illness or disability� means a long term recurring or short term
@@ -3367,15 +3360,14 @@ EXPIRED: 10-28-19 (from He-E 803.01)
 ��������� He-E
 803.03 � Adult Medical Day Program
 Requirements .
-��������� (a) � The adult medical day
-program shall:
+��������� (a) � The adult medical day program shall:
 (1) � Be licensed
 pursuant to RSA 151 and He-P 818;
 (2) � Be enrolled
 as a New Hampshire Medicaid provider with the department;
 (3) � Provide
-adult medical day services pursuant to He-P 818 and as
-described in He-E 803.06;
+adult medical day services pursuant to He-P 818 and as described in He-E
+803.06;
 (4) � Have at
 least one full-time registered nurse (RN), or a licensed practical nurse (LPN),
 or both, available at the adult medical day program location whenever one or
@@ -3398,18 +3390,18 @@ the participant�s transportation; or
 c. � Providing
 specialized transportation as described in He-E 803.06(b);
 (8) � Refer the
-participant as necessary to other health and social services such as
-maintenance level therapies, included in the licensed practitioner�s written
-orders for the participant, if these services are not available at the adult
-medical day program location;
+participant as necessary to other health and social services such as maintenance
+level therapies, included in the licensed practitioner�s written orders for the
+participant, if these services are not available at the adult medical day
+program location;
 (9) � Report
 suspected abuse, neglect, self-neglect and/or exploitation of incapacitated
 adults as required by RSA 161-F: 46 of the adult protection law;
 (10) � Comply
 with provisions of RSA 161-F:49 with regard to
-checking the names of prospective or current employees, consultants, contractors,
-or volunteers who may have direct contact with participants against the bureau
-of elderly and adult services state registry;
+checking the names of prospective or current employees, consultants,
+contractors, or volunteers who may have direct contact with participants
+against the bureau of elderly and adult services state registry;
 (11) � Maintain
 the records pursuant to He-P 818.16 and as described in He-E 803.07; and
 (12) � Develop
@@ -3430,7 +3422,8 @@ EXPIRED: 10-28-19
 Receive Adult Medical Day Services .
 ��������� (a) � An adult medical day program shall be
 available to anyone:
-(1) � Who is age 18 or older;
+(1) � Who is age
+18 or older;
 (2) � Who is a
 Medicaid recipient;
 (3) � Who resides
@@ -3440,14 +3433,15 @@ licensed practitioner has:
 a. � Completed a
 physical examination on the individual within 60 days prior to the request for
 services; and
-b. � Referred the individual for adult medical day services, because the individual:
+b. � Referred the
+individual for adult medical day services, because the individual:
 1. � Has been
 diagnosed as having an illness or disability; and
 2. � Requires
 adult medical day services; and
 (5) � Requires
-adult medical day services for a minimum of 4 hours
-per day, on a regularly occurring basis.
+adult medical day services for a minimum of 4 hours per day, on a regularly
+occurring basis.
 ��������� (b) � Adult medical day services shall not be
 available to anyone:
 (1) � Who resides
@@ -3470,9 +3464,8 @@ Source. � #7865, eff 5-1-03; ss by
 EXPIRED: 10-28-19
 ��������� He-E
 803.06 � Adult Medical Day Services .
-��������� (a) � The following adult medical
-day services shall be provided as required by the participant�s care
-plan:
+��������� (a) � The following adult medical day services
+shall be provided as required by the participant�s care plan:
 (1) � The
 services described in He-P 818.15;
 (2) � Maintenance
@@ -3485,10 +3478,9 @@ Transportation services in accordance with He-E 803.03(a)(7).
 (1) � Be
 available on all of the days that the adult medical
 day program operates;
-(2) �
-Be provided in a manner
-that will accommodate each participant�s attendance needs within the adult
-medical day program location�s operating hours;
+(2) � Be provided
+in a manner that will accommodate each participant�s attendance needs within
+the adult medical day program location�s operating hours;
 (3) � Include
 assistance and supervision as needed and in a manner that maintains support as
 identified in the care plan, including, but not be limited to, the following:
@@ -3499,11 +3491,11 @@ appropriate for the weather;
 b. �
 Physically assisting the participant to and from the vehicle;
 c. �
-Securing the participant in a seatbelt and stopping to resecure if necessary;
+Securing the participant in a seatbelt and stopping to resecure if
+necessary;
 d. �
-Providing reassurance as necessary and stopping to
-address any personal care needs that arise for the participant during
-the trip;
+Providing reassurance as necessary and stopping to address any personal
+care needs that arise for the participant during the trip;
 e. �
 Physically assisting the participant from the vehicle into the adult
 medical day program location and back to the vehicle; and
@@ -3533,9 +3525,9 @@ including those as described in (3) above.
 ��������� (c) � Adult medical day programs shall inform the
 transportation provider of any pertinent information at the time of the
 participant�s pick up from the program.
-��������� (d) � Adult medical day
-programs providing specialized transportation shall document the transportation
-services provided to the participant, including, but not limited to:
+��������� (d) � Adult medical day programs providing
+specialized transportation shall document the transportation services provided
+to the participant, including, but not limited to:
 (1) �
 The dates of service;
 (2) �
@@ -3563,8 +3555,8 @@ Source. � #7865, eff 5-1-03; ss by
 EXPIRED: 10-28-19 (from He-E 803.08)
 ��������� He-E
 803.08 � Payment for Services .
-��������� (a) � Adult medical day services described
-He-E 803.06(a) shall be reimbursed:
+��������� (a) � Adult medical day services described He-E
+803.06(a) shall be reimbursed:
 (1) � At a daily
 rate for all services provided, except for specialized transportation described
 in He-E 803.03(a)(7)c. and He-E 803.06(b), which shall be reimbursed in
@@ -3581,10 +3573,10 @@ specialized transportation, as described in He-E 803.03(a)(7)c. and He-E
 161:4, VI(a).
 ��������� (d) � Transportation shall not be reimbursed when
 it is covered by other Medicaid reimbursement for transportation.
-��������� (e) � Adult medical day
-programs shall submit all initial claims to the Medicaid fiscal agent, so that
-the fiscal agent receives the claims no later than one year from the earliest
-date of service on the claim.
+��������� (e) � Adult medical day programs shall submit all
+initial claims to the Medicaid fiscal agent, so that the fiscal agent receives
+the claims no later than one year from the earliest date of service on the
+claim.
 ��������� (f) � If an adult medical day program has submitted
 a claim during the one-year billing period, and the claim is subsequently
 rejected by the fiscal agent, the adult medical day program shall resubmit the
@@ -3611,8 +3603,8 @@ department regarding adult medical day services.
 Source. � #7865, eff 5-1-03; ss by
 #9914, INTERIM, eff 5-1-11, EXPIRES: 10-28-11; ss by #10010, eff 10-28-11,
 EXPIRED: 10-28-19 (formerly He-E 803.11)
-PART He-E 804 � LICENSED NURSING ASSISTANT TRAINING AND
-MEDICATION NURSING ASSISTANT TRAINING REIMBURSEMENT
+PART He-E 804 � LICENSED NURSING ASSISTANT TRAINING
+REIMBURSEMENT
 ��������� He-E 804.01 � Definitions .
 ��������� (a) � �Approved nursing assistant training program
 (training program)� means a program of study in New Hampshire , which includes training or competency testing,
@@ -3636,10 +3628,9 @@ residents who require medical or nursing care;
 (2) � Rehabilitation services for the
 rehabilitation of injured, disabled, or sick individuals; or
 (3) � On a regular basis, health-related care and
-services to individuals who because of their mental or
-physical condition require care and services above the
-level of room and board which can be made available to them only through an
-institution.
+services to individuals who because of their mental or physical condition
+require care and services above the level of room and board which can be made
+available to them only through an institution.
 ��������� (f) � �Third party� means a person or persons other
 than the applicant.
 Source. � #7752, eff 8-17-02, EXPIRED: 8-17-10
@@ -3665,70 +3656,68 @@ EXPIRED: 8-17-10
 New. � #9769-A, eff 8-25-10, EXPIRED: 8-25-18
 New. � #12717, eff 1-26-19; ss
 by #13242, eff 7-24-21; ss by #13735, eff 10-1-23; ss by #14057, eff 8-20-24
-��������� He-E 804.03 � Application Requirements .
-(a) � The LNA or
-MNA shall complete an application, form Bureau of Adult and Aging Services
-(BAAS) 292 �Application for Reimbursement for Licensed Nursing Assistant or
-Medication Nursing Assistant Training Program and/or Competency Testing,�
-(August 2024) in full attesting that the information
-provided in Section A of the application is accurate and that the LNA or MNA
-is, has been, or will be employed by the nursing facility named and
+��������� He- E 804.03 � Application
+Requirements .
+��������� (a) �
+The LNA shall complete an application, bureau of adult and aging
+services (BAAS) form 3900 �Application for Reimbursement for Licensed Nursing
+Assistant Training Program and/or Competency Testing,� (July August 2026) in
+full attesting that the information provided in Section A of the application is
+accurate and that the LNA is, has been, or will be employed by the NF named and
 shall submit the following documentation along with the application:
-(1) �
-Legible and itemized receipts from the agency that provided the training
-or competency testing, or the entity that processed the payment that documents
-the proof of payment by the LNA or MNA. The receipts shall contain the
-applicant�s name and, if applicable, the third party
-payor, the � description of the LNA or MNA
-training program or competency testing taken, and the amount(s) the applicant
-and third party payor, if applicable, paid for the
-training program or competency testing; and
-(2) �
-An attached certificate from the agency that provided the training or
-competency testing to the LNA or MNA that shows the date the LNA or MNA
+(1) � Legible and
+itemized receipts from the agency that provided the training or competency
+testing, or the entity that processed the payment that documents the proof of
+payment by the LNA. The receipts shall contain
+the applicant�s name and, if applicable, the third party
+payor, the description of the LNA training program or competency testing taken,
+and the amount(s) the applicant and third party payor,
+if applicable, paid for the training program or competency testing; and
+(2) � An attached
+certificate from the agency that provided the training or competency testing to
+the LNA that shows the date the LNA
 successfully completed the training or competency testing.
 ��������� (b) �
-If a third party is seeking reimbursement for paying for an LNA or MNA�s
-training or competency testing, the third party shall provide the following on
-the application:
-(1) The amount
-requested for training program or competency testing reimbursement;
-(2) The third
-party�s dated signature attesting that the information provided in section b of
+If a third party is seeking reimbursement for paying for LNA training or
+competency testing, the third party shall provide the following on or with the
+application:
+(1) � The amount requested for training program or competency
+testing reimbursement;
+(2) � The third
+party�s dated signature attesting that the information provided in Section B of
 the application is accurate that the third party has paid the amount listed in
-(b)(1) above for LNA or MNA training or competency testing for the applicant;
-and
-(3) Attach
-legible and itemized receipts from the agency that provided the training or
-competency testing, or the entity that processed the payment, that documents
-proof of payment by the third party. The receipt shall contain the third
-party�s name, the description of the LNA or MNA training program or competency
-testing taken, and the amount that the third party paid for the training
-program or competency testing.
+(b)(1) above for LNA training or competency testing for the applicant; and
+(3) � Legible and
+itemized receipts from the agency that provided the training or competency
+testing, or the entity that processed the payment, that documents proof of
+payment by the third party. The receipt shall contain the third party�s name,
+the description of the LNA training program or competency testing taken, and
+the amount that the third party paid for the training program or competency
+testing.
 ��������� (c) �
-The LNA, MNA, or third party shall submit the application and
-accompanying documentation required in (a) above or (b) above, or (a) and (b)
-above if applicable, to the administrator of the employing nursing facility.
+The LNA or third party shall submit the application and accompanying
+documentation required in (a) above or (b) above, or (a) and (b) above if
+applicable, to the administrator of the employing NF.
 ��������� (d) �
-The nursing facility administrator shall complete section c on the
-application .
+The NF administrator shall complete Section C on the application.
 ��������� (e) �
-The nursing facility administrator shall submit the completed
-application to the department by mailing it to:
-The Department of Health and Human Services
-Bureau of Adult �
-and Aging Services
-Attn: Nursing Assistant Reimbursement105 Pleasant
-Street
+The NF administrator shall submit the completed application to the
+department by emailing it to dhhs.baas@dhhs.nh.gov or by mailing it to:
+The Department of Health and Human
+Services
+Bureau of Adult and Aging Services
+Attn: Nursing Assistant Reimbursement
+105 Pleasant Street
 Concord, NH 03301-3857.
-��������� (f) � The bureau of adult and aging services shall
-review the application for completeness, accuracy, and to verify that the individual
-is an LNA or MNA.
-Source. � #7752, eff 8-17-02,
-EXPIRED: 8-17-10
+��������� (f) �
+The department shall review the application for completeness, accuracy,
+and to verify that the individual is an LNA.
+Source. �
+#7752, eff 8-17-02, EXPIRED: 8-17-10
 New. � #9769-B,
 eff 8-25-10 ; ss by #12717, eff 1-26-19; ss by
-#13242, eff 7-24-21; ss by #13735, eff 10-1-23; ss by #14057, eff 8-20-24
+#13242, eff 7-24-21; ss by #13735, eff 10-1-23; ss by #14057, eff 8-20-24; ss
+by #14662, EXRF, eff 7-23-26, EXPIRES: 7-23-36
 ��������� He-E 804.04 � Payment . �
 ��������� (a) �
 Upon receipt of a completed application and determination that the
@@ -3752,8 +3741,8 @@ applicant�s receipt(s), for 3 years from completion date.
 ��������� (c) �
 If the department determines that the requirements in He-E 804.02 and
 He-E 804.03 have not been met, the department shall deny payment and notify the
-applicant in writing of the reason (s) for denial and
-what steps, if any, the applicant may take to receive reimbursement.
+applicant in writing of the reason(s) for denial and what steps, if any, the
+applicant may take to receive reimbursement.
 Source. � #7752, eff 8-17-02,
 EXPIRED: 8-17-10
 New. � #9769-A, eff 8-25-10, EXPIRED: 8-25-18
@@ -3786,7 +3775,7 @@ Psychological health, including emotional/coping ability;
 (3) �
 Decision-making ability;
 (4) � Social
-environment, including interactive skills, activities and supports ;
+environment, including interactive skills, activities and supports;
 (5) � Family
 relationships;
 (6) � Financial
@@ -3827,11 +3816,11 @@ provider, or program; or
 allegation or assertion that the department or a facility, agency, or service
 provider has acted in an illegal or unjust manner with respect to a participant
 or category of participants.
-(f) � �Comprehensive
-assessment� means a person-centered process of gathering information about a
-participant�s abilities and needs through a face-to-face interview with the
-participant, and other methods as needed, which culminates in a written
-document.
+(f) �
+�Comprehensive assessment� means a person-centered process of gathering
+information about a participant�s abilities and needs through a face-to-face
+interview with the participant, and other methods as needed, which culminates
+in a written document.
 (g) �
 �Comprehensive care plan� means an individualized plan described in He-E
 805.05(c) that is the result of a person-centered process that identifies the
@@ -3903,8 +3892,8 @@ of a participant who:
 department funded services;
 2. � Has received
 department funded services within the preceding 30 days; or
-3. � Has been
-evaluated by a contract provider within the preceding 30 days.
+3. � Has been evaluated
+by a contract provider within the preceding 30 days.
 (s) � �Targeted
 case management� means the collaborative process of assessment, planning,
 facilitation, advocacy, coordination, and monitoring that is accomplished with
@@ -3916,8 +3905,8 @@ social, spiritual, vocational, educational, and community supports, regardless
 of the funding source; and
 (2) � Provides
 for coordination of participant service plans from all providers to assure
-adequacy and, appropriateness of care and cost
-effectiveness of planned services that yield positive outcomes.
+adequacy and, appropriateness of care and cost effectiveness of planned
+services that yield positive outcomes.
 Source. � #9242, eff 8-26-08; ss by
 #11167, INTERIM, eff 8-25-16, EXPIRED: 2-21-17
 New. � #12115, eff 2-22-17
@@ -3930,8 +3919,9 @@ case management services shall be available to participants who reside in
 hospitals or nursing facilities licensed in accordance with RSA 151, provided
 that such services:
 (1) � Do not
-exceed a total of 30 cumulative days of services provided prior to discharge to home from an aforementioned
-facility or combination of facilities; and
+exceed a total of 30 cumulative days of services provided prior to discharge to
+home from an aforementioned facility or combination of
+facilities; and
 (2) � Do not
 duplicate discharge planning services that the facility is normally expected to
 provide as part of inpatient services.
@@ -3988,7 +3978,8 @@ philosophy governing person-centered planning, as defined in He-E 805.02(q);
 (7) � Staff
 development, including procedures for addressing performance or training needs ;
 (8) Staff performance evaluations, including how
-performance or training needs will be addressed throughout the case manager�s employment tenure;
+performance or training needs will be addressed throughout the case manager�s
+employment tenure;
 (9) � A clinical
 supervision protocol which includes, at a minimum:
 a. � Monthly
@@ -4023,8 +4014,8 @@ to calls received on Monday through Friday shall be made within 24 hours; and
 to calls received on Saturdays, Sundays, and holidays shall be made within 48
 hours.
 (f) � Case
-management agencies shall maintain an individual case record for each
-participant receiving case management services which includes :
+management agencies shall maintain an individual case record for each participant
+receiving case management services which includes:
 (1) � A face
 sheet describing demographic and other important information, including:
 a. � The
@@ -4063,9 +4054,9 @@ Case Management Services .
 participant who selects or is assigned to a case management agency, the agency
 shall designate a case manager to provide case management services.
 (b) � The
-designated case manager shall conduct a comprehensive assessment of a
-participant within 15 working days of the date on which the agency receives
-department notification of the assignment, which shall:
+designated case manager shall conduct a comprehensive assessment of a participant
+within 15 working days of the date on which the agency receives department
+notification of the assignment, which shall:
 (1) � Utilize a
 formal assessment tool to evaluate the participant�s status based on
 information gathered at a face-to-face meeting, and through other methods as
@@ -4075,9 +4066,9 @@ in a written document that describes the participant�s abilities and needs in
 the following areas:
 a. �
 Biopsychosocial history;
-b. � Functional ability,
-including activities of daily living and instrumental activities of daily
-living;
+b. � Functional
+ability, including activities of daily living and instrumental activities of
+daily living;
 c. � Living
 environment, including the participant�s in-home mobility, accessibility, and
 safety;
@@ -4091,8 +4082,8 @@ f. � Risk,
 including the potential for abuse, neglect, or exploitation by self or others,
 as well as health, social or behavioral issues that may indicate a risk;
 g. Legal status, including guardianship, legal system
-involvement, and availability of advance directives,
-such as durable power of attorney;
+involvement, and availability of advance directives, such as durable power of
+attorney;
 h. � Community
 participation, including the participant�s need or expressed desire to access
 specific resources, such as the library, educational programs, restaurants,
@@ -4121,12 +4112,11 @@ costs;
 funding source;
 4. � Provider
 names; and
-5. The beginning and ending
-dates of each service, and the frequency of service provision;
+5. The beginning and ending dates of each service, and
+the frequency of service provision;
 b. � Non-paid
-services or supports , including the needs to be met
-and the names of those individuals or groups providing such services or
-support;
+services or supports, including the needs to be met and the names of those
+individuals or groups providing such services or support;
 c. � Unfulfilled
 needs and gaps in services, including those that pose a risk to the
 participant�s health and safety;
@@ -4156,8 +4146,8 @@ and one face-to-face contact every 60 days; and
 b. � Each case
 management contact shall be documented in a contact note;
 (2) � Ensure that
-services are adequate and appropriate for the participant�s
-needs, and are being provided, as described in the comprehensive care plan;
+services are adequate and appropriate for the participant�s needs, and are
+being provided, as described in the comprehensive care plan;
 (3) � Ensure that
 the participant is actively engaging in the services described in the
 comprehensive care plan;
@@ -4186,14 +4176,14 @@ person-centered services; and
 degree in a human-services related field and one year of supervised experience,
 or a similar combination of training and experience.
 (b) � Case
-manager supervisors employed by case management agencies
-shall have the following minimum requirements:
+manager supervisors employed by case management agencies shall have the
+following minimum requirements:
 (1) � Have a
 bachelor�s level degree; or
 (2) � Be a
 registered nurse with 2 years of related experience.
-(c) � Case management
-agencies shall not employ individuals who:
+(c) � Case
+management agencies shall not employ individuals who:
 (1) � Have a
 felony conviction;
 (2) � Have been
@@ -4318,8 +4308,8 @@ the portion of employee records pertinent to the provider qualification
 requirements of He-805; and
 c. � A review of
 the quarterly quality management reports in (a) and (b) above and
-(4) � Be made during the agencies
-regular business hours.
+(4) � Be made during the agencies regular business
+hours.
 Source. � #9242, eff 8-26-08; ss by
 #11167, INTERIM, eff 8-25-16, EXPIRED: 2-21-17
 New. � #12115, eff 2-22-17
@@ -4404,13 +4394,13 @@ resident care.
 than working capital interest or interest on lines of credit, which are
 incurred:
 (1) � On a loan
-made to satisfy a financial need of the nursing
-facility provider for a purpose reasonably related to resident care; and
+made to satisfy a financial need of the nursing facility provider for a purpose
+reasonably related to resident care; and
 (2) � On a loan
 repaid in payments over a period of time not to exceed
 the estimated useful life of the asset purchased with the loan.
-��������� (y) � �Net cost� means the cost of approved activities
-less any reimbursement from grants, tuition, and specific donations.
+��������� (y) � �Net cost� means the cost of approved
+activities less any reimbursement from grants, tuition, and specific donations.
 ��������� (z) � �Nursing facility (NF)� means an institution
 or a distinct part of an institution, including ICF-IIDs, that provide one or
 more of the following as defined in Section 1919(a) of the Social Security Act
@@ -4422,9 +4412,9 @@ care;
 Rehabilitation services for the rehabilitation of injured, disabled, or
 sick individuals; or
 (3) � On a
-regular basis, health-related care and services to individuals who because of their mental or physical condition
-require care and services above the level of room and board which can be made
-available to them only through an institution.
+regular basis, health-related care and services to individuals who because of
+their mental or physical condition require care and services above the level of
+room and board which can be made available to them only through an institution.
 ��������� (aa) � �Nursing facility (NF) rate� means the medicaid per diem for each certified NF as set by the
 department.
 ��������� (ab) � �Picture date� means the date on which
@@ -4439,9 +4429,9 @@ forward.
 ��������� (ae) � �Quantity discounts� mean reductions from
 list prices granted because of the size of individual or aggregate purchase
 transactions.
-��������� ( af ) � �Related organizations�
-means organizations that are associated or affiliated with, have control over,
-or are controlled by, each other.
+��������� ( af ) � �Related
+organizations� means organizations that are associated or affiliated with, have
+control over, or are controlled by, each other.
 ��������� (ag) � �Related parties� means parties that are
 associated or affiliated with, have control over, or are controlled by, each
 other.
@@ -4491,8 +4481,8 @@ the information provided on the report is true, accurate, complete, and
 acknowledging that penalties for any false statement or misrepresentation of
 material fact include a fine or imprisonment;
 (2) � Resident census statistics including the
-numbers of residents within each level of care and revenue source for each
-level of care;
+numbers of residents within each level of care and revenue source for each level
+of care;
 (3) � Expenses as described in He-E 806.06 through
 He-E 806.30 and cost center allocations such as support services, resident
 care, and capital costs;
@@ -4510,9 +4500,8 @@ listing of land, buildings, major movable equipment, and motor vehicles owned
 by the NF or related parties, and the depreciation on these assets;
 (9) � Debt and interest including a listing of NF
 debt, related party capital debt, and the necessary interest on these debts;
-(10) � Rental expense detail
-including rental costs for buildings, fixed equipment, other equipment, and
-motor vehicles;
+(10) � Rental expense detail including rental costs
+for buildings, fixed equipment, other equipment, and motor vehicles;
 (11) � Owner and officer compensation including a
 statement of compensation and other payments to owners, officers, directors,
 and trustees including their ownership interest, and average hours per week of
@@ -4520,15 +4509,15 @@ work provided to the NF;
 (12) � A financial statement including a balance
 sheet listing current assets, current liabilities, total equity and changes in
 equity, cash flow from operating, investing, and financing activities, revenues
-from inpatient and other operating activities, and a
-statement of expense and profit or loss;
+from inpatient and other operating activities, and a statement of expense and
+profit or loss;
 (13) � Funded depreciation detail including a
 listing of fund income and payments;
 (14) � Resident fund including a listing of resident
 funds received and disbursed, interest earned, and remaining balance; and
-(15) � Staffing pattern including
-a listing of NF staff, consultants and contract staff, hours worked by
-position, and total salaries or other compensation paid.
+(15) � Staffing pattern including a listing of NF
+staff, consultants and contract staff, hours worked by position, and total
+salaries or other compensation paid.
 ��������� (c) �
 The �Medicaid Annual Cost Report� form 392 and all accompanying
 documents shall be signed and dated by the NF administrator or owner and paid
@@ -4557,9 +4546,8 @@ Cost Statement� , no later than 5 months after the end of the home office
 fiscal year, unless an extension has been granted by the department as
 described in (p) below; or
 (2) � By the former owner of the NF within 90
-calendar days of the sale of the NF when a change of
-ownership occurs and a new rate shall be determined by the department in
-accordance with He-E 806.32(d).
+calendar days of the sale of the NF when a change of ownership occurs and a new
+rate shall be determined by the department in accordance with He-E 806.32(d).
 ��������� (f) �
 Home office costs shall be documented by the submission of HCFA Form
 287-92 or its replacement, �Chain Home Office Cost Statement� and necessary
@@ -4587,8 +4575,8 @@ The time frame for submitting a complete cost report as described in
 He-E 806.02(e) shall not change due to an incomplete report submitted by an NF.
 ��������� (l) �
 Failure to submit an annual cost report or a complete annual cost report
-as required shall result in penalties as stated in (q) below, unless an extension
-has been granted by the department as described in (o) and (p) below.
+as required shall result in penalties as stated in (q) below, unless an
+extension has been granted by the department as described in (o) and (p) below.
 ��������� (m) �
 NFs which have separate arrangements for caring for residents with
 different levels of care needs shall segregate their operational costs on the
@@ -4624,10 +4612,9 @@ Failure to submit the annual cost report or a complete report as
 required shall result in the following penalties, unless an extension has been
 granted by the department:
 (1) � The per diem rate currently in effect shall
-be reduced by 25% effective on the first day of the
-month following the due date for filing of the completed annual cost report,
-and for each successive month of delinquency in filing the completed annual
-cost report;
+be reduced by 25% effective on the first day of the month following the due
+date for filing of the completed annual cost report, and for each successive
+month of delinquency in filing the completed annual cost report;
 (2) � There shall be no retroactive restoration of
 penalty payments or reimbursement of related working capital interest costs
 upon the submission of a completed cost report;
@@ -4642,10 +4629,11 @@ to the date of receipt by the department of said report.
 The commissioner shall not impose the penalties in (q) above if it is
 determined that the reason for the NF not meeting the timeframes in (o)(2)
 above meets the criteria in (p) above.
-��������� (s) � When a complete annual cost report has
-been submitted by the NF, the department shall conduct a desk review of the
-report and shall conduct a field audit if the NF meets one of the conditions
-for a field audit as described in (t) below.
+��������� (s) �
+When a complete annual cost report has been submitted by the NF, the
+department shall conduct a desk review of the report and shall conduct a field
+audit if the NF meets one of the conditions for a field audit as described in
+(t) below.
 ��������� (t) �
 A field audit shall be conducted as part of the review of the annual
 cost report in accordance with He-E 806.30 if the NF meets one or more of the
@@ -4699,16 +4687,15 @@ related to the operation of the NF;
 (3) � Asset acquisition, lease, sale, or other
 action;
 (4) � Franchise or management arrangement;
-(5) � Patient service charge
-schedule;
+(5) � Patient service charge schedule;
 (6) � Information regarding cost of operation and
 amounts of income received; and
 (7) � Flow of funds and working capital.
-��������� (c) � When the department determines that an
-NF is not maintaining records as required in He-E 806.03 (a) and (b) above, the
-department shall send a written notice to the NF of
-its intent to suspend payments in 30 days, together with an explanation of the
-deficiencies.
+��������� (c) �
+When the department determines that an NF is not maintaining records as
+required in He-E 806.03 (a) and (b) above, the department shall send a written
+notice to the NF of its intent to suspend payments in 30 days, together with an
+explanation of the deficiencies.
 ��������� (d) �
 If the NF disagrees with the department�s decision, the NF may request
 an appeal pursuant to He-E 806.41.
@@ -4759,15 +4746,15 @@ covered by the drug rebate program through the department;
 ��������� (c) � The following costs shall not be allowable:
 (1) � Costs that
 are a result of inefficient operations, such as the hiring of a consultant to
-assist in daily operations due to management practices which could or did result
-in the loss of the NF�s license to operate;
+assist in daily operations due to management practices which could or did
+result in the loss of the NF�s license to operate;
 (2) � Costs
 resulting from unnecessary or luxurious care, such as purchasing a luxury sedan
 when a utilitarian sedan would suffice for the transportation of residents;
 (3) � Costs
-related to activities not common and accepted in an
-NF, as determined by the department, in comparison to other facilities, such as
-purchasing an airplane; and
+related to activities not common and accepted in an NF, as determined by the
+department, in comparison to other facilities, such as purchasing an airplane;
+and
 (4) � Costs or
 financial transactions conceived for the purpose of circumventing the
 provisions of He-E 806, such as listing an employee with a job title that would
@@ -4883,15 +4870,14 @@ by #10474, eff 1-24-14; ss by #14020, eff 7-10-24
 ��������� He-E
 806.12 � Depreciation of Equipment and
 Property . � Depreciation of equipment
-and property which has a purchase price of over $1000 shall be an allowable cost
-pursuant to the following conditions:
+and property which has a purchase price of over $1000 shall be an allowable
+cost pursuant to the following conditions:
 ��������� (a) � The depreciation shall be:
 (1) �
 Identifiable and recorded in the NF�s accounting records;
-(2) �
-Based on the historical
-cost of the asset or fair market value at the time of donation in the case of
-donated assets; and
+(2) � Based on
+the historical cost of the asset or fair market value at the time of donation
+in the case of donated assets; and
 (3) � Prorated
 over the estimated useful life of the asset using the straight
 line method and the guidelines specified in the American Hospital
@@ -4926,15 +4912,15 @@ of comparable services or facilities purchased elsewhere;
 ��������� (b) � The existence of the following conditions
 shall establish that a lease is a virtual purchase:
 (1) � The rental
-charge exceeds rental charges of comparable equipment
-in the area;
+charge exceeds rental charges of comparable equipment in the area;
 (2) � The term of
 the lease is less than the useful life of the equipment;
 (3) � The NF has
 the option to renew the lease at a reduced rental; and
 (4) � The NF has
-the right to purchase the equipment at a price which appears to be less than what the fair market value of the equipment would be at
-the time of acquisition by the NF is permitted;
+the right to purchase the equipment at a price which appears to be less than
+what the fair market value of the equipment would be at the time of acquisition
+by the NF is permitted;
 ��������� (c) � When a lease is a virtual purchase, as
 described in (b) above, allowable costs shall be subject to the following
 limitations:
@@ -5010,23 +4996,24 @@ partners and stockholders in organizations which have an equity interest in the
 operation.
 ��������� (c) � The amount allowable for owner's compensation
 shall be pursuant to all applicable Medicare policies identified in Section 700
-and 900 of the �Provider Reimbursement Manual�, Part I, HCFA-Pub. 15-1 in
-effect at the time.
+and 900 of the �Provider Reimbursement Manual�, Part I, HCFA-Pub. 15-1 in effect
+at the time.
 Source. � #8547, eff 1-24-06
 (formerly He-W 593.21); ss by #10474, eff 1-24-14; ss by #14020, eff 7-10-24
 ��������� He-E
 806.18 � Non-Paid Workers . � If a worker does not receive remuneration for
 services provided on behalf of the NF, any costs to the employer such as meals
 and uniforms for the worker, shall be an allowable cost.
-Source. � #8547, eff 1-24-06
-(formerly He-W 593.16); ss by #10474, eff 1-24-14; ss by #14020, eff 7-10-24
+Source. � #8547, eff 1-24-06 (formerly
+He-W 593.16); ss by #10474, eff 1-24-14; ss by #14020, eff 7-10-24
 ��������� He-E
 806.19 � Administrative Expenses and
 Administrator Duties . � The
 administration function shall be an allowable cost including, but not limited
 to, the following:
 ��������� (a) � Hiring and firing of personnel;
-��������� (b) � Administrative supervision of the nursing , dietary, and other personnel;
+��������� (b) � Administrative supervision of the nursing,
+dietary, and other personnel;
 ��������� (c) � Supervising the maintenance of resident
 records;
 ��������� (d) � Maintenance of payroll, bookkeeping, and
@@ -5043,9 +5030,8 @@ Costs .
 ��������� (a) � Indirect costs associated with general county
 government such as, but not limited to, interest and depreciation, shall not be
 allowable.
-��������� (b) � For county-owned and operated nursing
-facilities, the costs of general county government shall not be allowable
-costs.
+��������� (b) � For county-owned and operated nursing facilities,
+the costs of general county government shall not be allowable costs.
 ��������� (c) � Costs described in (b) above shall include,
 but not be limited to:
 (1) � County
@@ -5068,9 +5054,9 @@ reporting purposes.
 ��������� (c) �
 The activities listed in (b) above shall be recognized as allowable
 costs in accordance with the provisions of He-E 806.
-Source. � #8547, eff 1-24-06
-(formerly He-W 593.14); ss by #10474, eff 1-24-14 ; ss
-by #14020, eff 7-10-24
+Source. � #8547, eff 1-24-06 (formerly
+He-W 593.14); ss by #10474, eff 1-24-14 ; ss by #14020,
+eff 7-10-24
 ��������� He-E
 806.22 � Research Costs . � Costs incurred for research purposes shall
 not be included as allowable costs.
@@ -5144,7 +5130,8 @@ Than Residents .
 ��������� (a) � Employee meals consumed on premises during
 regular working hours from the NF kitchen or food supply shall be allowable
 costs.
-��������� (b) � If individuals other than residents are provided rooms, such services shall not be allowable costs.
+��������� (b) � If individuals other than residents are
+provided rooms, such services shall not be allowable costs.
 ��������� (c) � Shared services provided to individuals who
 are not NF residents shall be properly allocated.
 Source. � #8547, eff 1-24-06
@@ -5181,14 +5168,13 @@ defined in He-E 806.01 on both current and capital indebtedness shall be an
 allowed cost.
 ��������� (c) � To be allowable, interest expense shall be
 incurred on indebtedness to lenders or lending organizations not related
-through control, ownership, affiliation, or any personal relationship to the
-borrower.
+through control, ownership, affiliation, or any personal relationship to the borrower.
 ��������� (d) � Interest expense shall be reduced by interest
 income.
 ��������� (e) � With respect to loans receivable from an
 officer, related person, or organization, interest income shall include
-interest earned on such loan imputed at a rate equal
-to the highest rate payable on loans payable by the NF.
+interest earned on such loan imputed at a rate equal to the highest rate
+payable on loans payable by the NF.
 ��������� (f) � The imputed interest described in (e) above
 shall not be calculated on disallowed borrowing.
 Source. � #8547, eff 1-24-06
@@ -5197,11 +5183,11 @@ Source. � #8547, eff 1-24-06
 806.28 � Discounts, Trade Discounts,
 and Refunds of Expenses .
 ��������� (a) � Discounts and allowances received on
-purchases of goods or services shall be reductions of
-the cost to which they relate.
-��������� (b) � If an NF fails to
-take advantage of available discounts when able to do so, then the amount of
-the lost discount shall be disallowed.
+purchases of goods or services shall be reductions of the cost to which they
+relate.
+��������� (b) � If an NF fails to take advantage of available
+discounts when able to do so, then the amount of the lost discount shall be
+disallowed.
 ��������� (c) � Refunds of previous expense payments shall be
 reductions of the related expense.
 Source. � #8547, eff 1-24-06
@@ -5215,8 +5201,8 @@ Source. � #8547, eff 1-24-06
 806.30 � Audit Procedures . � The following auditing procedures shall
 apply:
 ��������� (a) � The department shall conduct on-site audits
-of the financial and statistical records of participating
-NFs, pursuant to the requirements of 42 CFR 447.202 and 42 CFR 447.253(g);
+of the financial and statistical records of participating NFs, pursuant to the
+requirements of 42 CFR 447.202 and 42 CFR 447.253(g);
 ��������� (b) � The on-site audits as described in (a) above
 shall be performed to ascertain whether the cost report submitted by the NF
 meets the requirements as outlined in He-E 806; and
@@ -5234,8 +5220,8 @@ of 5 components of cost determined from NF cost reports submitted to the
 department.
 ��������� (b) �
 The 5 components of costs shall be:
-(1) � Administrative costs incurred in the general management and support of the NF, including the
-following:
+(1) � Administrative costs incurred in the general
+management and support of the NF, including the following:
 a. � Compensation
 for owners, administrators, and consultants;
 b. � Management
@@ -5259,9 +5245,8 @@ records;
 g. � Social
 service; and
 h. � Recreation;
-(3) � Plant maintenance costs allowable
-in the support group related to plant maintenance, including but not limited
-to:
+(3) � Plant maintenance costs allowable in the
+support group related to plant maintenance, including but not limited to:
 a. � Plant
 maintenance salaries and benefits;
 b. � Supplies;
@@ -5275,7 +5260,7 @@ depreciation and interest costs shall not be inflated; and
 (5) � Patient care costs, which are costs incurred
 in the direct care of residents treated and include but are not limited to:
 a. � Salaries of
-RNs, LPNs, and aides ;
+RNs, LPNs, and aides;
 b. � Nursing
 supplies;
 c. � Ancillaries,
@@ -5370,8 +5355,8 @@ adjusted direct care cost per diem for each NF shall be calculated by dividing
 total patient care costs including allowed physical, occupational, and speech
 therapy costs from each NF�s cost report by resident days, based on data
 included in the most recently desk reviewed or field audited cost reports,
-inflated to the midpoint of the rate period in order to provide equity among
-NFs with cost reports with different year end dates;
+inflated to the midpoint of the rate period in order to provide equity among NFs
+with cost reports with different year end dates;
 (ii) � The resulting amount shall then be divided by
 the all payor case-mix index to determine the case-mix
 adjusted patient care cost component per diem amount; and
@@ -5410,8 +5395,8 @@ different year end dates; and
 amounts shall be arrayed, and the statewide median value determined; and
 e. � The capital
 cost component of the prospective per diem rate shall be based on the actual NF
-cost, taken from the most recently desk reviewed or
-field audited cost reports, subject to an aggregate 85th percentile ceiling.
+cost, taken from the most recently desk reviewed or field audited cost reports,
+subject to an aggregate 85th percentile ceiling.
 ��������� (j) �
 In addition to the requirements in ( i )(2)a.
 above, the department shall conduct a review of acuity-based rates at least
@@ -5419,8 +5404,9 @@ every 6 months, using the most recently available MDS data submitted by the
 facilities after review validation.
 ��������� (k) �
 NF-specific per diem rates shall be calculated as follows:
-(1) � The per diem cost components shall be summed to obtain the total NF rate per diem for each
-resident in the NF as of a date specified by the department;
+(1) � The per diem cost components shall be summed
+to obtain the total NF rate per diem for each resident in the NF as of a date
+specified by the department;
 (2) � The resulting rate shall be paid to the NF
 until rates are updated with new MDS data after the update to acuity-based
 rates pursuant to (j) above, at which time the rates for all residents are
@@ -5487,10 +5473,9 @@ customary charges to the general public for such
 services, or, where applicable, the Medicare rate of reimbursement, whichever
 is less.
 ��������� (e) � When a medicaid per
-diem rate is established as a condition for a health
-services planning and review board approval, pursuant to RSA 151-C, and that
-rate differs from the medicaid rate established by
-the department, payment shall be made at the lesser of the 2 rates.
+diem rate is established as a condition for a health services planning and
+review board approval, pursuant to RSA 151-C, and that rate differs from the medicaid rate established by the department, payment shall
+be made at the lesser of the 2 rates.
 ��������� (f) � Where a rate limitation is applied as a
 health services planning and review board condition, an NF may, if aggrieved,
 appeal such limitation in accordance with He-C 200.
@@ -5532,8 +5517,9 @@ care, the NF shall make application in writing which:
 (1) � Requests to
 be considered an NF of atypical care;
 (2) � Describes
-the care or services to be provided ; and
-(3) � Documents the costs of such care.
+the care or services to be provided; and
+(3) � Documents
+the costs of such care.
 ��������� (f) � The department shall determine if an NF is
 qualified to provide and be paid for atypical care based on documentation
 submitted by the NF, and on whether there is a documented need for these
@@ -5550,16 +5536,16 @@ out-of-state nursing care shall be made as follows:
 rate on the rate set by the medicaid agency of the
 state in which the out-of-state NF is located for services at that NF; and
 ��������� (b) � In cases where the out-of-state medicaid rate does not exist or is not sufficient to allow
-access of New Hampshire residents in need of services,
-a rate shall be determined by the department as described in He-E 806.
+access of New Hampshire residents in need of services, a rate shall be
+determined by the department as described in He-E 806.
 Source. � #8547, eff 1-24-06
 (formerly He-W 593.39); ss by #10474, 1-24-14; ss by #14020, eff 7-10-24
 ��������� He-E
 806.38 � Bed Days .
 ��������� (a) � Bed days shall include the day of admission,
 but not the day of discharge.
-��������� (b) � If admission and discharge occur on the same
-day, one bed day shall be allowed.
+��������� (b) � If admission and discharge occur on the same day,
+one bed day shall be allowed.
 Source. � #8547, eff 1-24-06
 (formerly He-W 593.36); ss by #10474, 1-24-14; ss by #14020, eff 7-10-24
 ��������� He-E
@@ -5569,11 +5555,11 @@ such as, cash account funds and bank accounts.
 ��������� (b) � For cash account funds, pursuant to RSA
 151:24, the NF shall determine the balance to be maintained as a source of
 ready cash for residents.
-��������� (c) � The minimum monthly amount of cash retained per recipient shall be the amount cited in RSA
-167:27-a.
+��������� (c) � The minimum monthly amount of cash retained
+per recipient shall be the amount cited in RSA 167:27-a.
 ��������� (d) � A receipt shall be obtained for all cash
-amounts given residents from this fund or any
-expenditures made on their behalf.
+amounts given residents from this fund or any expenditures made on their
+behalf.
 ��������� (e) � Expenditures not related to residents�
 personal needs, such as the cashing of employee checks, shall be prohibited.
 ��������� (f) � All amounts of residents� personal funds in excess of the cash fund may be maintained in a bank in a
@@ -5602,9 +5588,8 @@ Adjustments .
 ��������� (a) �
 There shall be 2 levels for appeal of cost report adjustments as
 described in He-E 806.02(s) and (t) as follows:
-(1 ) � A reconsideration by the department,
-through the bureau of program integrity as described in (b) through (e) below;
-and
+(1) � A reconsideration by the department, through
+the bureau of program integrity as described in (b) through (e) below; and
 (2) � An administrative appeal as specified in He-E
 806.41.
 ��������� (b) �
@@ -5689,9 +5674,9 @@ the department shall make the appropriate rate adjustment(s) and payments,
 including any necessary retroactive payments.
 ��������� (c) � Any outstanding resident credit balances over
 6 months shall be reported to the department on a quarterly basis.
-Source. � #8547, eff 1-24-06 (formerly
-He-W 593.42); ss by #10474, 1-24-14 ; ss
-by #14020, eff 7-10-24
+Source. � #8547, eff 1-24-06
+(formerly He-W 593.42); ss by #10474, 1-24-14 ;
+ss by #14020, eff 7-10-24
 PART He-E 807 � NURSING FACILITY ENFORCEMENT REMEDIES -
 EXPIRED
 ��������� He-E 807.01 � He-E 807.18
@@ -5756,7 +5741,8 @@ Wacker Drive, Chicago, Illinois 60606. �
 Phone: (312) 422-3000. Web address: �
 http://www.aha.org/.
 Available from the publisher�s on-line store at: https://ams.aha.org/EWEB/DynamicPage.aspx?WebCode=ProdDetailAdd&ivd_prc_prd_key=6ccd3a7a-fa36-4806-8102-45d21cd92cea
-Cost is: $1313.00 ( member ); $1545.00 (non- member ).
+Cost is: $1313.00
+(member); $1545.00 (non-member).
 He-E
 806.17
 �The Provider Reimbursement Manual - Part 1�
@@ -5873,7 +5859,8 @@ RSA 161:4-a, IX
 He-E 804.02
 RSA 161:4-a, IX and 42 USC 1396r
 He-E 804.03
-RSA 161:4-a, IX and 42 USC 1396r
+RSA 161:4-a, IX; 42 USC
+1396r
 He-E 804.04
 RSA 161:4-a, IX
 He-E 805

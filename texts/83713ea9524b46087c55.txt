@@ -768,11 +768,11 @@ Last modified: Thu. June 4th, 2026
 Census Data Collection Form
 SFY Census Summaries
 3 files
-Size: 6.95 MB
-Last modified: Mon. November 9th, 2026
-SFY 27 Census Form Summary - July - September.xlsx
-Size: 964.26 KB
-Last modified: Mon. November 9th, 2026
+Size: 7.16 MB
+Last modified: Wed. December 16th, 2026
+SFY 27 Census Form Summary - July - October.xlsx
+Size: 1.15 MB
+Last modified: Wed. December 16th, 2026
 SFY 26 Census Form Summary - July - June.xlsx
 Size: 2.99 MB
 Last modified: Mon. November 9th, 2026
@@ -1100,9 +1100,15 @@ Last modified: Thu. June 4th, 2026
 CRF-DD/ICF-IDD
 LTCIS Reports
 2026
-6 files
-Size: 3.55 MB
-Last modified: Tue. September 1st, 2026
+8 files
+Size: 5.76 MB
+Last modified: Thu. December 17th, 2026
+2026-10-01 Provider Index Report.pdf
+Size: 1.19 MB
+Last modified: Thu. December 17th, 2026
+2026-10-01 LTCIS Report.pdf
+Size: 1.02 MB
+Last modified: Thu. December 17th, 2026
 2026-07-01 Provider Index Report.pdf
 Size: 141.18 KB
 Last modified: Tue. September 1st, 2026
@@ -1179,8 +1185,8 @@ Size: 931.11 KB
 Last modified: Fri. February 16th, 2024
 Other Reports
 Cumulative Rate Listing - CRF_DD.pdf
-Size: 519.54 KB
-Last modified: Tue. December 15th, 2026
+Size: 290.47 KB
+Last modified: Mon. December 21st, 2026
 Cumulative Rate Listing - Non-State ICF_IID.pdf
 Size: 106.22 KB
 Last modified: Fri. November 7th, 2025
@@ -1205,8 +1211,8 @@ Size: 192.69 KB
 Last modified: Mon. February 7th, 2022
 Tables
 50th Percentiles.pdf
-Size: 29.11 KB
-Last modified: Tue. September 1st, 2026
+Size: 29.43 KB
+Last modified: Thu. December 17th, 2026
 CMS Nursing Home without Capital Market Basket.pdf
 Size: 186.4 KB
 Last modified: Mon. December 7th, 2026
@@ -1231,9 +1237,9 @@ Last modified: Mon. December 7th, 2026
 Rental Rate Index.pdf
 Size: 68.23 KB
 Last modified: Mon. December 7th, 2026
-Weighted Median.pdf
-Size: 46.95 KB
-Last modified: Tue. September 1st, 2026
+Weighted Medians.pdf
+Size: 47.43 KB
+Last modified: Thu. December 17th, 2026
 Cost Report Due Dates
 Cost Report Due Dates - Private Annual.pdf
 Size: 10.65 KB
