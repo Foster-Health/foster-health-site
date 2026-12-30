@@ -261,19 +261,14 @@ nav{
     <div class="form-sub">Complete every field below and we’ll follow up with a custom revenue recovery review.</div>
 
     <form id="roiForm" novalidate>
-      <div class="field">
-        <label class="field-label" for="facilityName">Facility name</label>
-        <input class="field-input" type="text" id="facilityName" placeholder="Your facility name" required autocomplete="organization">
-      </div>
-
       <div class="field-row">
         <div>
           <label class="field-label" for="census">Total licensed beds</label>
-          <input class="field-input" type="number" id="census" placeholder="120" min="1" step="1" required inputmode="numeric">
+          <input class="field-input" type="number" id="census" placeholder="120" min="1" max="100000" step="1" required inputmode="numeric">
         </div>
         <div>
           <label class="field-label" for="adc">Average daily census</label>
-          <input class="field-input" type="number" id="adc" placeholder="100" min="1" step="1" required inputmode="numeric" oninput="updateTotal()">
+          <input class="field-input" type="number" id="adc" placeholder="100" min="1" max="100000" step="1" required inputmode="numeric" oninput="updateTotal()">
         </div>
       </div>
 
@@ -315,16 +310,12 @@ nav{
       <div class="field-row">
         <div>
           <label class="field-label" for="email">Work email</label>
-          <input class="field-input" type="email" id="email" placeholder="you@facility.com" required autocomplete="email">
-        </div>
-        <div>
-          <label class="field-label" for="phone">Phone number</label>
-          <input class="field-input" type="tel" id="phone" placeholder="(555) 555-5555" required autocomplete="tel">
+          <input class="field-input" type="email" id="email" maxlength="254" placeholder="you@facility.com" required autocomplete="email">
         </div>
       </div>
 
       <button class="btn-calc" id="submitButton" type="submit">Calculate my recovery estimate →</button>
-      <p class="form-note">We’ll email your facility details to the Foster team and follow up directly.</p>
+      <p class="form-note">Only your work email goes to Foster for follow-up. The calculator runs in your browser. Do not enter patient information.</p>
       <p class="form-status" id="formStatus" aria-live="polite"></p>
     </form>
   </div>
@@ -334,7 +325,7 @@ nav{
     <div class="followup-card" id="followupCard">
       <div class="followup-eyebrow">Thanks for reaching out</div>
       <div class="followup-title" id="followupTitle">We’ll follow up soon.</div>
-      <div class="followup-desc" id="followupDesc">Our team will review your facility details and reach out with next steps for a custom revenue recovery review.</div>
+      <div class="followup-desc" id="followupDesc">Our team will email you to discuss a custom review.</div>
       <div class="followup-note">If you want to speak with us right away, you can also book time directly with the Foster team.</div>
       <a href="https://calendly.com/pranav-fosterhealth/30min" class="btn-audit" target="_blank" rel="noreferrer">Book a 30-minute call →</a>
     </div>
@@ -394,7 +385,7 @@ nav{
 
 <script>
 const payerFieldIds = ['medicare', 'mc', 'medicaid', 'other'];
-const fieldIds = ['facilityName', 'census', 'adc', 'medicare', 'mc', 'medicaid', 'other', 'email', 'phone'];
+const fieldIds = ['census', 'adc', 'medicare', 'mc', 'medicaid', 'other', 'email'];
 const form = document.getElementById('roiForm');
 const submitButton = document.getElementById('submitButton');
 const formStatus = document.getElementById('formStatus');
@@ -431,9 +422,20 @@ function clearFieldState(input){
   input.setCustomValidity('');
 }
 
-function phoneIsValid(value){
-  const digits = value.replace(/\D/g, '');
-  return digits.length >= 10 && digits.length <= 15;
+function calculateEstimate(data) {
+  const medicareDays = data.adc * (data.medicare / 100) * 365;
+  const pdpm = medicareDays * 48;
+  const billing = medicareDays * 12;
+  const denials = medicareDays * 18;
+  const total = pdpm + billing + denials;
+
+  return {
+    medicareDays,
+    pdpm,
+    billing,
+    denials,
+    total,
+  };
 }
 
 function syncPayerValidation(){
@@ -453,23 +455,9 @@ function collectFormData(){
   fieldIds.forEach(id => clearFieldState(document.getElementById(id)));
   clearStatus();
 
-  const facilityName = document.getElementById('facilityName');
   const email = document.getElementById('email');
-  const phone = document.getElementById('phone');
-
-  facilityName.value = facilityName.value.trim();
   email.value = email.value.trim();
-  phone.value = phone.value.trim();
-
   syncPayerValidation();
-
-  if (!facilityName.value) {
-    facilityName.setCustomValidity('Please enter your facility name.');
-  }
-
-  if (phone.value && !phoneIsValid(phone.value)) {
-    phone.setCustomValidity('Please enter a valid phone number.');
-  }
 
   let firstInvalid = null;
   fieldIds.forEach(id => {
@@ -488,7 +476,6 @@ function collectFormData(){
   }
 
   return {
-    facilityName: facilityName.value,
     census: Number(document.getElementById('census').value),
     adc: Number(document.getElementById('adc').value),
     medicare: Number(document.getElementById('medicare').value),
@@ -496,7 +483,6 @@ function collectFormData(){
     medicaid: Number(document.getElementById('medicaid').value),
     other: Number(document.getElementById('other').value),
     email: email.value,
-    phone: phone.value,
   };
 }
 
@@ -515,7 +501,7 @@ async function submitForm(event){
       headers: {
         'Content-Type': 'application/json',
       },
-      body: JSON.stringify(payload),
+      body: JSON.stringify({email: payload.email}),
     });
 
     const result = await response.json().catch(() => ({}));
@@ -526,7 +512,7 @@ async function submitForm(event){
       throw new Error(result.error || 'Unable to send your request right now.');
     }
 
-    showFollowup(payload.facilityName, payload.email, payload.phone);
+    showFollowup(calculateEstimate(payload).total);
     showStatus('Your request was sent successfully.', 'success');
   } catch (error) {
     showStatus(error.message || 'Unable to send your request right now.', 'error');
@@ -536,15 +522,16 @@ async function submitForm(event){
   }
 }
 
-function showFollowup(fname, email, phone){
+function showFollowup(total){
   const card = document.getElementById('followupCard');
   const title = document.getElementById('followupTitle');
   const desc = document.getElementById('followupDesc');
 
-  title.textContent = fname ? `Thanks, ${fname}. We’ll follow up soon.` : 'We’ll follow up soon.';
-  desc.textContent = fname
-    ? `Our team has your details for ${fname} and will reach out soon at ${email} or ${phone} with next steps for a custom revenue recovery review.`
-    : `Our team has your details and will reach out soon at ${email} or ${phone} with next steps for a custom revenue recovery review.`;
+  const amount = new Intl.NumberFormat('en-US', {
+    style: 'currency', currency: 'USD', maximumFractionDigits: 0,
+  }).format(total);
+  title.textContent = amount + ' estimated annual recovery';
+  desc.textContent = 'This estimate uses your Medicare census and is not a guarantee. We’ll email you to discuss a custom review.';
 
   card.classList.add('show');
   card.scrollIntoView({behavior:'smooth', block:'nearest'});

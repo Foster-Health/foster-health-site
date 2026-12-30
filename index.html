@@ -535,21 +535,9 @@
       <h2 id="modal-title">Chat with our team</h2>
 
       <form id="lead-form" class="fstack" novalidate>
-        <label class="sr" for="f-email">Email</label>
-        <input id="f-email" name="email" type="email" autocomplete="email" placeholder="Email*" required maxlength="254">
-        <label class="sr" for="f-org">Company name</label>
-        <input id="f-org" name="org" type="text" autocomplete="organization" placeholder="Company name*" required maxlength="160">
-        <label class="sr" for="f-buildings">Number of buildings</label>
-        <select id="f-buildings" name="buildings" required>
-          <option value="" disabled selected>Number of buildings*</option>
-          <option value="1">1 building</option>
-          <option value="2–5">2–5 buildings</option>
-          <option value="6–20">6–20 buildings</option>
-          <option value="20+">20+ buildings</option>
-        </select>
-        <label class="sr" for="f-message">Message</label>
-        <textarea id="f-message" name="message" placeholder="Message*" required maxlength="5000"></textarea>
-        <input type="hidden" name="interest" value="Chat with our team">
+        <label class="sr" for="f-email">Work email</label>
+        <input id="f-email" name="email" type="email" autocomplete="email" placeholder="Work email*" required maxlength="254">
+        <p>Use your work email only. Do not enter patient information.</p>
         <button class="msubmit" id="f-submit" type="submit">Submit</button>
         <p class="fstatus" id="f-status" role="status" aria-live="polite"></p>
       </form>
@@ -659,7 +647,7 @@
       form.addEventListener('submit', async function (e) {
         e.preventDefault();
         if (!form.reportValidity()) return;
-        var payload = Object.fromEntries(new FormData(form).entries());
+        var payload = {email: form.elements.email.value};
         submit.disabled = true;
         status.className = 'fstatus';
         try {
