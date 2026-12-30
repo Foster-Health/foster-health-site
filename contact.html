@@ -4,17 +4,17 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Contact — Foster</title>
-<meta name="description" content="Interested in transforming skilled nursing MDS? Tell us about your buildings.">
+<meta name="description" content="Interested in transforming skilled nursing MDS? Enter your work email.">
 <link rel="canonical" href="https://www.fosterhealth.io/contact">
 <meta property="og:title" content="Contact — Foster">
-<meta property="og:description" content="Interested in transforming skilled nursing MDS? Tell us about your buildings.">
+<meta property="og:description" content="Interested in transforming skilled nursing MDS? Enter your work email.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://www.fosterhealth.io/contact">
 <meta property="og:site_name" content="Foster Health">
 <meta name="twitter:card" content="summary">
 <meta name="twitter:title" content="Contact — Foster">
-<meta name="twitter:description" content="Interested in transforming skilled nursing MDS? Tell us about your buildings.">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"ContactPage","name":"Contact — Foster","description":"Interested in transforming skilled nursing MDS? Tell us about your buildings.","url":"https://www.fosterhealth.io/contact","isPartOf":{"@type":"WebSite","name":"Foster Health","url":"https://www.fosterhealth.io/"}}</script>
+<meta name="twitter:description" content="Interested in transforming skilled nursing MDS? Enter your work email.">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"ContactPage","name":"Contact — Foster","description":"Interested in transforming skilled nursing MDS? Enter your work email.","url":"https://www.fosterhealth.io/contact","isPartOf":{"@type":"WebSite","name":"Foster Health","url":"https://www.fosterhealth.io/"}}</script>
 <link rel="icon" type="image/svg+xml" href="/img/favicon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -106,7 +106,7 @@
     <div>
       <div class="eyebrow">Contact</div>
       <h1>Interested in transforming skilled nursing <span class="it">MDS?</span></h1>
-      <p class="lede">Tell us about your buildings. We'll come back within one business day with a 20-minute demo on a real chart — no slides.</p>
+      <p class="lede">Enter your work email. We'll come back within one business day with a 20-minute demo on a real chart — no slides.</p>
       <div class="points">
         <div><b>FULL SERVICE</b> — we run your entire MDS function</div>
         <div><b>COPILOT</b> — your coordinators, powered by Foster's AI</div>
@@ -115,23 +115,9 @@
     </div>
 
     <form id="contact-form">
-      <div class="two">
-        <div class="field"><label for="f-name">Name</label><input id="f-name" name="name" maxlength="120" required autocomplete="name"></div>
-        <div class="field"><label for="f-title">Title</label><input id="f-title" name="title" maxlength="120" placeholder="e.g. CFO, VP of Reimbursement" autocomplete="organization-title"></div>
-      </div>
       <div class="field"><label for="f-email">Work email</label><input id="f-email" name="email" type="email" maxlength="254" required autocomplete="email"></div>
-      <div class="two">
-        <div class="field"><label for="f-org">Organization</label><input id="f-org" name="org" maxlength="160" required autocomplete="organization"></div>
-        <div class="field"><label for="f-count">Buildings</label>
-          <select id="f-count" name="buildings"><option>1</option><option>2–5</option><option>6–20</option><option>20+</option></select>
-        </div>
-      </div>
-      <div class="field"><label for="f-interest">I'm interested in</label>
-        <select id="f-interest" name="interest"><option>Full service — run MDS for us</option><option>Copilot — power our coordinators</option><option>A one-building pilot</option><option>Not sure yet</option></select>
-      </div>
-      <div class="field"><label for="f-msg">Anything we should know?</label><textarea id="f-msg" name="message" maxlength="5000" placeholder="EHR, current MDS staffing, timelines…"></textarea></div>
       <button class="btn" id="submit-button" type="submit">Send</button>
-      <p class="note">We'll only use this to reply to you. No lists, no spam.</p>
+      <p class="note">Use your work email only. Do not enter patient information.</p>
       <p class="form-status" id="form-status" role="status" aria-live="polite"></p>
     </form>
   </main>
@@ -161,8 +147,7 @@
     event.preventDefault();
     if (!form.reportValidity()) return;
 
-    var formData = new FormData(form);
-    var payload = Object.fromEntries(formData.entries());
+    var payload = {email: form.elements.email.value};
     button.disabled = true;
     button.textContent = 'Sending…';
     status.className = 'form-status';
@@ -175,11 +160,11 @@
         body: JSON.stringify(payload)
       });
       var result = await response.json().catch(function () { return {}; });
-      if (!response.ok) throw new Error(result.error || 'Unable to send your message right now.');
+      if (!response.ok) throw new Error(result.error || 'Unable to send your request right now.');
       form.reset();
-      showStatus('Thanks — your message was sent. We’ll be in touch within one business day.', 'success');
+      showStatus('Thanks — your request was sent. We’ll be in touch within one business day.', 'success');
     } catch (error) {
-      showStatus(error.message || 'Unable to send your message right now.', 'error');
+      showStatus(error.message || 'Unable to send your request right now.', 'error');
     } finally {
       button.disabled = false;
       button.textContent = 'Send';
